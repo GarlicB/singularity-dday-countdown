@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T21:58:19.934Z",
-  "generatedAtKst": "2026. 11. 30. 06:58",
-  "nextUpdateAt": "2026-11-30T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 11. 30. 12:00",
+  "generatedAt": "2026-11-30T12:38:54.226Z",
+  "generatedAtKst": "2026. 11. 30. 21:38",
+  "nextUpdateAt": "2026-11-30T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 01. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2033-07-15",
-    "rangeStart": "2027-12-14",
-    "rangeEnd": "2039-02-14",
-    "dday": 2420,
+    "medianDate": "2033-01-16",
+    "rangeStart": "2027-01-01",
+    "rangeEnd": "2039-12-21",
+    "dday": 2239,
     "confidence": 76,
-    "deltaDays": -30,
+    "deltaDays": -36,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 70,
-    "temperature": 48,
+    "score": 74,
+    "temperature": 52,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 20,
-    "coldCount": 6,
-    "summary": "가속 신호 20건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 39,
+    "coldCount": 7,
+    "summary": "가속 신호 39건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -47,23 +47,23 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 58,
-      "delta": 2,
-      "tone": "hot"
+      "value": 46,
+      "delta": -1,
+      "tone": "watch"
     },
     {
       "key": "adoption",
       "label": "실사용/산업 도입",
-      "value": 88,
-      "delta": 8,
+      "value": 82,
+      "delta": 6,
       "tone": "hot"
     },
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 58,
-      "delta": 2,
-      "tone": "hot"
+      "value": 46,
+      "delta": -1,
+      "tone": "watch"
     }
   ],
   "categories": [
@@ -168,30 +168,12 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 75,
+      "score": 74,
       "delta": 6,
       "weight": 0.18,
-      "confidence": 80,
+      "confidence": 79,
       "trend": "hot",
       "items": [
-        {
-          "title": "I don’t expect superposition in transformer MLP neurons",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
-          "publishedAt": "2026-11-27T12:44:01.000Z",
-          "publishedAtKst": "2026. 11. 27. 21:44",
-          "summary": "I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons. By \"superposition-",
-          "impact": 20,
-          "confidence": 73,
-          "stance": "accelerate",
-          "tags": [
-            "Claude",
-            "LLM",
-            "모델",
-            "컴퓨트"
-          ],
-          "why": "Claude, LLM 신호가 감지되어 온도를 끌어올렸습니다."
-        },
         {
           "title": "Notes on Take-Off Speeds and RSI",
           "source": "Alignment Forum",
@@ -209,6 +191,24 @@
             "자율성"
           ],
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "I don’t expect superposition in transformer MLP neurons",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
+          "publishedAt": "2026-11-27T12:44:01.000Z",
+          "publishedAtKst": "2026. 11. 27. 21:44",
+          "summary": "I currently believe that in a typical (well trained and under-parametrized) transformer model, there is something like superposition-type compression in the residual stream, but not in the MLP neurons. By \"superposition-",
+          "impact": 17,
+          "confidence": 70,
+          "stance": "accelerate",
+          "tags": [
+            "Claude",
+            "LLM",
+            "모델",
+            "컴퓨트"
+          ],
+          "why": "Claude, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
@@ -270,101 +270,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 72,
-      "delta": 6,
+      "score": 81,
+      "delta": 8,
       "weight": 0.28,
-      "confidence": 82,
+      "confidence": 88,
       "trend": "hot",
       "items": [
         {
-          "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+          "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2611.34813v1",
-          "publishedAt": "2026-11-25T18:01:22.000Z",
-          "publishedAtKst": "2026. 11. 26. 03:01",
-          "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is consi",
-          "impact": 17,
-          "confidence": 86,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "추론",
-            "GPT",
-            "Gemini"
-          ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2611.34875v1",
-          "publishedAt": "2026-11-25T18:37:06.000Z",
-          "publishedAtKst": "2026. 11. 26. 03:37",
-          "summary": "Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribut",
-          "impact": 15,
-          "confidence": 83,
+          "url": "http://arxiv.org/abs/2611.37936v1",
+          "publishedAt": "2026-11-27T18:57:10.000Z",
+          "publishedAtKst": "2026. 11. 28. 03:57",
+          "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI ag",
+          "impact": 28,
+          "confidence": 92,
           "stance": "accelerate",
           "tags": [
             "에이전트",
             "프런티어 모델",
-            "코딩 에이전트",
-            "모델"
+            "GPT",
+            "Gemini"
           ],
           "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+          "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2611.34862v1",
-          "publishedAt": "2026-11-25T18:29:36.000Z",
-          "publishedAtKst": "2026. 11. 26. 03:29",
-          "summary": "We introduce BOP-Refer, the first benchmark for monocular 3D and 2D grounding of everyday and industrial objects sourced from 9 diverse BOP datasets. We pair images from these datasets with VLM-generated and human-verifi",
-          "impact": 12,
-          "confidence": 81,
+          "url": "http://arxiv.org/abs/2611.37849v1",
+          "publishedAt": "2026-11-27T18:10:08.000Z",
+          "publishedAtKst": "2026. 11. 28. 03:10",
+          "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor gener",
+          "impact": 23,
+          "confidence": 88,
           "stance": "accelerate",
           "tags": [
+            "AGI",
+            "에이전트",
+            "멀티모달",
+            "추론 인프라"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2611.37841v1",
+          "publishedAt": "2026-11-27T18:03:35.000Z",
+          "publishedAtKst": "2026. 11. 28. 03:03",
+          "summary": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by the",
+          "impact": 22,
+          "confidence": 87,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
             "GPT",
-            "Gemini",
-            "Claude",
+            "LLM",
             "모델"
           ],
-          "why": "GPT, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+          "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2611.34928v1",
-          "publishedAt": "2026-11-25T18:59:11.000Z",
-          "publishedAtKst": "2026. 11. 26. 03:59",
-          "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte ",
-          "impact": 12,
-          "confidence": 80,
+          "url": "http://arxiv.org/abs/2611.37955v1",
+          "publishedAt": "2026-11-27T18:59:52.000Z",
+          "publishedAtKst": "2026. 11. 28. 03:59",
+          "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded",
+          "impact": 21,
+          "confidence": 86,
           "stance": "accelerate",
           "tags": [
-            "추론",
+            "AGI",
+            "에이전트",
             "LLM",
-            "모델",
             "벤치마크"
           ],
-          "why": "추론, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
+          "title": "AMBI: Anytime Model-Based $π$-Improvement",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2611.34848v1",
-          "publishedAt": "2026-11-25T18:23:07.000Z",
-          "publishedAtKst": "2026. 11. 26. 03:23",
-          "summary": "Large language models (LLMs) are increasingly applied to time series reasoning. However, current evaluations often give models events in chronological order and already matched to the time series. This makes it unclear w",
-          "impact": 12,
-          "confidence": 80,
+          "url": "http://arxiv.org/abs/2611.37844v1",
+          "publishedAt": "2026-11-27T18:05:17.000Z",
+          "publishedAtKst": "2026. 11. 28. 03:05",
+          "summary": "Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, this policy improvement is facilitated by an online planning algorithm tha",
+          "impact": 19,
+          "confidence": 85,
           "stance": "accelerate",
           "tags": [
-            "추론",
-            "LLM",
+            "AGI",
+            "에이전트",
             "모델",
-            "벤치마크"
+            "컴퓨트"
           ],
-          "why": "추론, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -372,86 +372,89 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 58,
-      "delta": 2,
+      "score": 68,
+      "delta": 5,
       "weight": 0.2,
-      "confidence": 53,
+      "confidence": 56,
       "trend": "hot",
       "items": [
         {
-          "title": "The Value of Personalization in Large Language Model Responses [pdf]",
+          "title": "Happy Birthday, ChatGPT - A Small Timeline of Large Language Models",
           "source": "Hacker News",
-          "url": "https://andreyfradkin.com/assets/personalizedllms.pdf",
-          "publishedAt": "2026-11-29T11:50:13.000Z",
-          "publishedAtKst": "2026. 11. 29. 20:50",
+          "url": "https://data4sci.substack.com/p/happy-birthday-chatgpt",
+          "publishedAt": "2026-11-30T12:29:23.000Z",
+          "publishedAtKst": "2026. 11. 30. 21:29",
           "summary": "1 points, 0 comments",
-          "impact": 11,
+          "impact": 25,
+          "confidence": 65,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT",
+            "LLM",
+            "모델"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: Turn your agent into a tasteful curator based on your taste model",
+          "source": "Hacker News",
+          "url": "https://github.com/oblomovunleashed/trurl",
+          "publishedAt": "2026-11-30T12:36:00.000Z",
+          "publishedAtKst": "2026. 11. 30. 21:36",
+          "summary": "4 points, 0 comments",
+          "impact": 13,
+          "confidence": 56,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "모델"
+          ],
+          "why": "에이전트, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "CPU-Eval: Evaluating Large Language Models for CPU Hardware Code Generation",
+          "source": "Hacker News",
+          "url": "https://github.com/next-edge-ai-ishihara/cpu-eval",
+          "publishedAt": "2026-11-30T07:17:38.000Z",
+          "publishedAtKst": "2026. 11. 30. 16:17",
+          "summary": "2 points, 0 comments",
+          "impact": 12,
           "confidence": 54,
-          "stance": "watch",
+          "stance": "accelerate",
           "tags": [
             "LLM",
             "모델"
           ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+          "title": "Keeping old blog posts current with a GitHub repo of Claude skills",
           "source": "Hacker News",
-          "url": "https://github.com/hermes-lekkas/supalock",
-          "publishedAt": "2026-11-29T21:35:26.000Z",
-          "publishedAtKst": "2026. 11. 30. 06:35",
+          "url": "https://aiforcontentmarketing.ai/refresh-old-content-with-ai/",
+          "publishedAt": "2026-11-30T12:26:12.000Z",
+          "publishedAtKst": "2026. 11. 30. 21:26",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
           "tags": [
-            "에이전트"
+            "Claude"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+          "title": "Show HN: Bunshin – A custom MicroVM engine giving AI agents desktops in ~100ms",
           "source": "Hacker News",
-          "url": "https://hamporaai.com/",
-          "publishedAt": "2026-11-29T21:08:18.000Z",
-          "publishedAtKst": "2026. 11. 30. 06:08",
-          "summary": "2 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "자율성"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "The Agent Use of Agent Beings",
-          "source": "Hacker News",
-          "url": "https://arxiv.org/abs/2605.10754",
-          "publishedAt": "2026-11-29T21:06:46.000Z",
-          "publishedAtKst": "2026. 11. 30. 06:06",
-          "summary": "4 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "The math behind large language models",
-          "source": "Hacker News",
-          "url": "https://avidlive.ai/llm-math",
-          "publishedAt": "2026-11-28T20:44:54.000Z",
-          "publishedAtKst": "2026. 11. 29. 05:44",
+          "url": "https://github.com/JustVugg/bunshin",
+          "publishedAt": "2026-11-30T11:52:48.000Z",
+          "publishedAtKst": "2026. 11. 30. 20:52",
           "summary": "5 points, 0 comments",
           "impact": 10,
-          "confidence": 52,
+          "confidence": 53,
           "stance": "watch",
           "tags": [
-            "LLM",
-            "모델"
+            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -460,28 +463,35 @@
   ],
   "topDrivers": [
     {
-      "title": "I don’t expect superposition in transformer MLP neurons",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
-      "impact": 20,
-      "reason": "Claude, LLM 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "Notes on Take-Off Speeds and RSI",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/ft9hzw82v7FRDKmpn/notes-on-take-off-speeds-and-rsi",
-      "impact": 19,
-      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.34813v1",
-      "impact": 17,
-      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2611.37936v1",
+      "impact": 28,
+      "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
+      "title": "Happy Birthday, ChatGPT - A Small Timeline of Large Language Models",
+      "source": "Hacker News",
+      "url": "https://data4sci.substack.com/p/happy-birthday-chatgpt",
+      "impact": 25,
+      "reason": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
+      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2611.37849v1",
+      "impact": 23,
+      "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
+    {
+      "title": "Hackers attack and penetrate Air Force's computing platform",
+      "source": "Hacker News",
+      "url": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559",
+      "impact": -4,
+      "reason": "공격/악용 이슈가 있어 감속 신호로 분류했습니다."
+    },
     {
       "title": "Ajeya: AI is dramatically accelerating AI research right now",
       "source": "Alignment Forum",
@@ -490,17 +500,10 @@
       "reason": "공격/악용, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
-      "title": "Was I wrong about open models & cyber risks?",
-      "source": "Interconnects",
-      "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
-      "impact": 5,
-      "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "Comparing AI R&D compute caps and deployment lags",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
-      "impact": 5,
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2611.37917v1",
+      "impact": 4,
       "reason": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
