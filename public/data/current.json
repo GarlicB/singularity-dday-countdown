@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T06:19:34.621Z",
-  "generatedAtKst": "2026. 12. 02. 15:19",
-  "nextUpdateAt": "2026-12-02T09:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 02. 18:00",
+  "generatedAt": "2026-12-03T10:49:45.561Z",
+  "generatedAtKst": "2026. 12. 03. 19:49",
+  "nextUpdateAt": "2026-12-03T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 04. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2033-10-13",
-    "rangeStart": "2028-01-18",
-    "rangeEnd": "2039-07-09",
-    "dday": 2507,
-    "confidence": 75,
-    "deltaDays": -27,
+    "medianDate": "2032-06-05",
+    "rangeStart": "2027-01-01",
+    "rangeEnd": "2039-05-10",
+    "dday": 2011,
+    "confidence": 76,
+    "deltaDays": -43,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 68,
-    "temperature": 46,
+    "score": 79,
+    "temperature": 56,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 19,
-    "coldCount": 5,
-    "summary": "가속 신호 19건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 44,
+    "coldCount": 8,
+    "summary": "가속 신호 44건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -47,9 +47,9 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 64,
-      "delta": 3,
-      "tone": "hot"
+      "value": 46,
+      "delta": -1,
+      "tone": "watch"
     },
     {
       "key": "adoption",
@@ -71,12 +71,76 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 74,
-      "delta": 6,
+      "score": 77,
+      "delta": 7,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
       "items": [
+        {
+          "title": "Momentic builds software tests that adapt as products change",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 02. 09:00",
+          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "impact": 20,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "GPT"
+          ],
+          "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "The demand for frontier intelligence",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T20:00:00.000Z",
+          "publishedAtKst": "2026. 12. 03. 05:00",
+          "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "impact": 19,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "모델"
+          ],
+          "why": "추론, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "publishedAt": "2026-12-02T01:05:00.000Z",
+          "publishedAtKst": "2026. 12. 02. 10:05",
+          "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "impact": 19,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 02. 09:00",
+          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "impact": 19,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "How agents are reshaping software engineering",
           "source": "Google AI Blog",
@@ -84,7 +148,7 @@
           "publishedAt": "2026-11-30T17:00:00.000Z",
           "publishedAtKst": "2026. 12. 01. 02:00",
           "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-          "impact": 23,
+          "impact": 18,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -93,74 +157,6 @@
             "Gemini"
           ],
           "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Clay helps sales teams win with Codex and ChatGPT",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "publishedAt": "2026-11-24T00:00:00.000Z",
-          "publishedAtKst": "2026. 11. 24. 09:00",
-          "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-          "impact": 15,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "추론",
-            "ChatGPT",
-            "GPT",
-            "모델"
-          ],
-          "why": "추론, ChatGPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "publishedAt": "2026-11-30T08:00:00.000Z",
-          "publishedAtKst": "2026. 11. 30. 17:00",
-          "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-          "impact": 14,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-          "publishedAt": "2026-11-11T18:00:00.000Z",
-          "publishedAtKst": "2026. 11. 12. 03:00",
-          "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-          "impact": 14,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "Gemini",
-            "모델",
-            "멀티모달",
-            "SOTA"
-          ],
-          "why": "Gemini, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "publishedAt": "2026-11-24T13:00:00.000Z",
-          "publishedAtKst": "2026. 11. 24. 22:00",
-          "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-          "impact": 13,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "추론",
-            "GPT",
-            "모델"
-          ],
-          "why": "추론, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -269,24 +265,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 53,
-      "delta": 1,
+      "score": 90,
+      "delta": 10,
       "weight": 0.28,
-      "confidence": 65,
-      "trend": "watch",
+      "confidence": 92,
+      "trend": "hot",
       "items": [
         {
-          "title": "최신 논문 수집이 비어 있으면 이전 스냅샷과 보수 점수를 우선합니다",
-          "source": "arXiv 점검",
-          "url": "https://arxiv.org/list/cs.AI/recent",
-          "publishedAt": "2026-12-02T06:19:34.621Z",
-          "publishedAtKst": "2026. 12. 02. 15:19",
-          "summary": "논문 수 자체보다 에이전트, 추론, 자동 연구, 벤치마크 변화 키워드를 가중합니다.",
-          "impact": 5,
-          "confidence": 65,
-          "stance": "watch",
-          "tags": [],
-          "why": "큰 날짜 변동보다는 관측 로그에 반영할 신호입니다."
+          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.04338v1",
+          "publishedAt": "2026-12-02T18:55:16.000Z",
+          "publishedAtKst": "2026. 12. 03. 03:55",
+          "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "자율성",
+            "추론",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.04274v1",
+          "publishedAt": "2026-12-02T18:13:56.000Z",
+          "publishedAtKst": "2026. 12. 03. 03:13",
+          "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merg",
+          "impact": 32,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "GPT",
+            "LLM"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.04258v1",
+          "publishedAt": "2026-12-02T18:02:05.000Z",
+          "publishedAtKst": "2026. 12. 03. 03:02",
+          "summary": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but ar",
+          "impact": 31,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "Claude",
+            "LLM",
+            "모델"
+          ],
+          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Grounded Policy Learning for Computer Use Agents",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.04357v1",
+          "publishedAt": "2026-12-02T18:59:45.000Z",
+          "publishedAtKst": "2026. 12. 03. 03:59",
+          "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are p",
+          "impact": 30,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "LLM",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.04217v1",
+          "publishedAt": "2026-12-02T17:39:03.000Z",
+          "publishedAtKst": "2026. 12. 03. 02:39",
+          "summary": "We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant share",
+          "impact": 30,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "Claude",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -294,12 +367,28 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 75,
+      "score": 73,
       "delta": 6,
       "weight": 0.2,
-      "confidence": 58,
+      "confidence": 56,
       "trend": "hot",
       "items": [
+        {
+          "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+          "source": "Hacker News",
+          "url": "https://heyatom.ai/",
+          "publishedAt": "2026-12-03T01:53:54.000Z",
+          "publishedAtKst": "2026. 12. 03. 10:53",
+          "summary": "2 points, 1 comments",
+          "impact": 18,
+          "confidence": 59,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
           "source": "Hacker News",
@@ -307,8 +396,8 @@
           "publishedAt": "2026-12-02T00:06:23.000Z",
           "publishedAtKst": "2026. 12. 02. 09:06",
           "summary": "3 points, 0 comments",
-          "impact": 21,
-          "confidence": 62,
+          "impact": 16,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -318,14 +407,30 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "Benchmarking LLMs on Writing Sinterklaas Poems (NL/EN)",
+          "source": "Hacker News",
+          "url": "https://soev.ai/en/blog/sintbench",
+          "publishedAt": "2026-12-03T09:58:40.000Z",
+          "publishedAtKst": "2026. 12. 03. 18:58",
+          "summary": "1 points, 0 comments",
+          "impact": 14,
+          "confidence": 56,
+          "stance": "accelerate",
+          "tags": [
+            "LLM",
+            "벤치마크"
+          ],
+          "why": "LLM, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
           "source": "Hacker News",
           "url": "https://github.com/plexe-ai/pocketeng",
           "publishedAt": "2026-12-01T22:52:21.000Z",
           "publishedAtKst": "2026. 12. 02. 07:52",
-          "summary": "1 points, 0 comments",
-          "impact": 18,
-          "confidence": 60,
+          "summary": "2 points, 1 comments",
+          "impact": 14,
+          "confidence": 55,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -339,83 +444,49 @@
           "url": "https://dial.rootatlas.dev/",
           "publishedAt": "2026-12-01T22:38:36.000Z",
           "publishedAtKst": "2026. 12. 02. 07:38",
-          "summary": "3 points, 0 comments",
-          "impact": 18,
-          "confidence": 60,
+          "summary": "4 points, 0 comments",
+          "impact": 14,
+          "confidence": 55,
           "stance": "accelerate",
           "tags": [
             "에이전트",
             "코딩 에이전트"
           ],
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Happy Birthday, ChatGPT - A Small Timeline of Large Language Models",
-          "source": "Hacker News",
-          "url": "https://data4sci.substack.com/p/happy-birthday-chatgpt",
-          "publishedAt": "2026-11-30T12:29:23.000Z",
-          "publishedAtKst": "2026. 11. 30. 21:29",
-          "summary": "2 points, 0 comments",
-          "impact": 17,
-          "confidence": 57,
-          "stance": "accelerate",
-          "tags": [
-            "ChatGPT",
-            "GPT",
-            "LLM",
-            "모델"
-          ],
-          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Show HN: Hexfolk – a deterministic hex strategy game for benchmarking AI agents",
-          "source": "Hacker News",
-          "url": "https://github.com/federicolucca/hexfolk",
-          "publishedAt": "2026-11-30T14:21:00.000Z",
-          "publishedAtKst": "2026. 11. 30. 23:21",
-          "summary": "2 points, 0 comments",
-          "impact": 12,
-          "confidence": 52,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "벤치마크"
-          ],
-          "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     }
   ],
   "topDrivers": [
     {
-      "title": "How agents are reshaping software engineering",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "impact": 23,
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.04338v1",
+      "impact": 36,
       "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
-      "source": "Hacker News",
-      "url": "https://harnessboard.dev/",
-      "impact": 21,
-      "reason": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.04274v1",
+      "impact": 32,
+      "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Notes on Take-Off Speeds and RSI",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/ft9hzw82v7FRDKmpn/notes-on-take-off-speeds-and-rsi",
-      "impact": 19,
-      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.04258v1",
+      "impact": 31,
+      "reason": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "How Social Engineering Attacks Work and How to Defend Against Them",
-      "source": "Hacker News",
-      "url": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-      "impact": -11,
-      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Catalytic P systems with one catalyst are computationally complete",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.04280v1",
+      "impact": 2,
+      "reason": "지연 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Ajeya: AI is dramatically accelerating AI research right now",
