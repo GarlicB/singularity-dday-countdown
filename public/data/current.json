@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T10:49:45.561Z",
-  "generatedAtKst": "2026. 12. 03. 19:49",
-  "nextUpdateAt": "2026-12-03T15:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 04. 00:00",
+  "generatedAt": "2026-12-04T08:41:59.360Z",
+  "generatedAtKst": "2026. 12. 04. 17:41",
+  "nextUpdateAt": "2026-12-04T09:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 04. 18:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -15,7 +15,7 @@
     "medianDate": "2032-06-05",
     "rangeStart": "2027-01-01",
     "rangeEnd": "2039-05-10",
-    "dday": 2011,
+    "dday": 2010,
     "confidence": 76,
     "deltaDays": -43,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
@@ -25,16 +25,16 @@
     "score": 79,
     "temperature": 56,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 44,
-    "coldCount": 8,
-    "summary": "가속 신호 44건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 45,
+    "coldCount": 5,
+    "summary": "가속 신호 45건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
       "key": "model",
       "label": "신규 모델/벤치마크",
-      "value": 82,
-      "delta": 6,
+      "value": 70,
+      "delta": 4,
       "tone": "hot"
     },
     {
@@ -54,15 +54,15 @@
     {
       "key": "adoption",
       "label": "실사용/산업 도입",
-      "value": 88,
-      "delta": 8,
+      "value": 82,
+      "delta": 6,
       "tone": "hot"
     },
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 58,
-      "delta": 2,
+      "value": 64,
+      "delta": 3,
       "tone": "hot"
     }
   ],
@@ -71,28 +71,12 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 77,
-      "delta": 7,
+      "score": 75,
+      "delta": 6,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
       "items": [
-        {
-          "title": "Momentic builds software tests that adapt as products change",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/momentic",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "publishedAtKst": "2026. 12. 02. 09:00",
-          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-          "impact": 20,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "GPT"
-          ],
-          "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
         {
           "title": "The demand for frontier intelligence",
           "source": "OpenAI News",
@@ -100,7 +84,7 @@
           "publishedAt": "2026-12-02T20:00:00.000Z",
           "publishedAtKst": "2026. 12. 03. 05:00",
           "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "impact": 19,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -116,7 +100,7 @@
           "publishedAt": "2026-12-02T01:05:00.000Z",
           "publishedAtKst": "2026. 12. 02. 10:05",
           "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "impact": 19,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -124,6 +108,22 @@
             "GPT"
           ],
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Momentic builds software tests that adapt as products change",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 02. 09:00",
+          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "impact": 17,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "GPT"
+          ],
+          "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Bringing dots to more people in ChatGPT",
@@ -132,7 +132,7 @@
           "publishedAt": "2026-12-02T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 02. 09:00",
           "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-          "impact": 19,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -142,21 +142,19 @@
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "How agents are reshaping software engineering",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
           "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "publishedAt": "2026-11-30T17:00:00.000Z",
-          "publishedAtKst": "2026. 12. 01. 02:00",
-          "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-          "impact": 18,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "publishedAt": "2026-12-03T18:00:00.000Z",
+          "publishedAtKst": "2026. 12. 04. 03:00",
+          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "자율성",
             "Gemini"
           ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -164,27 +162,45 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 71,
-      "delta": 5,
+      "score": 82,
+      "delta": 8,
       "weight": 0.18,
-      "confidence": 80,
+      "confidence": 81,
       "trend": "hot",
       "items": [
         {
-          "title": "Notes on Take-Off Speeds and RSI",
+          "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
           "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/ft9hzw82v7FRDKmpn/notes-on-take-off-speeds-and-rsi",
-          "publishedAt": "2026-11-08T13:39:02.000Z",
-          "publishedAtKst": "2026. 11. 08. 22:39",
-          "summary": "I created these notes for use when I facilitate AI safety courses. I'm sharing these notes early because this issue is topical and I suspect it is better to make an imperfect version available early rather than a much mo",
-          "impact": 19,
+          "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+          "publishedAt": "2026-12-03T16:57:23.000Z",
+          "publishedAtKst": "2026. 12. 04. 01:57",
+          "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk",
+          "impact": 36,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "자율성",
+            "추론"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Toward a science of RL dynamics",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+          "publishedAt": "2026-12-03T16:46:24.000Z",
+          "publishedAtKst": "2026. 12. 04. 01:46",
+          "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of ",
+          "impact": 36,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
             "AGI",
             "초지능",
-            "에이전트",
-            "자율성"
+            "추론",
+            "프런티어 모델"
           ],
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
         },
@@ -241,23 +257,6 @@
             "GPT"
           ],
           "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Meta Superintelligence &#8211; Leadership Compute, Talent, and Data",
-          "source": "SemiAnalysis",
-          "url": "https://semianalysis.com/2025/07/11/meta-superintelligence-leadership-compute-talent-and-data/",
-          "publishedAt": "2025-07-11T20:12:19.000Z",
-          "publishedAtKst": "2025. 07. 12. 05:12",
-          "summary": "Meta’s shocking purchase of 49% of Scale AI at a ~$30B valuation shows that money is of no concern for the $100B annual cashflow ad machine. Despite seemingly unlimited resources, Meta has been falling behind foundation ",
-          "impact": 11,
-          "confidence": 77,
-          "stance": "watch",
-          "tags": [
-            "초지능",
-            "모델",
-            "컴퓨트"
-          ],
-          "why": "큰 날짜 변동보다는 관측 로그에 반영할 신호입니다."
         }
       ]
     },
@@ -265,101 +264,100 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 90,
+      "score": 89,
       "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
       "items": [
         {
-          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "title": "Agentic Geometric Perception",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.04338v1",
-          "publishedAt": "2026-12-02T18:55:16.000Z",
-          "publishedAtKst": "2026. 12. 03. 03:55",
-          "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the",
+          "url": "http://arxiv.org/abs/2612.06322v1",
+          "publishedAt": "2026-12-03T18:59:57.000Z",
+          "publishedAtKst": "2026. 12. 04. 03:59",
+          "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in ",
           "impact": 36,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "자율성",
             "추론",
-            "코딩 에이전트"
+            "코딩 에이전트",
+            "벤치마크"
           ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+          "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.04274v1",
-          "publishedAt": "2026-12-02T18:13:56.000Z",
-          "publishedAtKst": "2026. 12. 03. 03:13",
-          "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merg",
-          "impact": 32,
+          "url": "http://arxiv.org/abs/2612.06258v1",
+          "publishedAt": "2026-12-03T18:46:05.000Z",
+          "publishedAtKst": "2026. 12. 04. 03:46",
+          "summary": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "추론",
+            "프런티어 모델",
+            "LLM"
+          ],
+          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.06312v1",
+          "publishedAt": "2026-12-03T18:59:23.000Z",
+          "publishedAtKst": "2026. 12. 04. 03:59",
+          "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typica",
+          "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
             "AGI",
-            "에이전트",
-            "GPT",
-            "LLM"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.04258v1",
-          "publishedAt": "2026-12-02T18:02:05.000Z",
-          "publishedAtKst": "2026. 12. 03. 03:02",
-          "summary": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but ar",
-          "impact": 31,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "Claude",
-            "LLM",
-            "모델"
-          ],
-          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Grounded Policy Learning for Computer Use Agents",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.04357v1",
-          "publishedAt": "2026-12-02T18:59:45.000Z",
-          "publishedAtKst": "2026. 12. 03. 03:59",
-          "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are p",
-          "impact": 30,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "LLM",
             "모델",
-            "벤치마크"
+            "추론 인프라",
+            "성능 향상"
           ],
-          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "AGI, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+          "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.04217v1",
-          "publishedAt": "2026-12-02T17:39:03.000Z",
-          "publishedAtKst": "2026. 12. 03. 02:39",
-          "summary": "We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant share",
-          "impact": 30,
+          "url": "http://arxiv.org/abs/2612.06184v1",
+          "publishedAt": "2026-12-03T18:10:17.000Z",
+          "publishedAtKst": "2026. 12. 04. 03:10",
+          "summary": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of im",
+          "impact": 28,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "Claude",
-            "모델",
-            "벤치마크"
+            "AGI",
+            "벤치마크",
+            "컴퓨트"
           ],
-          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "AGI, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.06293v1",
+          "publishedAt": "2026-12-03T18:56:49.000Z",
+          "publishedAtKst": "2026. 12. 04. 03:56",
+          "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically pla",
+          "impact": 27,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "모델",
+            "벤치마크",
+            "SOTA"
+          ],
+          "why": "추론, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -367,12 +365,29 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 73,
-      "delta": 6,
+      "score": 68,
+      "delta": 5,
       "weight": 0.2,
-      "confidence": 56,
+      "confidence": 55,
       "trend": "hot",
       "items": [
+        {
+          "title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
+          "source": "Hacker News",
+          "url": "https://github.com/gkasinath2020/dney-guard-chrome",
+          "publishedAt": "2026-12-03T22:28:16.000Z",
+          "publishedAtKst": "2026. 12. 04. 07:28",
+          "summary": "1 points, 0 comments",
+          "impact": 21,
+          "confidence": 62,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT",
+            "Claude"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
           "source": "Hacker News",
@@ -380,8 +395,8 @@
           "publishedAt": "2026-12-03T01:53:54.000Z",
           "publishedAtKst": "2026. 12. 03. 10:53",
           "summary": "2 points, 1 comments",
-          "impact": 18,
-          "confidence": 59,
+          "impact": 15,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -396,8 +411,8 @@
           "publishedAt": "2026-12-02T00:06:23.000Z",
           "publishedAtKst": "2026. 12. 02. 09:06",
           "summary": "3 points, 0 comments",
-          "impact": 16,
-          "confidence": 56,
+          "impact": 13,
+          "confidence": 53,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -407,20 +422,20 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Benchmarking LLMs on Writing Sinterklaas Poems (NL/EN)",
+          "title": "Don't Use Examples When Prompting Large Language Models",
           "source": "Hacker News",
-          "url": "https://soev.ai/en/blog/sintbench",
-          "publishedAt": "2026-12-03T09:58:40.000Z",
-          "publishedAtKst": "2026. 12. 03. 18:58",
+          "url": "https://blog.gopfert.eu/examples-in-prompts",
+          "publishedAt": "2026-12-03T14:26:49.000Z",
+          "publishedAtKst": "2026. 12. 03. 23:26",
           "summary": "1 points, 0 comments",
-          "impact": 14,
-          "confidence": 56,
-          "stance": "accelerate",
+          "impact": 11,
+          "confidence": 53,
+          "stance": "watch",
           "tags": [
             "LLM",
-            "벤치마크"
+            "모델"
           ],
-          "why": "LLM, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
           "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
@@ -429,71 +444,48 @@
           "publishedAt": "2026-12-01T22:52:21.000Z",
           "publishedAtKst": "2026. 12. 02. 07:52",
           "summary": "2 points, 1 comments",
-          "impact": 14,
-          "confidence": 55,
-          "stance": "accelerate",
+          "impact": 11,
+          "confidence": 52,
+          "stance": "watch",
           "tags": [
             "에이전트",
             "코딩 에이전트"
           ],
-          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Show HN: Dial AI Coding Agent",
-          "source": "Hacker News",
-          "url": "https://dial.rootatlas.dev/",
-          "publishedAt": "2026-12-01T22:38:36.000Z",
-          "publishedAtKst": "2026. 12. 02. 07:38",
-          "summary": "4 points, 0 comments",
-          "impact": 14,
-          "confidence": 55,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "코딩 에이전트"
-          ],
-          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
       ]
     }
   ],
   "topDrivers": [
     {
-      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.04338v1",
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
       "impact": 36,
-      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.04274v1",
-      "impact": 32,
       "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "title": "Toward a science of RL dynamics",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+      "impact": 36,
+      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
+      "title": "Agentic Geometric Perception",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.04258v1",
-      "impact": 31,
-      "reason": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "impact": 36,
+      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "Catalytic P systems with one catalyst are computationally complete",
+      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.04280v1",
-      "impact": 2,
-      "reason": "지연 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "Ajeya: AI is dramatically accelerating AI research right now",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/8tL9f5HZxsTvn2LHp/ajeya-ai-is-dramatically-accelerating-ai-research-right-now",
-      "impact": 4,
-      "reason": "공격/악용, 위험 이슈가 있어 감속 신호로 분류했습니다."
+      "url": "http://arxiv.org/abs/2612.06281v1",
+      "impact": -5,
+      "reason": "지연, 정체 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Was I wrong about open models & cyber risks?",
@@ -501,6 +493,13 @@
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "impact": 5,
       "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Comparing AI R&D compute caps and deployment lags",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
+      "impact": 5,
+      "reason": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
