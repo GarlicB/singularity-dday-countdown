@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T08:41:59.360Z",
-  "generatedAtKst": "2026. 12. 04. 17:41",
-  "nextUpdateAt": "2026-12-04T09:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 04. 18:00",
+  "generatedAt": "2026-12-04T17:32:58.119Z",
+  "generatedAtKst": "2026. 12. 05. 02:32",
+  "nextUpdateAt": "2026-12-04T21:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 05. 06:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-06-05",
+    "medianDate": "2032-04-21",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-05-10",
-    "dday": 2010,
+    "rangeEnd": "2039-03-26",
+    "dday": 1965,
     "confidence": 76,
-    "deltaDays": -43,
+    "deltaDays": -45,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 79,
-    "temperature": 56,
+    "score": 80,
+    "temperature": 57,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 45,
+    "hotCount": 46,
     "coldCount": 5,
-    "summary": "가속 신호 45건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 46건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -78,13 +78,29 @@
       "trend": "hot",
       "items": [
         {
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "publishedAtKst": "2026. 12. 05. 01:00",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "impact": 23,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "The demand for frontier intelligence",
           "source": "OpenAI News",
           "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
           "publishedAt": "2026-12-02T20:00:00.000Z",
           "publishedAtKst": "2026. 12. 03. 05:00",
           "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "impact": 17,
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +116,23 @@
           "publishedAt": "2026-12-02T01:05:00.000Z",
           "publishedAtKst": "2026. 12. 02. 10:05",
           "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "impact": 17,
+          "impact": 16,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 02. 09:00",
+          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -116,7 +148,7 @@
           "publishedAt": "2026-12-02T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 02. 09:00",
           "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-          "impact": 17,
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -124,37 +156,6 @@
             "GPT"
           ],
           "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Bringing dots to more people in ChatGPT",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "publishedAtKst": "2026. 12. 02. 09:00",
-          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-          "impact": 17,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "ChatGPT",
-            "GPT"
-          ],
-          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "publishedAt": "2026-12-03T18:00:00.000Z",
-          "publishedAtKst": "2026. 12. 04. 03:00",
-          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-          "impact": 15,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "Gemini"
-          ],
-          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -162,12 +163,30 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 82,
-      "delta": 8,
+      "score": 86,
+      "delta": 9,
       "weight": 0.18,
-      "confidence": 81,
+      "confidence": 82,
       "trend": "hot",
       "items": [
+        {
+          "title": "My AGI safety research: 2026 review, ’27 plans",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+          "publishedAt": "2026-12-04T15:11:24.000Z",
+          "publishedAtKst": "2026. 12. 05. 00:11",
+          "summary": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robust",
+          "impact": 36,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "초지능",
+            "에이전트",
+            "자율성"
+          ],
+          "why": "AGI, AGI 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
           "source": "Alignment Forum",
@@ -239,24 +258,6 @@
             "추론"
           ],
           "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Looping a transformer increases no-CoT capabilities more than general capabilities",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more",
-          "publishedAt": "2026-11-12T20:16:32.000Z",
-          "publishedAtKst": "2026. 11. 13. 05:16",
-          "summary": "Some researchers worry that looping (as in looped transformers ) is a particularly scary way to make AI models more capable, because looped models will be harder to monitor than standard transformers of similar capabilit",
-          "impact": 14,
-          "confidence": 80,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "추론",
-            "프런티어 모델",
-            "GPT"
-          ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -264,7 +265,7 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 89,
+      "score": 88,
       "delta": 10,
       "weight": 0.28,
       "confidence": 92,
@@ -313,7 +314,7 @@
           "publishedAt": "2026-12-03T18:59:23.000Z",
           "publishedAtKst": "2026. 12. 04. 03:59",
           "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typica",
-          "impact": 30,
+          "impact": 28,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -331,7 +332,7 @@
           "publishedAt": "2026-12-03T18:10:17.000Z",
           "publishedAtKst": "2026. 12. 04. 03:10",
           "summary": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of im",
-          "impact": 28,
+          "impact": 26,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -348,7 +349,7 @@
           "publishedAt": "2026-12-03T18:56:49.000Z",
           "publishedAtKst": "2026. 12. 04. 03:56",
           "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically pla",
-          "impact": 27,
+          "impact": 25,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -365,10 +366,10 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 68,
+      "score": 71,
       "delta": 5,
       "weight": 0.2,
-      "confidence": 55,
+      "confidence": 56,
       "trend": "hot",
       "items": [
         {
@@ -378,8 +379,8 @@
           "publishedAt": "2026-12-03T22:28:16.000Z",
           "publishedAtKst": "2026. 12. 04. 07:28",
           "summary": "1 points, 0 comments",
-          "impact": 21,
-          "confidence": 62,
+          "impact": 20,
+          "confidence": 60,
           "stance": "accelerate",
           "tags": [
             "ChatGPT",
@@ -389,14 +390,30 @@
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "One attempt isnt enough: Letting coding agents try again changes the leaderboard",
+          "source": "Hacker News",
+          "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+          "publishedAt": "2026-12-04T17:20:37.000Z",
+          "publishedAtKst": "2026. 12. 05. 02:20",
+          "summary": "2 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
           "source": "Hacker News",
           "url": "https://heyatom.ai/",
           "publishedAt": "2026-12-03T01:53:54.000Z",
           "publishedAtKst": "2026. 12. 03. 10:53",
           "summary": "2 points, 1 comments",
-          "impact": 15,
-          "confidence": 56,
+          "impact": 14,
+          "confidence": 54,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -411,8 +428,8 @@
           "publishedAt": "2026-12-02T00:06:23.000Z",
           "publishedAtKst": "2026. 12. 02. 09:06",
           "summary": "3 points, 0 comments",
-          "impact": 13,
-          "confidence": 53,
+          "impact": 12,
+          "confidence": 52,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -422,34 +439,17 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Don't Use Examples When Prompting Large Language Models",
+          "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
           "source": "Hacker News",
-          "url": "https://blog.gopfert.eu/examples-in-prompts",
-          "publishedAt": "2026-12-03T14:26:49.000Z",
-          "publishedAtKst": "2026. 12. 03. 23:26",
+          "url": "https://github.com/taylorancapital/nothing-threw",
+          "publishedAt": "2026-12-04T17:21:32.000Z",
+          "publishedAtKst": "2026. 12. 05. 02:21",
           "summary": "1 points, 0 comments",
-          "impact": 11,
+          "impact": 10,
           "confidence": 53,
           "stance": "watch",
           "tags": [
-            "LLM",
-            "모델"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
-          "source": "Hacker News",
-          "url": "https://github.com/plexe-ai/pocketeng",
-          "publishedAt": "2026-12-01T22:52:21.000Z",
-          "publishedAtKst": "2026. 12. 02. 07:52",
-          "summary": "2 points, 1 comments",
-          "impact": 11,
-          "confidence": 52,
-          "stance": "watch",
-          "tags": [
-            "에이전트",
-            "코딩 에이전트"
+            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -457,6 +457,13 @@
     }
   ],
   "topDrivers": [
+    {
+      "title": "My AGI safety research: 2026 review, ’27 plans",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+      "impact": 36,
+      "reason": "AGI, AGI 신호가 감지되어 온도를 끌어올렸습니다."
+    },
     {
       "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
       "source": "Alignment Forum",
@@ -470,13 +477,6 @@
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
       "impact": 36,
       "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "Agentic Geometric Perception",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.06322v1",
-      "impact": 36,
-      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
@@ -484,7 +484,7 @@
       "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.06281v1",
-      "impact": -5,
+      "impact": -4,
       "reason": "지연, 정체 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
