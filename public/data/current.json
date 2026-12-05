@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T11:20:01.265Z",
-  "generatedAtKst": "2026. 12. 05. 20:20",
-  "nextUpdateAt": "2026-12-05T15:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 06. 00:00",
+  "generatedAt": "2026-12-05T22:04:50.471Z",
+  "generatedAtKst": "2026. 12. 06. 07:04",
+  "nextUpdateAt": "2026-12-06T03:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 06. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-07-20",
+    "medianDate": "2032-10-18",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-06-24",
-    "dday": 2054,
+    "rangeEnd": "2039-09-22",
+    "dday": 2144,
     "confidence": 76,
-    "deltaDays": -42,
+    "deltaDays": -39,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 78,
-    "temperature": 55,
+    "score": 76,
+    "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 42,
-    "coldCount": 6,
-    "summary": "가속 신호 42건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 40,
+    "coldCount": 5,
+    "summary": "가속 신호 40건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -71,7 +71,7 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 74,
+      "score": 73,
       "delta": 6,
       "weight": 0.34,
       "confidence": 92,
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-04T16:00:00.000Z",
           "publishedAtKst": "2026. 12. 05. 01:00",
           "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-          "impact": 21,
+          "impact": 20,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +100,7 @@
           "publishedAt": "2026-12-02T20:00:00.000Z",
           "publishedAtKst": "2026. 12. 03. 05:00",
           "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "impact": 15,
+          "impact": 14,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -110,13 +110,31 @@
           "why": "추론, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+          "publishedAt": "2026-11-11T18:00:00.000Z",
+          "publishedAtKst": "2026. 11. 12. 03:00",
+          "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+          "impact": 14,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "Gemini",
+            "모델",
+            "멀티모달",
+            "SOTA"
+          ],
+          "why": "Gemini, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
           "source": "OpenAI News",
           "url": "https://openai.com/index/expanding-our-salesforce-partnership",
           "publishedAt": "2026-12-02T01:05:00.000Z",
           "publishedAtKst": "2026. 12. 02. 10:05",
           "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "impact": 14,
+          "impact": 13,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -132,7 +150,7 @@
           "publishedAt": "2026-12-02T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 02. 09:00",
           "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-          "impact": 14,
+          "impact": 13,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -140,22 +158,6 @@
             "GPT"
           ],
           "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Bringing dots to more people in ChatGPT",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "publishedAt": "2026-12-02T00:00:00.000Z",
-          "publishedAtKst": "2026. 12. 02. 09:00",
-          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-          "impact": 14,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "ChatGPT",
-            "GPT"
-          ],
-          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -163,7 +165,7 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 85,
+      "score": 84,
       "delta": 9,
       "weight": 0.18,
       "confidence": 82,
@@ -194,7 +196,7 @@
           "publishedAt": "2026-12-03T16:46:24.000Z",
           "publishedAtKst": "2026. 12. 04. 01:46",
           "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of ",
-          "impact": 36,
+          "impact": 32,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -212,7 +214,7 @@
           "publishedAt": "2026-12-03T16:57:23.000Z",
           "publishedAtKst": "2026. 12. 04. 01:57",
           "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk",
-          "impact": 33,
+          "impact": 29,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -265,10 +267,10 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 85,
-      "delta": 9,
+      "score": 82,
+      "delta": 8,
       "weight": 0.28,
-      "confidence": 91,
+      "confidence": 89,
       "trend": "hot",
       "items": [
         {
@@ -278,7 +280,7 @@
           "publishedAt": "2026-12-03T18:46:05.000Z",
           "publishedAtKst": "2026. 12. 04. 03:46",
           "summary": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to",
-          "impact": 34,
+          "impact": 31,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -296,7 +298,7 @@
           "publishedAt": "2026-12-03T18:59:57.000Z",
           "publishedAtKst": "2026. 12. 04. 03:59",
           "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in ",
-          "impact": 32,
+          "impact": 29,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -314,8 +316,8 @@
           "publishedAt": "2026-12-03T18:59:23.000Z",
           "publishedAtKst": "2026. 12. 04. 03:59",
           "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typica",
-          "impact": 24,
-          "confidence": 90,
+          "impact": 21,
+          "confidence": 88,
           "stance": "accelerate",
           "tags": [
             "AGI",
@@ -332,8 +334,8 @@
           "publishedAt": "2026-12-03T18:10:17.000Z",
           "publishedAtKst": "2026. 12. 04. 03:10",
           "summary": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of im",
-          "impact": 22,
-          "confidence": 90,
+          "impact": 20,
+          "confidence": 87,
           "stance": "accelerate",
           "tags": [
             "AGI",
@@ -349,8 +351,8 @@
           "publishedAt": "2026-12-03T18:56:49.000Z",
           "publishedAtKst": "2026. 12. 04. 03:56",
           "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically pla",
-          "impact": 22,
-          "confidence": 89,
+          "impact": 20,
+          "confidence": 86,
           "stance": "accelerate",
           "tags": [
             "추론",
@@ -366,27 +368,26 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 68,
-      "delta": 5,
+      "score": 67,
+      "delta": 4,
       "weight": 0.2,
-      "confidence": 56,
+      "confidence": 55,
       "trend": "hot",
       "items": [
         {
-          "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
+          "title": "AGI timelines: when AI leaders expect human-level AI, with primary sources",
           "source": "Hacker News",
-          "url": "https://github.com/bluelikeness/roundtable-agent",
-          "publishedAt": "2026-12-05T10:48:07.000Z",
-          "publishedAtKst": "2026. 12. 05. 19:48",
-          "summary": "1 points, 0 comments",
-          "impact": 17,
-          "confidence": 59,
+          "url": "https://www.boorix.com/research/agi-timelines/",
+          "publishedAt": "2026-12-05T21:06:15.000Z",
+          "publishedAtKst": "2026. 12. 06. 06:06",
+          "summary": "2 points, 0 comments",
+          "impact": 16,
+          "confidence": 58,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "Claude"
+            "AGI"
           ],
-          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "AGI 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
@@ -395,8 +396,8 @@
           "publishedAt": "2026-12-03T22:28:16.000Z",
           "publishedAtKst": "2026. 12. 04. 07:28",
           "summary": "1 points, 0 comments",
-          "impact": 17,
-          "confidence": 57,
+          "impact": 15,
+          "confidence": 55,
           "stance": "accelerate",
           "tags": [
             "ChatGPT",
@@ -406,50 +407,48 @@
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
-          "source": "Hacker News",
-          "url": "https://proactive-compute.stanford.edu/",
-          "publishedAt": "2026-12-05T10:27:25.000Z",
-          "publishedAtKst": "2026. 12. 05. 19:27",
-          "summary": "2 points, 0 comments",
-          "impact": 15,
-          "confidence": 57,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "컴퓨트"
-          ],
-          "why": "에이전트, 컴퓨트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
           "title": "Multi-large language model systems exhibit robust semantic collapse",
           "source": "Hacker News",
-          "url": "https://www.nature.com/articles/s42256-026-01345-2",
-          "publishedAt": "2026-12-05T04:13:44.000Z",
-          "publishedAtKst": "2026. 12. 05. 13:13",
-          "summary": "3 points, 0 comments",
-          "impact": 11,
-          "confidence": 54,
-          "stance": "watch",
+          "url": "https://www.nature.com/articles/s42256-026-01345-2?error=cookies_not_supported&code=f3e262ef-4ad0-4a41-95b6-fccfdd7ca6ee",
+          "publishedAt": "2026-12-05T19:24:41.000Z",
+          "publishedAtKst": "2026. 12. 06. 04:24",
+          "summary": "9 points, 2 comments",
+          "impact": 12,
+          "confidence": 55,
+          "stance": "accelerate",
           "tags": [
             "LLM",
             "모델"
           ],
+          "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
+          "source": "Hacker News",
+          "url": "https://www.basenor.com/blogs/news/musk-endorses-autonomous-airstream-concept-built-on-tesla-robovan",
+          "publishedAt": "2026-12-05T21:59:28.000Z",
+          "publishedAtKst": "2026. 12. 06. 06:59",
+          "summary": "1 points, 1 comments",
+          "impact": 10,
+          "confidence": 53,
+          "stance": "watch",
+          "tags": [
+            "자율성"
+          ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+          "title": "AI Agents help your investments never die",
           "source": "Hacker News",
-          "url": "https://heyatom.ai/",
-          "publishedAt": "2026-12-03T01:53:54.000Z",
-          "publishedAtKst": "2026. 12. 03. 10:53",
-          "summary": "2 points, 1 comments",
-          "impact": 11,
-          "confidence": 52,
+          "url": "https://arells.com",
+          "publishedAt": "2026-12-05T21:41:39.000Z",
+          "publishedAtKst": "2026. 12. 06. 06:41",
+          "summary": "1 points, 0 comments",
+          "impact": 10,
+          "confidence": 53,
           "stance": "watch",
           "tags": [
-            "에이전트",
-            "코딩 에이전트"
+            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -468,14 +467,14 @@
       "title": "Toward a science of RL dynamics",
       "source": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
-      "impact": 36,
+      "impact": 32,
       "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.06258v1",
-      "impact": 34,
+      "impact": 31,
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
@@ -484,15 +483,8 @@
       "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.06281v1",
-      "impact": -2,
+      "impact": -1,
       "reason": "지연, 정체 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "source": "Hacker News",
-      "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-      "impact": -2,
-      "reason": "위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Was I wrong about open models & cyber risks?",
@@ -500,6 +492,13 @@
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "impact": 5,
       "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Comparing AI R&D compute caps and deployment lags",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
+      "impact": 5,
+      "reason": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
