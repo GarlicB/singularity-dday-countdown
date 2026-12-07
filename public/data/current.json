@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T22:10:19.521Z",
-  "generatedAtKst": "2026. 12. 07. 07:10",
-  "nextUpdateAt": "2026-12-07T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 07. 12:00",
+  "generatedAt": "2026-12-07T12:22:45.313Z",
+  "generatedAtKst": "2026. 12. 07. 21:22",
+  "nextUpdateAt": "2026-12-07T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 08. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,29 +12,29 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2033-04-16",
+    "medianDate": "2032-09-03",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-09-27",
-    "dday": 2323,
+    "rangeEnd": "2039-08-08",
+    "dday": 2097,
     "confidence": 76,
-    "deltaDays": -33,
+    "deltaDays": -40,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 72,
-    "temperature": 50,
+    "score": 77,
+    "temperature": 54,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 28,
-    "coldCount": 5,
-    "summary": "가속 신호 28건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 38,
+    "coldCount": 6,
+    "summary": "가속 신호 38건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
       "key": "model",
       "label": "신규 모델/벤치마크",
-      "value": 70,
-      "delta": 4,
+      "value": 76,
+      "delta": 5,
       "tone": "hot"
     },
     {
@@ -54,15 +54,15 @@
     {
       "key": "adoption",
       "label": "실사용/산업 도입",
-      "value": 82,
-      "delta": 6,
+      "value": 76,
+      "delta": 5,
       "tone": "hot"
     },
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 64,
-      "delta": 3,
+      "value": 70,
+      "delta": 4,
       "tone": "hot"
     }
   ],
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-04T16:00:00.000Z",
           "publishedAtKst": "2026. 12. 05. 01:00",
           "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-          "impact": 17,
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -165,8 +165,8 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 80,
-      "delta": 8,
+      "score": 76,
+      "delta": 7,
       "weight": 0.18,
       "confidence": 82,
       "trend": "hot",
@@ -178,7 +178,7 @@
           "publishedAt": "2026-12-04T15:11:24.000Z",
           "publishedAtKst": "2026. 12. 05. 00:11",
           "summary": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robust",
-          "impact": 33,
+          "impact": 27,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -196,7 +196,7 @@
           "publishedAt": "2026-12-03T16:46:24.000Z",
           "publishedAtKst": "2026. 12. 04. 01:46",
           "summary": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of ",
-          "impact": 22,
+          "impact": 17,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -214,7 +214,7 @@
           "publishedAt": "2026-12-03T16:57:23.000Z",
           "publishedAtKst": "2026. 12. 04. 01:57",
           "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk",
-          "impact": 21,
+          "impact": 16,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -267,100 +267,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 76,
-      "delta": 7,
+      "score": 83,
+      "delta": 8,
       "weight": 0.28,
-      "confidence": 84,
+      "confidence": 89,
       "trend": "hot",
       "items": [
         {
-          "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+          "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.06258v1",
-          "publishedAt": "2026-12-03T18:46:05.000Z",
-          "publishedAtKst": "2026. 12. 04. 03:46",
-          "summary": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to",
-          "impact": 22,
-          "confidence": 87,
+          "url": "http://arxiv.org/abs/2612.07862v1",
+          "publishedAt": "2026-12-04T17:40:19.000Z",
+          "publishedAtKst": "2026. 12. 05. 02:40",
+          "summary": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT",
+            "Gemini",
+            "Claude"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.07863v1",
+          "publishedAt": "2026-12-04T17:40:23.000Z",
+          "publishedAtKst": "2026. 12. 05. 02:40",
+          "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonab",
+          "impact": 25,
+          "confidence": 90,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "GPT",
+            "Claude",
+            "LLM"
+          ],
+          "why": "AGI, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.07885v1",
+          "publishedAt": "2026-12-04T17:55:23.000Z",
+          "publishedAtKst": "2026. 12. 05. 02:55",
+          "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-",
+          "impact": 23,
+          "confidence": 89,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "LLM",
+            "추론 벤치마크"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.07782v1",
+          "publishedAt": "2026-12-04T16:43:06.000Z",
+          "publishedAtKst": "2026. 12. 05. 01:43",
+          "summary": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture ",
+          "impact": 23,
+          "confidence": 89,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "추론",
-            "프런티어 모델",
-            "LLM"
+            "LLM",
+            "모델",
+            "벤치마크"
           ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Agentic Geometric Perception",
+          "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.06322v1",
-          "publishedAt": "2026-12-03T18:59:57.000Z",
-          "publishedAtKst": "2026. 12. 04. 03:59",
-          "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in ",
-          "impact": 21,
+          "url": "http://arxiv.org/abs/2612.07926v1",
+          "publishedAt": "2026-12-04T18:31:24.000Z",
+          "publishedAtKst": "2026. 12. 05. 03:31",
+          "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per prob",
+          "impact": 19,
           "confidence": 86,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "추론",
-            "코딩 에이전트",
-            "벤치마크"
+            "Claude",
+            "LLM",
+            "모델"
           ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.06312v1",
-          "publishedAt": "2026-12-03T18:59:23.000Z",
-          "publishedAtKst": "2026. 12. 04. 03:59",
-          "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typica",
-          "impact": 16,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "모델",
-            "추론 인프라",
-            "성능 향상"
-          ],
-          "why": "AGI, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.06293v1",
-          "publishedAt": "2026-12-03T18:56:49.000Z",
-          "publishedAtKst": "2026. 12. 04. 03:56",
-          "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically pla",
-          "impact": 15,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "추론",
-            "모델",
-            "벤치마크",
-            "SOTA"
-          ],
-          "why": "추론, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.06184v1",
-          "publishedAt": "2026-12-03T18:10:17.000Z",
-          "publishedAtKst": "2026. 12. 04. 03:10",
-          "summary": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of im",
-          "impact": 15,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "벤치마크",
-            "컴퓨트"
-          ],
-          "why": "AGI, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -368,21 +369,70 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 61,
-      "delta": 3,
+      "score": 76,
+      "delta": 7,
       "weight": 0.2,
-      "confidence": 53,
+      "confidence": 59,
       "trend": "hot",
       "items": [
+        {
+          "title": "Show HN: Takt, a job scheduler for coding agents across the computers you own",
+          "source": "Hacker News",
+          "url": "https://github.com/crmne/takt",
+          "publishedAt": "2026-12-07T12:04:27.000Z",
+          "publishedAtKst": "2026. 12. 07. 21:04",
+          "summary": "1 points, 0 comments",
+          "impact": 24,
+          "confidence": 64,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트",
+            "컴퓨트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: Agent Tabs – see which coding agent needs you, in IntelliJ tabs",
+          "source": "Hacker News",
+          "url": "https://github.com/seunggabi/jetbrains-agent-tabs",
+          "publishedAt": "2026-12-07T12:21:13.000Z",
+          "publishedAtKst": "2026. 12. 07. 21:21",
+          "summary": "1 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+          "source": "Hacker News",
+          "url": "https://www.youtube.com/watch?v=4mS7UvCFc6c",
+          "publishedAt": "2026-12-07T12:07:09.000Z",
+          "publishedAtKst": "2026. 12. 07. 21:07",
+          "summary": "1 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "SeniorGate – pre-registered benchmark of \"senior engineer\" skills for AI agents",
           "source": "Hacker News",
           "url": "https://github.com/moelsaka01/seniorgate",
           "publishedAt": "2026-12-06T19:59:25.000Z",
           "publishedAtKst": "2026. 12. 07. 04:59",
-          "summary": "1 points, 0 comments",
-          "impact": 16,
-          "confidence": 58,
+          "summary": "2 points, 0 comments",
+          "impact": 14,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -391,102 +441,54 @@
           "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Shoggoths: What Lovecraft's monsters tell us about Large Language Models (2023)",
+          "title": "Rethinking Code Complexity Through the Lens of Large Language Models",
           "source": "Hacker News",
-          "url": "https://www.programmablemutter.com/p/shoggoths-amongst-us",
-          "publishedAt": "2026-12-06T03:17:00.000Z",
-          "publishedAtKst": "2026. 12. 06. 12:17",
-          "summary": "2 points, 0 comments",
-          "impact": 11,
-          "confidence": 52,
-          "stance": "watch",
+          "url": "https://arxiv.org/abs/2602.07882",
+          "publishedAt": "2026-12-07T11:06:02.000Z",
+          "publishedAtKst": "2026. 12. 07. 20:06",
+          "summary": "3 points, 0 comments",
+          "impact": 12,
+          "confidence": 55,
+          "stance": "accelerate",
           "tags": [
             "LLM",
             "모델"
           ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
-          "source": "Hacker News",
-          "url": "https://github.com/gkasinath2020/dney-guard-chrome",
-          "publishedAt": "2026-12-03T22:28:16.000Z",
-          "publishedAtKst": "2026. 12. 04. 07:28",
-          "summary": "1 points, 0 comments",
-          "impact": 11,
-          "confidence": 51,
-          "stance": "watch",
-          "tags": [
-            "ChatGPT",
-            "GPT",
-            "Claude"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Multi-large language model systems exhibit robust semantic collapse",
-          "source": "Hacker News",
-          "url": "https://www.nature.com/articles/s42256-026-01345-2?error=cookies_not_supported&code=f3e262ef-4ad0-4a41-95b6-fccfdd7ca6ee",
-          "publishedAt": "2026-12-05T19:24:41.000Z",
-          "publishedAtKst": "2026. 12. 06. 04:24",
-          "summary": "11 points, 2 comments",
-          "impact": 10,
-          "confidence": 52,
-          "stance": "watch",
-          "tags": [
-            "LLM",
-            "모델"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50779744",
-          "publishedAt": "2026-12-06T00:57:40.000Z",
-          "publishedAtKst": "2026. 12. 06. 09:57",
-          "summary": "7 points, 10 comments",
-          "impact": 7,
-          "confidence": 50,
-          "stance": "watch",
-          "tags": [
-            "컴퓨트"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     }
   ],
   "topDrivers": [
     {
+      "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.07862v1",
+      "impact": 36,
+      "reason": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
       "title": "My AGI safety research: 2026 review, ’27 plans",
       "source": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
-      "impact": 33,
+      "impact": 27,
       "reason": "AGI, AGI 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Toward a science of RL dynamics",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
-      "impact": 22,
-      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.06258v1",
-      "impact": 22,
-      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.07863v1",
+      "impact": 25,
+      "reason": "AGI, GPT 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.06281v1",
-      "impact": 2,
-      "reason": "지연, 정체 이슈가 있어 감속 신호로 분류했습니다."
+      "url": "http://arxiv.org/abs/2612.07943v1",
+      "impact": -2,
+      "reason": "규제, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Was I wrong about open models & cyber risks?",
