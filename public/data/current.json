@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T07:22:40.724Z",
-  "generatedAtKst": "2026. 12. 11. 16:22",
-  "nextUpdateAt": "2026-12-11T09:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 11. 18:00",
+  "generatedAt": "2026-12-12T01:59:31.398Z",
+  "generatedAtKst": "2026. 12. 12. 10:59",
+  "nextUpdateAt": "2026-12-12T03:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 12. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-04-21",
+    "medianDate": "2032-07-20",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-03-26",
-    "dday": 1958,
+    "rangeEnd": "2039-06-24",
+    "dday": 2047,
     "confidence": 76,
-    "deltaDays": -45,
+    "deltaDays": -42,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 80,
-    "temperature": 57,
+    "score": 78,
+    "temperature": 55,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 44,
-    "coldCount": 9,
-    "summary": "가속 신호 44건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 45,
+    "coldCount": 6,
+    "summary": "가속 신호 45건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -71,8 +71,8 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 76,
-      "delta": 7,
+      "score": 75,
+      "delta": 6,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-09T22:30:00.000Z",
           "publishedAtKst": "2026. 12. 10. 07:30",
           "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-          "impact": 26,
+          "impact": 22,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -95,13 +95,29 @@
           "why": "에이전트, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "Introducing GPT‑6.3 Astra",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "publishedAt": "2026-12-11T19:00:00.000Z",
+          "publishedAtKst": "2026. 12. 12. 04:00",
+          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "impact": 19,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "GPT",
+            "모델"
+          ],
+          "why": "GPT, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "source": "OpenAI News",
           "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "publishedAt": "2026-12-09T18:00:00.000Z",
           "publishedAtKst": "2026. 12. 10. 03:00",
           "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "impact": 19,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -111,13 +127,13 @@
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Reconstructing molecular structures with AI",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "publishedAt": "2026-12-10T08:00:00.000Z",
-          "publishedAtKst": "2026. 12. 10. 17:00",
-          "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-          "impact": 16,
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "publishedAt": "2026-12-11T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 11. 09:00",
+          "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -126,36 +142,19 @@
           "why": "GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Millennium expands access to OpenAI models and expertise",
+          "title": "Reconstructing molecular structures with AI",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/millennium-expands-openai-access",
-          "publishedAt": "2026-12-08T05:00:00.000Z",
-          "publishedAtKst": "2026. 12. 08. 14:00",
-          "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-          "impact": 16,
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "publishedAtKst": "2026. 12. 10. 17:00",
+          "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "impact": 14,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "ChatGPT",
-            "GPT",
-            "모델"
+            "GPT"
           ],
-          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "publishedAt": "2026-12-09T16:00:00.000Z",
-          "publishedAtKst": "2026. 12. 10. 01:00",
-          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-          "impact": 15,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "GPT 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -163,12 +162,30 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 76,
+      "score": 79,
       "delta": 7,
       "weight": 0.18,
       "confidence": 82,
       "trend": "hot",
       "items": [
+        {
+          "title": "Ambitious mechanistic estimation",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+          "publishedAt": "2026-12-11T16:51:10.000Z",
+          "publishedAtKst": "2026. 12. 12. 01:51",
+          "summary": "This document lays out ARC's approach to indefinitely scalable alignment : how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system. [1] Many of the ideas here are ones we have be",
+          "impact": 36,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "초지능",
+            "자율성",
+            "추론"
+          ],
+          "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "The Stop AI Now (SAIN) Plan",
           "source": "Alignment Forum",
@@ -176,7 +193,7 @@
           "publishedAt": "2026-12-10T04:27:28.000Z",
           "publishedAtKst": "2026. 12. 10. 13:27",
           "summary": "This is a copy of my essay The SAIN Plan . I've also Tweeted about it here . --------------------------------------------------------------------------------------------------- The world should seek to coordinate around ",
-          "impact": 27,
+          "impact": 23,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -240,24 +257,6 @@
             "프런티어 모델"
           ],
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
-          "publishedAt": "2026-12-03T16:57:23.000Z",
-          "publishedAtKst": "2026. 12. 04. 01:57",
-          "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk",
-          "impact": 14,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "자율성",
-            "추론"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -265,8 +264,8 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 93,
-      "delta": 11,
+      "score": 91,
+      "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
@@ -314,7 +313,7 @@
           "publishedAt": "2026-12-10T18:05:50.000Z",
           "publishedAtKst": "2026. 12. 11. 03:05",
           "summary": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July ",
-          "impact": 36,
+          "impact": 32,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -332,7 +331,7 @@
           "publishedAt": "2026-12-10T18:58:48.000Z",
           "publishedAtKst": "2026. 12. 11. 03:58",
           "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively,",
-          "impact": 35,
+          "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -350,7 +349,7 @@
           "publishedAt": "2026-12-10T18:21:41.000Z",
           "publishedAtKst": "2026. 12. 11. 03:21",
           "summary": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate ",
-          "impact": 34,
+          "impact": 29,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -367,29 +366,12 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 72,
-      "delta": 6,
+      "score": 64,
+      "delta": 4,
       "weight": 0.2,
-      "confidence": 57,
+      "confidence": 54,
       "trend": "hot",
       "items": [
-        {
-          "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
-          "source": "Hacker News",
-          "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
-          "publishedAt": "2026-12-10T17:05:11.000Z",
-          "publishedAtKst": "2026. 12. 11. 02:05",
-          "summary": "2 points, 0 comments",
-          "impact": 19,
-          "confidence": 60,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "LLM",
-            "벤치마크"
-          ],
-          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
-        },
         {
           "title": "Show HN: Benchmarking LLM monitors that guard an AI agent's payments",
           "source": "Hacker News",
@@ -397,8 +379,8 @@
           "publishedAt": "2026-12-10T12:26:30.000Z",
           "publishedAtKst": "2026. 12. 10. 21:26",
           "summary": "1 points, 0 comments",
-          "impact": 18,
-          "confidence": 59,
+          "impact": 15,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -413,9 +395,9 @@
           "url": "https://pgstack.io/?product=access",
           "publishedAt": "2026-12-10T16:08:46.000Z",
           "publishedAtKst": "2026. 12. 11. 01:08",
-          "summary": "1 points, 0 comments",
-          "impact": 17,
-          "confidence": 58,
+          "summary": "2 points, 0 comments",
+          "impact": 14,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -424,34 +406,50 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models",
+          "source": "Hacker News",
+          "url": "https://github.com/SamsungLabs/NanoQuant",
+          "publishedAt": "2026-12-11T19:21:30.000Z",
+          "publishedAtKst": "2026. 12. 12. 04:21",
+          "summary": "1 points, 1 comments",
+          "impact": 11,
+          "confidence": 54,
+          "stance": "watch",
+          "tags": [
+            "LLM",
+            "모델"
+          ],
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+        },
+        {
+          "title": "YaRN: Efficient Context Window Extension of Large Language Models",
+          "source": "Hacker News",
+          "url": "https://arxiv.org/abs/2309.00071",
+          "publishedAt": "2026-12-11T19:18:34.000Z",
+          "publishedAtKst": "2026. 12. 12. 04:18",
+          "summary": "1 points, 0 comments",
+          "impact": 11,
+          "confidence": 54,
+          "stance": "watch",
+          "tags": [
+            "LLM",
+            "모델"
+          ],
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+        },
+        {
           "title": "Show HN: Benchmarking six Java AI agent libs on scripted local server",
           "source": "Hacker News",
           "url": "https://github.com/standardapplied/helios-benchmark",
           "publishedAt": "2026-12-10T03:03:16.000Z",
           "publishedAtKst": "2026. 12. 10. 12:03",
           "summary": "1 points, 2 comments",
-          "impact": 13,
-          "confidence": 54,
-          "stance": "accelerate",
+          "impact": 11,
+          "confidence": 52,
+          "stance": "watch",
           "tags": [
             "에이전트",
             "벤치마크"
-          ],
-          "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Are You Smarter Than a Large Language Model?",
-          "source": "Hacker News",
-          "url": "https://areyousmarterthanalargelanguagemodel.com/",
-          "publishedAt": "2026-12-10T16:55:44.000Z",
-          "publishedAtKst": "2026. 12. 11. 01:55",
-          "summary": "2 points, 0 comments",
-          "impact": 11,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "LLM",
-            "모델"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -459,6 +457,13 @@
     }
   ],
   "topDrivers": [
+    {
+      "title": "Ambitious mechanistic estimation",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+      "impact": 36,
+      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+    },
     {
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
       "source": "arXiv",
@@ -472,13 +477,6 @@
       "url": "http://arxiv.org/abs/2612.17333v1",
       "impact": 36,
       "reason": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.17223v1",
-      "impact": 36,
-      "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
@@ -486,22 +484,22 @@
       "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.17306v1",
-      "impact": -2,
+      "impact": 0,
       "reason": "안전 이슈, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
-      "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
-      "source": "Hacker News",
-      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
-      "impact": -2,
-      "reason": "위험 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Was I wrong about open models & cyber risks?",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+      "impact": 5,
+      "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
-      "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.17207v1",
-      "impact": 2,
-      "reason": "위험 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Comparing AI R&D compute caps and deployment lags",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
+      "impact": 5,
+      "reason": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
