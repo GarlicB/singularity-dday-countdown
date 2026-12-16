@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T15:10:04.809Z",
-  "generatedAtKst": "2026. 12. 16. 00:10",
-  "nextUpdateAt": "2026-12-15T21:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 16. 06:00",
+  "generatedAt": "2026-12-16T09:22:32.796Z",
+  "generatedAtKst": "2026. 12. 16. 18:22",
+  "nextUpdateAt": "2026-12-16T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 17. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,29 +12,29 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-07-20",
-    "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-06-24",
-    "dday": 2044,
+    "medianDate": "2033-08-29",
+    "rangeStart": "2027-07-02",
+    "rangeEnd": "2039-10-27",
+    "dday": 2448,
     "confidence": 76,
-    "deltaDays": -42,
+    "deltaDays": -28,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 78,
-    "temperature": 55,
+    "score": 69,
+    "temperature": 47,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 44,
-    "coldCount": 7,
-    "summary": "가속 신호 44건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 22,
+    "coldCount": 3,
+    "summary": "가속 신호 22건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
       "key": "model",
       "label": "신규 모델/벤치마크",
-      "value": 58,
-      "delta": 2,
+      "value": 82,
+      "delta": 6,
       "tone": "hot"
     },
     {
@@ -47,8 +47,8 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 58,
-      "delta": 2,
+      "value": 64,
+      "delta": 3,
       "tone": "hot"
     },
     {
@@ -61,8 +61,8 @@
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 64,
-      "delta": 3,
+      "value": 88,
+      "delta": 8,
       "tone": "hot"
     }
   ],
@@ -71,7 +71,7 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 78,
+      "score": 77,
       "delta": 7,
       "weight": 0.34,
       "confidence": 92,
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-14T12:00:00.000Z",
           "publishedAtKst": "2026. 12. 14. 21:00",
           "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "impact": 28,
+          "impact": 24,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +100,7 @@
           "publishedAt": "2026-12-14T20:00:00.000Z",
           "publishedAtKst": "2026. 12. 15. 05:00",
           "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "impact": 21,
+          "impact": 19,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -115,7 +115,7 @@
           "publishedAt": "2026-12-14T18:00:00.000Z",
           "publishedAtKst": "2026. 12. 15. 03:00",
           "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "impact": 21,
+          "impact": 19,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -125,34 +125,35 @@
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "publishedAt": "2026-12-15T06:00:00.000Z",
-          "publishedAtKst": "2026. 12. 15. 15:00",
-          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "publishedAt": "2026-12-15T09:55:26.000Z",
+          "publishedAtKst": "2026. 12. 15. 18:55",
+          "summary": "",
+          "impact": 18,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "Gemini",
+            "모델"
+          ],
+          "why": "Gemini, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "publishedAt": "2026-12-15T17:53:30.000Z",
+          "publishedAtKst": "2026. 12. 16. 02:53",
+          "summary": "",
           "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "에이전트"
+            "Gemini"
           ],
-          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-          "publishedAt": "2026-12-14T00:00:00.000Z",
-          "publishedAtKst": "2026. 12. 14. 09:00",
-          "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-          "impact": 15,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -160,12 +161,30 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 76,
+      "score": 79,
       "delta": 7,
       "weight": 0.18,
       "confidence": 82,
       "trend": "hot",
       "items": [
+        {
+          "title": "Current Research Threads in Agent Foundations at Resolution",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+          "publishedAt": "2026-12-16T01:19:29.000Z",
+          "publishedAtKst": "2026. 12. 16. 10:19",
+          "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had inform",
+          "impact": 36,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "초지능",
+            "에이전트",
+            "자율성"
+          ],
+          "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
           "source": "Alignment Forum",
@@ -173,7 +192,7 @@
           "publishedAt": "2026-12-12T14:06:06.000Z",
           "publishedAtKst": "2026. 12. 12. 23:06",
           "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Under",
-          "impact": 26,
+          "impact": 18,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -191,7 +210,7 @@
           "publishedAt": "2026-12-11T16:51:10.000Z",
           "publishedAtKst": "2026. 12. 12. 01:51",
           "summary": "This document lays out ARC's approach to indefinitely scalable alignment : how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system. [1] Many of the ideas here are ones we have be",
-          "impact": 19,
+          "impact": 18,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -237,24 +256,6 @@
             "프런티어 모델"
           ],
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
-          "publishedAt": "2026-12-03T16:57:23.000Z",
-          "publishedAtKst": "2026. 12. 04. 01:57",
-          "summary": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk",
-          "impact": 14,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "자율성",
-            "추론"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -262,101 +263,24 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 89,
-      "delta": 10,
+      "score": 53,
+      "delta": 1,
       "weight": 0.28,
-      "confidence": 92,
-      "trend": "hot",
+      "confidence": 65,
+      "trend": "watch",
       "items": [
         {
-          "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.22933v1",
-          "publishedAt": "2026-12-14T18:57:06.000Z",
-          "publishedAtKst": "2026. 12. 15. 03:57",
-          "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agen",
-          "impact": 36,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "자율성",
-            "자기개선",
-            "모델"
-          ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Weight-Space Programming Needs a Standard Library",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.22773v1",
-          "publishedAt": "2026-12-14T17:43:06.000Z",
-          "publishedAtKst": "2026. 12. 15. 02:43",
-          "summary": "Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five",
-          "impact": 36,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "자율성",
-            "추론",
-            "GPT"
-          ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.22953v1",
-          "publishedAt": "2026-12-14T18:59:16.000Z",
-          "publishedAtKst": "2026. 12. 15. 03:59",
-          "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a d",
-          "impact": 28,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "모델",
-            "SOTA"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.22802v1",
-          "publishedAt": "2026-12-14T17:55:25.000Z",
-          "publishedAtKst": "2026. 12. 15. 02:55",
-          "summary": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serv",
-          "impact": 28,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "추론",
-            "모델",
-            "코딩 성능"
-          ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.22794v1",
-          "publishedAt": "2026-12-14T17:51:40.000Z",
-          "publishedAtKst": "2026. 12. 15. 02:51",
-          "summary": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must",
-          "impact": 27,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "추론",
-            "LLM",
-            "모델"
-          ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+          "title": "최신 논문 수집이 비어 있으면 이전 스냅샷과 보수 점수를 우선합니다",
+          "source": "arXiv 점검",
+          "url": "https://arxiv.org/list/cs.AI/recent",
+          "publishedAt": "2026-12-16T09:22:32.796Z",
+          "publishedAtKst": "2026. 12. 16. 18:22",
+          "summary": "논문 수 자체보다 에이전트, 추론, 자동 연구, 벤치마크 변화 키워드를 가중합니다.",
+          "impact": 5,
+          "confidence": 65,
+          "stance": "watch",
+          "tags": [],
+          "why": "큰 날짜 변동보다는 관측 로그에 반영할 신호입니다."
         }
       ]
     },
@@ -364,80 +288,83 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 62,
-      "delta": 3,
+      "score": 71,
+      "delta": 5,
       "weight": 0.2,
-      "confidence": 54,
+      "confidence": 57,
       "trend": "hot",
       "items": [
         {
-          "title": "Show HN: Beating Gemini 4, GPT Realtime, Qwen 3.8 on multi-speaker live dubbing",
+          "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
           "source": "Hacker News",
-          "url": "https://github.com/croondottv/live-dubbing-benchmark",
-          "publishedAt": "2026-12-15T14:58:18.000Z",
-          "publishedAtKst": "2026. 12. 15. 23:58",
-          "summary": "1 points, 0 comments",
-          "impact": 17,
-          "confidence": 59,
+          "url": "https://osworld-v2.xlang.ai/",
+          "publishedAt": "2026-12-16T02:52:53.000Z",
+          "publishedAtKst": "2026. 12. 16. 11:52",
+          "summary": "2 points, 0 comments",
+          "impact": 20,
+          "confidence": 61,
           "stance": "accelerate",
           "tags": [
-            "GPT",
-            "Gemini"
+            "에이전트",
+            "벤치마크",
+            "컴퓨트"
           ],
-          "why": "GPT, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "7 Godlike AI Breakthroughs of 2026 (and Why 2027 Changes Everything) [video]",
+          "title": "Funkingrounds Friday Night Funkin' 3 is magic Designed for Windows 95 or later",
           "source": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=cSunn5adu0w",
-          "publishedAt": "2026-12-15T14:56:43.000Z",
-          "publishedAtKst": "2026. 12. 15. 23:56",
+          "url": "https://funkinaa.neocities.org/",
+          "publishedAt": "2026-12-16T08:11:43.000Z",
+          "publishedAtKst": "2026. 12. 16. 17:11",
           "summary": "1 points, 0 comments",
-          "impact": 11,
-          "confidence": 54,
-          "stance": "watch",
+          "impact": 16,
+          "confidence": 58,
+          "stance": "accelerate",
           "tags": [
-            "돌파"
+            "AGI"
           ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "why": "AGI 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Agent Infrastructure Primitives for 2027",
+          "title": "Benchmarking AI agents vs. a human ad team on real Meta ads, with real money",
           "source": "Hacker News",
-          "url": "https://www.evantahler.com/blog/post/2026-12-13-agent-infrastructure-primitives-for-2027",
-          "publishedAt": "2026-12-15T15:05:45.000Z",
-          "publishedAtKst": "2026. 12. 16. 00:05",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
-          "source": "Hacker News",
-          "url": "https://github.com/Tibab222/cvMaker",
-          "publishedAt": "2026-12-15T15:03:55.000Z",
-          "publishedAtKst": "2026. 12. 16. 00:03",
-          "summary": "3 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "Claude"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Show HN: Blockwatch – Deterministic checks for rules you put in AGENTS.md",
-          "source": "Hacker News",
-          "url": "https://blockwatch.sh/",
-          "publishedAt": "2026-12-15T14:55:57.000Z",
-          "publishedAtKst": "2026. 12. 15. 23:55",
+          "url": "https://twitter.com/cliffweitzman/status/2132875837326205260",
+          "publishedAt": "2026-12-15T17:20:10.000Z",
+          "publishedAtKst": "2026. 12. 16. 02:20",
           "summary": "1 points, 1 comments",
+          "impact": 14,
+          "confidence": 56,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "벤치마크"
+          ],
+          "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own CoT",
+          "source": "Hacker News",
+          "url": "https://chrisg777.github.io/blog/2026/dissociated-reasoning/",
+          "publishedAt": "2026-12-16T07:54:24.000Z",
+          "publishedAtKst": "2026. 12. 16. 16:54",
+          "summary": "1 points, 0 comments",
+          "impact": 13,
+          "confidence": 56,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "모델"
+          ],
+          "why": "추론, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
+          "source": "Hacker News",
+          "url": "https://github.com/bzdvdn/reactifact",
+          "publishedAt": "2026-12-16T09:21:31.000Z",
+          "publishedAtKst": "2026. 12. 16. 18:21",
+          "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
@@ -451,41 +378,34 @@
   ],
   "topDrivers": [
     {
-      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.22933v1",
+      "title": "Current Research Threads in Agent Foundations at Resolution",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
       "impact": 36,
-      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "Weight-Space Programming Needs a Standard Library",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.22773v1",
-      "impact": 36,
-      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "Preserving human understanding in the age of superintelligence",
       "source": "OpenAI News",
       "url": "https://openai.com/index/preserving-human-understanding",
-      "impact": 28,
+      "impact": 24,
       "reason": "초지능, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
+      "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+      "source": "Hacker News",
+      "url": "https://osworld-v2.xlang.ai/",
+      "impact": 20,
+      "reason": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.22916v1",
-      "impact": 1,
-      "reason": "위험, 지연 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.22788v1",
-      "impact": 3,
-      "reason": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+      "source": "Hacker News",
+      "url": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+      "impact": 2,
+      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Was I wrong about open models & cyber risks?",
@@ -493,6 +413,13 @@
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "impact": 5,
       "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Comparing AI R&D compute caps and deployment lags",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
+      "impact": 5,
+      "reason": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
