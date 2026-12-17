@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T09:02:35.371Z",
-  "generatedAtKst": "2026. 12. 17. 18:02",
-  "nextUpdateAt": "2026-12-17T15:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 18. 00:00",
+  "generatedAt": "2026-12-17T19:28:02.272Z",
+  "generatedAtKst": "2026. 12. 18. 04:28",
+  "nextUpdateAt": "2026-12-17T21:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 18. 06:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-09-03",
+    "medianDate": "2032-04-21",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-08-08",
-    "dday": 2087,
+    "rangeEnd": "2039-03-26",
+    "dday": 1952,
     "confidence": 76,
-    "deltaDays": -40,
+    "deltaDays": -45,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 77,
-    "temperature": 54,
+    "score": 80,
+    "temperature": 57,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 52,
-    "coldCount": 6,
-    "summary": "가속 신호 52건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 55,
+    "coldCount": 5,
+    "summary": "가속 신호 55건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -71,12 +71,44 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 75,
-      "delta": 6,
+      "score": 76,
+      "delta": 7,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
       "items": [
+        {
+          "title": "Global post-election report",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/global-post-election-report",
+          "publishedAt": "2026-12-17T17:00:00.000Z",
+          "publishedAtKst": "2026. 12. 18. 02:00",
+          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "impact": 23,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "source": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 17. 09:00",
+          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "impact": 21,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Preserving human understanding in the age of superintelligence",
           "source": "OpenAI News",
@@ -84,7 +116,7 @@
           "publishedAt": "2026-12-14T12:00:00.000Z",
           "publishedAtKst": "2026. 12. 14. 21:00",
           "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "impact": 20,
+          "impact": 18,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +132,7 @@
           "publishedAt": "2026-12-14T20:00:00.000Z",
           "publishedAtKst": "2026. 12. 15. 05:00",
           "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "impact": 16,
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -115,7 +147,7 @@
           "publishedAt": "2026-12-14T18:00:00.000Z",
           "publishedAtKst": "2026. 12. 15. 03:00",
           "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "impact": 16,
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -123,37 +155,6 @@
             "GPT"
           ],
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "publishedAt": "2026-12-16T20:03:38.000Z",
-          "publishedAtKst": "2026. 12. 17. 05:03",
-          "summary": "",
-          "impact": 16,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "Gemini"
-          ],
-          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Gemini Decision 2: A frontier decision model",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "publishedAt": "2026-12-15T09:55:26.000Z",
-          "publishedAtKst": "2026. 12. 15. 18:55",
-          "summary": "",
-          "impact": 16,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "Gemini",
-            "모델"
-          ],
-          "why": "Gemini, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -263,30 +264,12 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 90,
+      "score": 88,
       "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
       "items": [
-        {
-          "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.27115v1",
-          "publishedAt": "2026-12-16T18:20:35.000Z",
-          "publishedAtKst": "2026. 12. 17. 03:20",
-          "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return imag",
-          "impact": 36,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "추론",
-            "모델",
-            "벤치마크"
-          ],
-          "why": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
         {
           "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
           "source": "arXiv",
@@ -306,13 +289,31 @@
           "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.27115v1",
+          "publishedAt": "2026-12-16T18:20:35.000Z",
+          "publishedAtKst": "2026. 12. 17. 03:20",
+          "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return imag",
+          "impact": 34,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "추론",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.27098v1",
           "publishedAt": "2026-12-16T18:10:35.000Z",
           "publishedAtKst": "2026. 12. 17. 03:10",
           "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either f",
-          "impact": 30,
+          "impact": 28,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -330,7 +331,7 @@
           "publishedAt": "2026-12-16T18:04:13.000Z",
           "publishedAtKst": "2026. 12. 17. 03:04",
           "summary": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the b",
-          "impact": 29,
+          "impact": 27,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -348,7 +349,7 @@
           "publishedAt": "2026-12-16T17:44:31.000Z",
           "publishedAtKst": "2026. 12. 17. 02:44",
           "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opport",
-          "impact": 29,
+          "impact": 27,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -365,21 +366,53 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 59,
-      "delta": 2,
+      "score": 75,
+      "delta": 6,
       "weight": 0.2,
-      "confidence": 55,
+      "confidence": 58,
       "trend": "hot",
       "items": [
         {
-          "title": "Easily run coding agents inside Apple Container VMs",
+          "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
           "source": "Hacker News",
-          "url": "https://magicmtn.ai/docs/open-source/guides/modal-apple-container/",
-          "publishedAt": "2026-12-16T16:10:02.000Z",
-          "publishedAtKst": "2026. 12. 17. 01:10",
-          "summary": "1 points, 0 comments",
-          "impact": 17,
-          "confidence": 58,
+          "url": "https://github.com/Muxlio/muxlio",
+          "publishedAt": "2026-12-17T18:59:04.000Z",
+          "publishedAtKst": "2026. 12. 18. 03:59",
+          "summary": "8 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: profiler-md – Let your coding agent read performance profiles",
+          "source": "Hacker News",
+          "url": "https://github.com/TomerAberbach/profiler-md",
+          "publishedAt": "2026-12-17T15:52:11.000Z",
+          "publishedAtKst": "2026. 12. 18. 00:52",
+          "summary": "2 points, 0 comments",
+          "impact": 18,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+          "source": "Hacker News",
+          "url": "https://www.dockazor.com/",
+          "publishedAt": "2026-12-17T14:55:13.000Z",
+          "publishedAtKst": "2026. 12. 17. 23:55",
+          "summary": "2 points, 1 comments",
+          "impact": 18,
+          "confidence": 60,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -394,8 +427,8 @@
           "publishedAt": "2026-12-16T02:52:53.000Z",
           "publishedAtKst": "2026. 12. 16. 11:52",
           "summary": "2 points, 0 comments",
-          "impact": 16,
-          "confidence": 57,
+          "impact": 15,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -405,51 +438,20 @@
           "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Benchmarking AI agents vs. a human ad team on real Meta ads, with real money",
+          "title": "Easily run coding agents inside Apple Container VMs",
           "source": "Hacker News",
-          "url": "https://twitter.com/cliffweitzman/status/2132875837326205260",
-          "publishedAt": "2026-12-15T17:20:10.000Z",
-          "publishedAtKst": "2026. 12. 16. 02:20",
-          "summary": "1 points, 1 comments",
-          "impact": 12,
-          "confidence": 52,
+          "url": "https://magicmtn.ai/docs/open-source/guides/modal-apple-container/",
+          "publishedAt": "2026-12-16T16:10:02.000Z",
+          "publishedAtKst": "2026. 12. 17. 01:10",
+          "summary": "1 points, 0 comments",
+          "impact": 15,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "벤치마크"
+            "코딩 에이전트"
           ],
-          "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
-          "source": "Hacker News",
-          "url": "https://balance0014.github.io/post-quantum-blockchains/",
-          "publishedAt": "2026-12-17T08:50:42.000Z",
-          "publishedAtKst": "2026. 12. 17. 17:50",
-          "summary": "1 points, 0 comments",
-          "impact": -11,
-          "confidence": 56,
-          "stance": "decelerate",
-          "tags": [
-            "공격/악용"
-          ],
-          "why": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
-        },
-        {
-          "title": "Large language models can rewrite their own weights",
-          "source": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=_Fzmfsmu_9w",
-          "publishedAt": "2026-12-16T16:21:22.000Z",
-          "publishedAtKst": "2026. 12. 17. 01:21",
-          "summary": "1 points, 0 comments",
-          "impact": 11,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "LLM",
-            "모델"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     }
@@ -463,41 +465,41 @@
       "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.27115v1",
-      "impact": 36,
-      "reason": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
       "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.27086v1",
       "impact": 36,
       "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.27115v1",
+      "impact": 34,
+      "reason": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
-      "source": "Hacker News",
-      "url": "https://balance0014.github.io/post-quantum-blockchains/",
-      "impact": -11,
-      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
       "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.27093v1",
-      "impact": -4,
+      "impact": -3,
       "reason": "공격/악용, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
-      "title": "I initialized a Git repo in my web root and an agentic attacker walked right in)",
+      "title": "Diverting attacker agents into a fake GPU cluster",
       "source": "Hacker News",
-      "url": "https://medium.com/@johnweidner_88415/from-do-ducks-fly-to-agents-that-write-code-and-break-in-bdce6df91328",
+      "url": "https://helix.ml/blog/diversion-and-inclusion",
       "impact": 3,
       "reason": "공격/악용 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Was I wrong about open models & cyber risks?",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+      "impact": 5,
+      "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
