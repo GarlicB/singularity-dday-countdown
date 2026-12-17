@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T22:26:20.689Z",
-  "generatedAtKst": "2026. 12. 17. 07:26",
-  "nextUpdateAt": "2026-12-17T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 17. 12:00",
+  "generatedAt": "2026-12-17T09:02:35.371Z",
+  "generatedAtKst": "2026. 12. 17. 18:02",
+  "nextUpdateAt": "2026-12-17T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 18. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,29 +12,29 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-07-20",
+    "medianDate": "2032-09-03",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-06-24",
-    "dday": 2043,
+    "rangeEnd": "2039-08-08",
+    "dday": 2087,
     "confidence": 76,
-    "deltaDays": -42,
+    "deltaDays": -40,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 78,
-    "temperature": 55,
+    "score": 77,
+    "temperature": 54,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 48,
-    "coldCount": 7,
-    "summary": "가속 신호 48건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 52,
+    "coldCount": 6,
+    "summary": "가속 신호 52건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
       "key": "model",
       "label": "신규 모델/벤치마크",
-      "value": 70,
-      "delta": 4,
+      "value": 82,
+      "delta": 6,
       "tone": "hot"
     },
     {
@@ -47,22 +47,22 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 52,
-      "delta": 0,
-      "tone": "watch"
+      "value": 58,
+      "delta": 2,
+      "tone": "hot"
     },
     {
       "key": "adoption",
       "label": "실사용/산업 도입",
-      "value": 82,
-      "delta": 6,
+      "value": 88,
+      "delta": 8,
       "tone": "hot"
     },
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 76,
-      "delta": 5,
+      "value": 88,
+      "delta": 8,
       "tone": "hot"
     }
   ],
@@ -71,8 +71,8 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 76,
-      "delta": 7,
+      "score": 75,
+      "delta": 6,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-14T12:00:00.000Z",
           "publishedAtKst": "2026. 12. 14. 21:00",
           "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "impact": 22,
+          "impact": 20,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +100,7 @@
           "publishedAt": "2026-12-14T20:00:00.000Z",
           "publishedAtKst": "2026. 12. 15. 05:00",
           "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-          "impact": 17,
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -115,7 +115,7 @@
           "publishedAt": "2026-12-14T18:00:00.000Z",
           "publishedAtKst": "2026. 12. 15. 03:00",
           "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "impact": 17,
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -140,19 +140,20 @@
           "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "title": "Gemini Decision 2: A frontier decision model",
           "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "publishedAt": "2026-12-16T16:00:35.000Z",
-          "publishedAtKst": "2026. 12. 17. 01:00",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "publishedAt": "2026-12-15T09:55:26.000Z",
+          "publishedAtKst": "2026. 12. 15. 18:55",
           "summary": "",
           "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "Gemini"
+            "Gemini",
+            "모델"
           ],
-          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "Gemini, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -262,101 +263,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 87,
-      "delta": 9,
+      "score": 90,
+      "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
       "items": [
         {
-          "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+          "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.25122v1",
-          "publishedAt": "2026-12-15T18:54:04.000Z",
-          "publishedAtKst": "2026. 12. 16. 03:54",
-          "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising succes",
-          "impact": 33,
+          "url": "http://arxiv.org/abs/2612.27115v1",
+          "publishedAt": "2026-12-16T18:20:35.000Z",
+          "publishedAtKst": "2026. 12. 17. 03:20",
+          "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return imag",
+          "impact": 36,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "자율성",
-            "자기개선",
-            "모델"
-          ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.25099v1",
-          "publishedAt": "2026-12-15T18:44:49.000Z",
-          "publishedAtKst": "2026. 12. 16. 03:44",
-          "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained",
-          "impact": 29,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
+            "AGI",
             "추론",
-            "LLM",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.27086v1",
+          "publishedAt": "2026-12-16T18:05:17.000Z",
+          "publishedAtKst": "2026. 12. 17. 03:05",
+          "summary": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated qu",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "프런티어 모델",
+            "코딩 에이전트",
             "모델"
           ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+          "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.25078v1",
-          "publishedAt": "2026-12-15T18:38:29.000Z",
-          "publishedAtKst": "2026. 12. 16. 03:38",
-          "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, th",
-          "impact": 29,
+          "url": "http://arxiv.org/abs/2612.27098v1",
+          "publishedAt": "2026-12-16T18:10:35.000Z",
+          "publishedAtKst": "2026. 12. 17. 03:10",
+          "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either f",
+          "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
-            "LLM",
-            "모델",
-            "벤치마크",
-            "컴퓨트"
-          ],
-          "why": "LLM, LLM 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.24958v1",
-          "publishedAt": "2026-12-15T17:38:39.000Z",
-          "publishedAtKst": "2026. 12. 16. 02:38",
-          "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To ad",
-          "impact": 29,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "자기개선",
-            "벤치마크",
-            "컴퓨트"
-          ],
-          "why": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.25148v1",
-          "publishedAt": "2026-12-15T18:59:39.000Z",
-          "publishedAtKst": "2026. 12. 16. 03:59",
-          "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with sim",
-          "impact": 27,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
+            "추론",
             "LLM",
             "모델",
             "멀티모달"
           ],
-          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "추론, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.27085v1",
+          "publishedAt": "2026-12-16T18:04:13.000Z",
+          "publishedAtKst": "2026. 12. 17. 03:04",
+          "summary": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the b",
+          "impact": 29,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "LLM",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "추론, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.27039v1",
+          "publishedAt": "2026-12-16T17:44:31.000Z",
+          "publishedAtKst": "2026. 12. 17. 02:44",
+          "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opport",
+          "impact": 29,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "자율성",
+            "GPT",
+            "LLM",
+            "모델"
+          ],
+          "why": "자율성, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -364,10 +365,10 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 68,
-      "delta": 5,
+      "score": 59,
+      "delta": 2,
       "weight": 0.2,
-      "confidence": 56,
+      "confidence": 55,
       "trend": "hot",
       "items": [
         {
@@ -377,8 +378,8 @@
           "publishedAt": "2026-12-16T16:10:02.000Z",
           "publishedAtKst": "2026. 12. 17. 01:10",
           "summary": "1 points, 0 comments",
-          "impact": 18,
-          "confidence": 60,
+          "impact": 17,
+          "confidence": 58,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -393,8 +394,8 @@
           "publishedAt": "2026-12-16T02:52:53.000Z",
           "publishedAtKst": "2026. 12. 16. 11:52",
           "summary": "2 points, 0 comments",
-          "impact": 18,
-          "confidence": 59,
+          "impact": 16,
+          "confidence": 57,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -410,14 +411,29 @@
           "publishedAt": "2026-12-15T17:20:10.000Z",
           "publishedAtKst": "2026. 12. 16. 02:20",
           "summary": "1 points, 1 comments",
-          "impact": 13,
-          "confidence": 54,
+          "impact": 12,
+          "confidence": 52,
           "stance": "accelerate",
           "tags": [
             "에이전트",
             "벤치마크"
           ],
           "why": "에이전트, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
+          "source": "Hacker News",
+          "url": "https://balance0014.github.io/post-quantum-blockchains/",
+          "publishedAt": "2026-12-17T08:50:42.000Z",
+          "publishedAtKst": "2026. 12. 17. 17:50",
+          "summary": "1 points, 0 comments",
+          "impact": -11,
+          "confidence": 56,
+          "stance": "decelerate",
+          "tags": [
+            "공격/악용"
+          ],
+          "why": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
         },
         {
           "title": "Large language models can rewrite their own weights",
@@ -427,26 +443,11 @@
           "publishedAtKst": "2026. 12. 17. 01:21",
           "summary": "1 points, 0 comments",
           "impact": 11,
-          "confidence": 54,
+          "confidence": 53,
           "stance": "watch",
           "tags": [
             "LLM",
             "모델"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "AI Agents Create Painting with Human-Like Brushwork",
-          "source": "Hacker News",
-          "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-          "publishedAt": "2026-12-16T22:20:02.000Z",
-          "publishedAtKst": "2026. 12. 17. 07:20",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -462,41 +463,41 @@
       "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.25122v1",
-      "impact": 33,
-      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.27115v1",
+      "impact": 36,
+      "reason": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.25099v1",
-      "impact": 29,
-      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.27086v1",
+      "impact": 36,
+      "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.25084v1",
-      "impact": 0,
-      "reason": "규제, 전력 병목 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Show HN: An open tracker of which blockchains can resist quantum attacks",
+      "source": "Hacker News",
+      "url": "https://balance0014.github.io/post-quantum-blockchains/",
+      "impact": -11,
+      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
-      "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
+      "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.25035v1",
+      "url": "http://arxiv.org/abs/2612.27093v1",
+      "impact": -4,
+      "reason": "공격/악용, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "I initialized a Git repo in my web root and an agentic attacker walked right in)",
+      "source": "Hacker News",
+      "url": "https://medium.com/@johnweidner_88415/from-do-ducks-fly-to-agents-that-write-code-and-break-in-bdce6df91328",
       "impact": 3,
       "reason": "공격/악용 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.25141v1",
-      "impact": 4,
-      "reason": "안전 이슈, 개선 부족 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
