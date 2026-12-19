@@ -1,15 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-16T10:21:55.559Z",
-    "generatedAtKst": "2026. 11. 16. 19:21",
-    "score": 77,
-    "temperature": 54,
-    "season": "여름",
-    "medianDate": "2032-09-03",
-    "dday": 2118,
-    "confidence": 76
-  },
-  {
     "generatedAt": "2026-11-16T23:34:53.544Z",
     "generatedAtKst": "2026. 11. 17. 08:34",
     "score": 76,
@@ -597,6 +587,16 @@
     "season": "여름",
     "medianDate": "2032-07-20",
     "dday": 2041,
+    "confidence": 76
+  },
+  {
+    "generatedAt": "2026-12-18T23:59:50.817Z",
+    "generatedAtKst": "2026. 12. 19. 08:59",
+    "score": 79,
+    "temperature": 56,
+    "season": "여름",
+    "medianDate": "2032-06-05",
+    "dday": 1996,
     "confidence": 76
   }
 ]
