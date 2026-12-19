@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T08:47:00.951Z",
-  "generatedAtKst": "2026. 12. 19. 17:47",
-  "nextUpdateAt": "2026-12-19T09:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 19. 18:00",
+  "generatedAt": "2026-12-19T14:48:41.261Z",
+  "generatedAtKst": "2026. 12. 19. 23:48",
+  "nextUpdateAt": "2026-12-19T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 20. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-12-02",
+    "medianDate": "2032-09-03",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-11-06",
-    "dday": 2175,
+    "rangeEnd": "2039-08-08",
+    "dday": 2085,
     "confidence": 76,
-    "deltaDays": -37,
+    "deltaDays": -40,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 75,
-    "temperature": 53,
+    "score": 77,
+    "temperature": 54,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 51,
+    "hotCount": 50,
     "coldCount": 6,
-    "summary": "가속 신호 51건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 50건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-18T16:00:00.000Z",
           "publishedAtKst": "2026. 12. 19. 01:00",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-          "impact": 22,
+          "impact": 21,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -194,7 +194,7 @@
           "publishedAt": "2026-12-16T01:19:29.000Z",
           "publishedAtKst": "2026. 12. 16. 10:19",
           "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had inform",
-          "impact": 30,
+          "impact": 26,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -265,7 +265,7 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 87,
+      "score": 85,
       "delta": 9,
       "weight": 0.28,
       "confidence": 91,
@@ -278,7 +278,7 @@
           "publishedAt": "2026-12-17T18:27:25.000Z",
           "publishedAtKst": "2026. 12. 18. 03:27",
           "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. A",
-          "impact": 34,
+          "impact": 32,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -296,7 +296,7 @@
           "publishedAt": "2026-12-17T18:51:00.000Z",
           "publishedAtKst": "2026. 12. 18. 03:51",
           "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We pres",
-          "impact": 32,
+          "impact": 31,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -314,7 +314,7 @@
           "publishedAt": "2026-12-17T18:58:00.000Z",
           "publishedAtKst": "2026. 12. 18. 03:58",
           "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visua",
-          "impact": 29,
+          "impact": 27,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -332,7 +332,7 @@
           "publishedAt": "2026-12-17T18:49:50.000Z",
           "publishedAtKst": "2026. 12. 18. 03:49",
           "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compacti",
-          "impact": 28,
+          "impact": 26,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -344,22 +344,22 @@
           "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "WAMology: What Matters in World Action Modeling",
+          "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.29375v1",
-          "publishedAt": "2026-12-17T18:47:30.000Z",
-          "publishedAtKst": "2026. 12. 18. 03:47",
-          "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numer",
-          "impact": 20,
-          "confidence": 88,
+          "url": "http://arxiv.org/abs/2612.29415v1",
+          "publishedAt": "2026-12-17T18:56:48.000Z",
+          "publishedAtKst": "2026. 12. 18. 03:56",
+          "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than o",
+          "impact": 19,
+          "confidence": 86,
           "stance": "accelerate",
           "tags": [
+            "에이전트",
+            "LLM",
             "모델",
-            "벤치마크",
-            "컴퓨트",
-            "성능 향상"
+            "추론 인프라"
           ],
-          "why": "모델, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -367,12 +367,28 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 55,
-      "delta": 1,
+      "score": 67,
+      "delta": 4,
       "weight": 0.2,
-      "confidence": 54,
-      "trend": "watch",
+      "confidence": 55,
+      "trend": "hot",
       "items": [
+        {
+          "title": "Gemini Agent",
+          "source": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "publishedAt": "2026-12-19T14:33:04.000Z",
+          "publishedAtKst": "2026. 12. 19. 23:33",
+          "summary": "1 points, 0 comments",
+          "impact": 17,
+          "confidence": 59,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "Gemini"
+          ],
+          "why": "에이전트, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Show HN: Sidekick Pro AGI assistant that answers your phone and triages email",
           "source": "Hacker News",
@@ -380,8 +396,8 @@
           "publishedAt": "2026-12-18T13:46:12.000Z",
           "publishedAtKst": "2026. 12. 18. 22:46",
           "summary": "1 points, 0 comments",
-          "impact": 14,
-          "confidence": 56,
+          "impact": 13,
+          "confidence": 55,
           "stance": "accelerate",
           "tags": [
             "AGI"
@@ -396,7 +412,7 @@
           "publishedAtKst": "2026. 12. 17. 23:55",
           "summary": "3 points, 1 comments",
           "impact": 13,
-          "confidence": 54,
+          "confidence": 53,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -405,26 +421,11 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Expanding safeguards to protect against cyberattacks",
+          "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
           "source": "Hacker News",
-          "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
-          "publishedAt": "2026-12-19T07:34:36.000Z",
-          "publishedAtKst": "2026. 12. 19. 16:34",
-          "summary": "1 points, 0 comments",
-          "impact": -11,
-          "confidence": 56,
-          "stance": "decelerate",
-          "tags": [
-            "공격/악용"
-          ],
-          "why": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
-        },
-        {
-          "title": "Show HN: Control AI agents on your Mac with iPhone",
-          "source": "Hacker News",
-          "url": "https://www.macremote.io",
-          "publishedAt": "2026-12-19T08:27:15.000Z",
-          "publishedAtKst": "2026. 12. 19. 17:27",
+          "url": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
+          "publishedAt": "2026-12-19T14:39:22.000Z",
+          "publishedAtKst": "2026. 12. 19. 23:39",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
@@ -435,12 +436,12 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "The political economy of multi-agent governance",
+          "title": "Agentcheck: Free checker for AI-agent-readable websites",
           "source": "Hacker News",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "publishedAt": "2026-12-19T07:26:39.000Z",
-          "publishedAtKst": "2026. 12. 19. 16:26",
-          "summary": "2 points, 1 comments",
+          "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+          "publishedAt": "2026-12-19T14:22:31.000Z",
+          "publishedAtKst": "2026. 12. 19. 23:22",
+          "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
@@ -464,24 +465,24 @@
       "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.29327v1",
-      "impact": 34,
+      "impact": 32,
       "reason": "추론, GPT 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "Benchmarking Embodied Fluid Intelligence",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.29393v1",
-      "impact": 32,
+      "impact": 31,
       "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "Expanding safeguards to protect against cyberattacks",
-      "source": "Hacker News",
-      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
-      "impact": -11,
-      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "impact": -3,
+      "reason": "안전 이슈, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Was I wrong about open models & cyber risks?",
