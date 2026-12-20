@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T14:57:56.599Z",
-  "generatedAtKst": "2026. 12. 20. 23:57",
-  "nextUpdateAt": "2026-12-20T15:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 21. 00:00",
+  "generatedAt": "2026-12-20T19:01:19.067Z",
+  "generatedAtKst": "2026. 12. 21. 04:01",
+  "nextUpdateAt": "2026-12-20T21:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 21. 06:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -26,7 +26,7 @@
     "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
     "hotCount": 36,
-    "coldCount": 8,
+    "coldCount": 6,
     "summary": "가속 신호 36건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
@@ -194,7 +194,7 @@
           "publishedAt": "2026-12-18T08:03:32.000Z",
           "publishedAtKst": "2026. 12. 18. 17:03",
           "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of prosaic misbeha",
-          "impact": 36,
+          "impact": 35,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -265,10 +265,10 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 79,
+      "score": 77,
       "delta": 7,
       "weight": 0.28,
-      "confidence": 87,
+      "confidence": 86,
       "trend": "hot",
       "items": [
         {
@@ -278,8 +278,8 @@
           "publishedAt": "2026-12-17T18:27:25.000Z",
           "publishedAtKst": "2026. 12. 18. 03:27",
           "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. A",
-          "impact": 24,
-          "confidence": 92,
+          "impact": 22,
+          "confidence": 90,
           "stance": "accelerate",
           "tags": [
             "추론",
@@ -296,8 +296,8 @@
           "publishedAt": "2026-12-17T18:51:00.000Z",
           "publishedAtKst": "2026. 12. 18. 03:51",
           "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We pres",
-          "impact": 23,
-          "confidence": 88,
+          "impact": 22,
+          "confidence": 87,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -314,7 +314,7 @@
           "publishedAt": "2026-12-17T18:58:00.000Z",
           "publishedAtKst": "2026. 12. 18. 03:58",
           "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visua",
-          "impact": 21,
+          "impact": 20,
           "confidence": 86,
           "stance": "accelerate",
           "tags": [
@@ -332,8 +332,8 @@
           "publishedAt": "2026-12-17T18:49:50.000Z",
           "publishedAtKst": "2026. 12. 18. 03:49",
           "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compacti",
-          "impact": 20,
-          "confidence": 86,
+          "impact": 19,
+          "confidence": 85,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -344,22 +344,22 @@
           "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+          "title": "WAMology: What Matters in World Action Modeling",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.29415v1",
-          "publishedAt": "2026-12-17T18:56:48.000Z",
-          "publishedAtKst": "2026. 12. 18. 03:56",
-          "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than o",
-          "impact": 15,
+          "url": "http://arxiv.org/abs/2612.29375v1",
+          "publishedAt": "2026-12-17T18:47:30.000Z",
+          "publishedAtKst": "2026. 12. 18. 03:47",
+          "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numer",
+          "impact": 14,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "LLM",
             "모델",
-            "추론 인프라"
+            "벤치마크",
+            "컴퓨트",
+            "성능 향상"
           ],
-          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "모델, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -367,10 +367,10 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 62,
-      "delta": 3,
+      "score": 65,
+      "delta": 4,
       "weight": 0.2,
-      "confidence": 54,
+      "confidence": 55,
       "trend": "hot",
       "items": [
         {
@@ -379,8 +379,8 @@
           "url": "https://github.com/xibe-ai/xibe",
           "publishedAt": "2026-12-20T06:11:45.000Z",
           "publishedAtKst": "2026. 12. 20. 15:11",
-          "summary": "3 points, 0 comments",
-          "impact": 18,
+          "summary": "5 points, 0 comments",
+          "impact": 17,
           "confidence": 59,
           "stance": "accelerate",
           "tags": [
@@ -390,26 +390,26 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Show HN: Sidekick Pro AGI assistant that answers your phone and triages email",
+          "title": "Show HN: OpenCarpet2 – play Magic Carpet II in the browser with friends",
           "source": "Hacker News",
-          "url": "https://sidekickpro.com/",
-          "publishedAt": "2026-12-18T13:46:12.000Z",
-          "publishedAtKst": "2026. 12. 18. 22:46",
+          "url": "https://opencarpet2.fly/",
+          "publishedAt": "2026-12-20T18:19:57.000Z",
+          "publishedAtKst": "2026. 12. 21. 03:19",
           "summary": "1 points, 0 comments",
-          "impact": 11,
-          "confidence": 52,
-          "stance": "watch",
+          "impact": 16,
+          "confidence": 58,
+          "stance": "accelerate",
           "tags": [
             "AGI"
           ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "why": "AGI 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Agent-guard – offline zero-dep CLI to audit and fix AI agent secret leaks",
+          "title": "Drive an open firmware oscilloscope from an agent",
           "source": "Hacker News",
-          "url": "https://github.com/LostBee/agent-guard",
-          "publishedAt": "2026-12-20T14:54:32.000Z",
-          "publishedAtKst": "2026. 12. 20. 23:54",
+          "url": "https://blog.herlein.com/post/zoyi-zt703s-openosc-firmware/",
+          "publishedAt": "2026-12-20T18:56:22.000Z",
+          "publishedAtKst": "2026. 12. 21. 03:56",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
@@ -420,27 +420,27 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "I Let AI Agents Manage My Portfolio",
+          "title": "Show HN: GPT-6.3 Astra guesses typed text from iPhone motion sensors",
           "source": "Hacker News",
-          "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd",
-          "publishedAt": "2026-12-20T14:19:47.000Z",
-          "publishedAtKst": "2026. 12. 20. 23:19",
-          "summary": "2 points, 0 comments",
+          "url": "https://github.com/pavelloca/taptrace",
+          "publishedAt": "2026-12-20T18:45:10.000Z",
+          "publishedAtKst": "2026. 12. 21. 03:45",
+          "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
           "tags": [
-            "에이전트"
+            "GPT"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Border Patrol agent concedes Chicago woman he shot may have been driving away",
+          "title": "Visualize: An Agent Skill that turns one-line requests into visual walkthroughs",
           "source": "Hacker News",
-          "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
-          "publishedAt": "2026-12-20T14:10:18.000Z",
-          "publishedAtKst": "2026. 12. 20. 23:10",
-          "summary": "2 points, 0 comments",
+          "url": "https://github.com/Aaryan1524/Visualize",
+          "publishedAt": "2026-12-20T18:37:45.000Z",
+          "publishedAtKst": "2026. 12. 21. 03:37",
+          "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
@@ -464,38 +464,38 @@
       "title": "Open-sourcing replications of 12 system card alignment evaluations",
       "source": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
-      "impact": 36,
+      "impact": 35,
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "title": "Benchmarking Embodied Fluid Intelligence",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.29327v1",
-      "impact": 24,
-      "reason": "추론, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.29393v1",
+      "impact": 22,
+      "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
-    {
-      "title": "Why I'm worried about AI safety",
-      "source": "Hacker News",
-      "url": "https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/",
-      "impact": -2,
-      "reason": "안전 이슈 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "source": "Hacker News",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "impact": -2,
-      "reason": "위험 이슈가 있어 감속 신호로 분류했습니다."
-    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "impact": -1,
       "reason": "안전 이슈, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Was I wrong about open models & cyber risks?",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+      "impact": 5,
+      "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.29325v1",
+      "impact": 6,
+      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
