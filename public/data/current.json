@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T23:39:00.302Z",
-  "generatedAtKst": "2026. 12. 20. 08:39",
-  "nextUpdateAt": "2026-12-20T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 20. 12:00",
+  "generatedAt": "2026-12-20T08:52:44.817Z",
+  "generatedAtKst": "2026. 12. 20. 17:52",
+  "nextUpdateAt": "2026-12-20T09:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 20. 18:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -15,7 +15,7 @@
     "medianDate": "2032-10-18",
     "rangeStart": "2027-01-01",
     "rangeEnd": "2039-09-22",
-    "dday": 2130,
+    "dday": 2129,
     "confidence": 76,
     "deltaDays": -39,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
@@ -25,9 +25,9 @@
     "score": 76,
     "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 47,
+    "hotCount": 39,
     "coldCount": 6,
-    "summary": "가속 신호 47건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 39건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -71,7 +71,7 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 77,
+      "score": 76,
       "delta": 7,
       "weight": 0.34,
       "confidence": 92,
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-18T16:00:00.000Z",
           "publishedAtKst": "2026. 12. 19. 01:00",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-          "impact": 20,
+          "impact": 19,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +100,7 @@
           "publishedAt": "2026-12-18T08:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 17:00",
           "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-          "impact": 19,
+          "impact": 18,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -116,7 +116,7 @@
           "publishedAt": "2026-12-18T08:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 17:00",
           "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-          "impact": 19,
+          "impact": 18,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -132,7 +132,7 @@
           "publishedAt": "2026-12-18T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 09:00",
           "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-          "impact": 18,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -148,7 +148,7 @@
           "publishedAt": "2026-12-18T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 09:00",
           "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-          "impact": 18,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -163,12 +163,30 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 73,
-      "delta": 6,
+      "score": 83,
+      "delta": 8,
       "weight": 0.18,
       "confidence": 82,
       "trend": "hot",
       "items": [
+        {
+          "title": "Towards Scalable Weight-Sparse Models",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+          "publishedAt": "2026-12-19T05:46:17.000Z",
+          "publishedAtKst": "2026. 12. 19. 14:46",
+          "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperform",
+          "impact": 36,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "프런티어 모델",
+            "GPT",
+            "Claude"
+          ],
+          "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Open-sourcing replications of 12 system card alignment evaluations",
           "source": "Alignment Forum",
@@ -194,7 +212,7 @@
           "publishedAt": "2026-12-16T01:19:29.000Z",
           "publishedAtKst": "2026. 12. 16. 10:19",
           "summary": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had inform",
-          "impact": 21,
+          "impact": 20,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -224,24 +242,6 @@
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Control evals are pretty cursed",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
-          "publishedAt": "2026-12-18T20:33:14.000Z",
-          "publishedAtKst": "2026. 12. 19. 05:33",
-          "summary": "This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols. It's mos",
-          "impact": 16,
-          "confidence": 82,
-          "stance": "decelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "추론",
-            "LLM"
-          ],
-          "why": "안전 이슈, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
-        },
-        {
           "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
           "source": "Alignment Forum",
           "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
@@ -265,10 +265,10 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 83,
+      "score": 80,
       "delta": 8,
       "weight": 0.28,
-      "confidence": 90,
+      "confidence": 88,
       "trend": "hot",
       "items": [
         {
@@ -278,7 +278,7 @@
           "publishedAt": "2026-12-17T18:27:25.000Z",
           "publishedAtKst": "2026. 12. 18. 03:27",
           "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. A",
-          "impact": 29,
+          "impact": 26,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -296,8 +296,8 @@
           "publishedAt": "2026-12-17T18:51:00.000Z",
           "publishedAtKst": "2026. 12. 18. 03:51",
           "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We pres",
-          "impact": 28,
-          "confidence": 92,
+          "impact": 25,
+          "confidence": 90,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -314,8 +314,8 @@
           "publishedAt": "2026-12-17T18:58:00.000Z",
           "publishedAtKst": "2026. 12. 18. 03:58",
           "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visua",
-          "impact": 25,
-          "confidence": 91,
+          "impact": 22,
+          "confidence": 88,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -332,8 +332,8 @@
           "publishedAt": "2026-12-17T18:49:50.000Z",
           "publishedAtKst": "2026. 12. 18. 03:49",
           "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compacti",
-          "impact": 24,
-          "confidence": 90,
+          "impact": 21,
+          "confidence": 87,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -344,22 +344,22 @@
           "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "WAMology: What Matters in World Action Modeling",
+          "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.29375v1",
-          "publishedAt": "2026-12-17T18:47:30.000Z",
-          "publishedAtKst": "2026. 12. 18. 03:47",
-          "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numer",
-          "impact": 18,
-          "confidence": 85,
+          "url": "http://arxiv.org/abs/2612.29415v1",
+          "publishedAt": "2026-12-17T18:56:48.000Z",
+          "publishedAtKst": "2026. 12. 18. 03:56",
+          "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than o",
+          "impact": 16,
+          "confidence": 83,
           "stance": "accelerate",
           "tags": [
+            "에이전트",
+            "LLM",
             "모델",
-            "벤치마크",
-            "컴퓨트",
-            "성능 향상"
+            "추론 인프라"
           ],
-          "why": "모델, 벤치마크 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -367,28 +367,43 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 66,
+      "score": 65,
       "delta": 4,
       "weight": 0.2,
-      "confidence": 55,
+      "confidence": 54,
       "trend": "hot",
       "items": [
         {
-          "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+          "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
           "source": "Hacker News",
-          "url": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
-          "publishedAt": "2026-12-19T23:22:23.000Z",
-          "publishedAtKst": "2026. 12. 20. 08:22",
-          "summary": "2 points, 0 comments",
-          "impact": 22,
-          "confidence": 63,
+          "url": "https://github.com/xibe-ai/xibe",
+          "publishedAt": "2026-12-20T06:11:45.000Z",
+          "publishedAtKst": "2026. 12. 20. 15:11",
+          "summary": "1 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "자율성",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: Priority and source tagging for long-running LLM agents",
+          "source": "Hacker News",
+          "url": "https://github.com/Rob-Rogers/priority-source-tagging",
+          "publishedAt": "2026-12-20T08:23:49.000Z",
+          "publishedAtKst": "2026. 12. 20. 17:23",
+          "summary": "1 points, 0 comments",
+          "impact": 15,
+          "confidence": 57,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
             "LLM"
           ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Show HN: Sidekick Pro AGI assistant that answers your phone and triages email",
@@ -397,36 +412,20 @@
           "publishedAt": "2026-12-18T13:46:12.000Z",
           "publishedAtKst": "2026. 12. 18. 22:46",
           "summary": "1 points, 0 comments",
-          "impact": 12,
-          "confidence": 53,
-          "stance": "accelerate",
-          "tags": [
-            "AGI"
-          ],
-          "why": "AGI 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
-          "source": "Hacker News",
-          "url": "https://www.dockazor.com/",
-          "publishedAt": "2026-12-17T14:55:13.000Z",
-          "publishedAtKst": "2026. 12. 17. 23:55",
-          "summary": "4 points, 1 comments",
           "impact": 11,
           "confidence": 52,
           "stance": "watch",
           "tags": [
-            "에이전트",
-            "코딩 에이전트"
+            "AGI"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Agent Garden: an experiment in AI leisure",
+          "title": "Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)",
           "source": "Hacker News",
-          "url": "https://yeartree.app/agentgarden",
-          "publishedAt": "2026-12-19T23:10:27.000Z",
-          "publishedAtKst": "2026. 12. 20. 08:10",
+          "url": "https://aimiracle.lushha21.workers.dev",
+          "publishedAt": "2026-12-20T08:43:45.000Z",
+          "publishedAtKst": "2026. 12. 20. 17:43",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
@@ -435,11 +434,34 @@
             "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+        },
+        {
+          "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+          "source": "Hacker News",
+          "url": "https://www.dockazor.com/",
+          "publishedAt": "2026-12-17T14:55:13.000Z",
+          "publishedAtKst": "2026. 12. 17. 23:55",
+          "summary": "4 points, 1 comments",
+          "impact": 10,
+          "confidence": 50,
+          "stance": "watch",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
       ]
     }
   ],
   "topDrivers": [
+    {
+      "title": "Towards Scalable Weight-Sparse Models",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+      "impact": 36,
+      "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
+    },
     {
       "title": "Open-sourcing replications of 12 system card alignment evaluations",
       "source": "Alignment Forum",
@@ -451,15 +473,8 @@
       "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.29327v1",
-      "impact": 29,
+      "impact": 26,
       "reason": "추론, GPT 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.29393v1",
-      "impact": 28,
-      "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
@@ -467,7 +482,7 @@
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "impact": -2,
+      "impact": -1,
       "reason": "안전 이슈, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
