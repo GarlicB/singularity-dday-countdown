@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T00:01:32.290Z",
-  "generatedAtKst": "2026. 12. 21. 09:01",
-  "nextUpdateAt": "2026-12-21T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 21. 12:00",
+  "generatedAt": "2026-12-21T09:54:18.842Z",
+  "generatedAtKst": "2026. 12. 21. 18:54",
+  "nextUpdateAt": "2026-12-21T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 22. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2034-01-11",
-    "rangeStart": "2028-02-07",
-    "rangeEnd": "2039-12-16",
-    "dday": 2578,
-    "confidence": 75,
-    "deltaDays": -24,
+    "medianDate": "2032-12-02",
+    "rangeStart": "2027-01-01",
+    "rangeEnd": "2039-11-06",
+    "dday": 2173,
+    "confidence": 76,
+    "deltaDays": -37,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 66,
-    "temperature": 45,
+    "score": 75,
+    "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 19,
-    "coldCount": 4,
-    "summary": "가속 신호 19건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 37,
+    "coldCount": 8,
+    "summary": "가속 신호 37건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -47,9 +47,9 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 70,
-      "delta": 4,
-      "tone": "hot"
+      "value": 52,
+      "delta": 0,
+      "tone": "watch"
     },
     {
       "key": "adoption",
@@ -61,8 +61,8 @@
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 88,
-      "delta": 8,
+      "value": 70,
+      "delta": 4,
       "tone": "hot"
     }
   ],
@@ -71,7 +71,7 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 74,
+      "score": 73,
       "delta": 6,
       "weight": 0.34,
       "confidence": 92,
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-18T16:00:00.000Z",
           "publishedAtKst": "2026. 12. 19. 01:00",
           "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-          "impact": 17,
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -100,7 +100,7 @@
           "publishedAt": "2026-12-18T08:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 17:00",
           "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-          "impact": 16,
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -116,7 +116,7 @@
           "publishedAt": "2026-12-18T08:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 17:00",
           "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-          "impact": 16,
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -132,7 +132,7 @@
           "publishedAt": "2026-12-18T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 09:00",
           "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-          "impact": 15,
+          "impact": 14,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -148,7 +148,7 @@
           "publishedAt": "2026-12-18T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 09:00",
           "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-          "impact": 15,
+          "impact": 14,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -163,7 +163,7 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 82,
+      "score": 81,
       "delta": 8,
       "weight": 0.18,
       "confidence": 82,
@@ -176,7 +176,7 @@
           "publishedAt": "2026-12-19T05:46:17.000Z",
           "publishedAtKst": "2026. 12. 19. 14:46",
           "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperform",
-          "impact": 35,
+          "impact": 31,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -194,7 +194,7 @@
           "publishedAt": "2026-12-18T08:03:32.000Z",
           "publishedAtKst": "2026. 12. 18. 17:03",
           "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of prosaic misbeha",
-          "impact": 32,
+          "impact": 28,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -265,24 +265,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 53,
-      "delta": 1,
+      "score": 81,
+      "delta": 8,
       "weight": 0.28,
-      "confidence": 65,
-      "trend": "watch",
+      "confidence": 88,
+      "trend": "hot",
       "items": [
         {
-          "title": "최신 논문 수집이 비어 있으면 이전 스냅샷과 보수 점수를 우선합니다",
-          "source": "arXiv 점검",
-          "url": "https://arxiv.org/list/cs.AI/recent",
-          "publishedAt": "2026-12-21T00:01:32.290Z",
-          "publishedAtKst": "2026. 12. 21. 09:01",
-          "summary": "논문 수 자체보다 에이전트, 추론, 자동 연구, 벤치마크 변화 키워드를 가중합니다.",
-          "impact": 5,
-          "confidence": 65,
-          "stance": "watch",
-          "tags": [],
-          "why": "큰 날짜 변동보다는 관측 로그에 반영할 신호입니다."
+          "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.31262v1",
+          "publishedAt": "2026-12-18T18:15:53.000Z",
+          "publishedAtKst": "2026. 12. 19. 03:15",
+          "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate dis",
+          "impact": 27,
+          "confidence": 91,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "자율성",
+            "추론"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.31265v1",
+          "publishedAt": "2026-12-18T18:16:31.000Z",
+          "publishedAtKst": "2026. 12. 19. 03:16",
+          "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choi",
+          "impact": 25,
+          "confidence": 90,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.31328v1",
+          "publishedAt": "2026-12-18T18:47:47.000Z",
+          "publishedAtKst": "2026. 12. 19. 03:47",
+          "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO",
+          "impact": 22,
+          "confidence": 88,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "LLM",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.31345v1",
+          "publishedAt": "2026-12-18T18:53:37.000Z",
+          "publishedAtKst": "2026. 12. 19. 03:53",
+          "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, w",
+          "impact": 21,
+          "confidence": 87,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "추론",
+            "모델"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.31142v1",
+          "publishedAt": "2026-12-18T16:50:59.000Z",
+          "publishedAtKst": "2026. 12. 19. 01:50",
+          "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecu",
+          "impact": 19,
+          "confidence": 86,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "추론",
+            "LLM",
+            "모델"
+          ],
+          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -290,35 +367,51 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 55,
-      "delta": 1,
+      "score": 64,
+      "delta": 4,
       "weight": 0.2,
       "confidence": 54,
-      "trend": "watch",
+      "trend": "hot",
       "items": [
         {
-          "title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+          "title": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
           "source": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "publishedAt": "2026-12-20T23:28:24.000Z",
-          "publishedAtKst": "2026. 12. 21. 08:28",
-          "summary": "1 points, 0 comments",
+          "url": "https://github.com/tchekov/bonsai-mac",
+          "publishedAt": "2026-12-20T22:30:27.000Z",
+          "publishedAtKst": "2026. 12. 21. 07:30",
+          "summary": "2 points, 0 comments",
           "impact": 17,
           "confidence": 59,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "Claude"
+            "코딩 에이전트"
           ],
-          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Using AI agents to test a bank's security",
+          "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
           "source": "Hacker News",
-          "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
-          "publishedAt": "2026-12-20T23:12:52.000Z",
-          "publishedAtKst": "2026. 12. 21. 08:12",
-          "summary": "3 points, 0 comments",
+          "url": "https://github.com/xibe-ai/xibe",
+          "publishedAt": "2026-12-20T06:11:45.000Z",
+          "publishedAtKst": "2026. 12. 20. 15:11",
+          "summary": "5 points, 0 comments",
+          "impact": 15,
+          "confidence": 56,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Lefos – An AI agent from Earendil, the team behind Pi",
+          "source": "Hacker News",
+          "url": "https://lefos.com/about",
+          "publishedAt": "2026-12-21T09:28:22.000Z",
+          "publishedAtKst": "2026. 12. 21. 18:28",
+          "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
@@ -328,49 +421,34 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+          "title": "Let the Agent Work",
           "source": "Hacker News",
-          "url": "https://github.com/simoneamico-ux-dev/allowance",
-          "publishedAt": "2026-12-20T23:09:01.000Z",
-          "publishedAtKst": "2026. 12. 21. 08:09",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "url": "https://news.ycombinator.com/item?id=50982371",
+          "publishedAt": "2026-12-20T22:08:44.000Z",
+          "publishedAtKst": "2026. 12. 21. 07:08",
+          "summary": "3 points, 0 comments",
+          "impact": 9,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
-            "Claude"
+            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: Scan Your Website to Declaude",
+          "title": "Show HN: Sidekick Pro AGI assistant that answers your phone and triages email",
           "source": "Hacker News",
-          "url": "https://github.com/jpoehnelt/isitsafeguarded",
-          "publishedAt": "2026-12-20T23:07:32.000Z",
-          "publishedAtKst": "2026. 12. 21. 08:07",
+          "url": "https://sidekickpro.com/",
+          "publishedAt": "2026-12-18T13:46:12.000Z",
+          "publishedAtKst": "2026. 12. 18. 22:46",
           "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "impact": 9,
+          "confidence": 49,
           "stance": "watch",
           "tags": [
-            "Claude"
+            "AGI"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Reducing Insider Risk at Frontier AI Labs",
-          "source": "Hacker News",
-          "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
-          "publishedAt": "2026-12-20T23:50:25.000Z",
-          "publishedAtKst": "2026. 12. 21. 08:50",
-          "summary": "2 points, 0 comments",
-          "impact": -2,
-          "confidence": 50,
-          "stance": "decelerate",
-          "tags": [
-            "위험"
-          ],
-          "why": "위험 이슈가 있어 감속 신호로 분류했습니다."
         }
       ]
     }
@@ -380,38 +458,38 @@
       "title": "Towards Scalable Weight-Sparse Models",
       "source": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
-      "impact": 35,
+      "impact": 31,
       "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "Open-sourcing replications of 12 system card alignment evaluations",
       "source": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
-      "impact": 32,
+      "impact": 28,
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Current Research Threads in Agent Foundations at Resolution",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
-      "impact": 20,
-      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.31262v1",
+      "impact": 27,
+      "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
-    {
-      "title": "Reducing Insider Risk at Frontier AI Labs",
-      "source": "Hacker News",
-      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
-      "impact": -2,
-      "reason": "위험 이슈가 있어 감속 신호로 분류했습니다."
-    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
       "impact": 0,
       "reason": "안전 이슈, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Discovery of Adversarial Endgame Chess Positions",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.31237v1",
+      "impact": 3,
+      "reason": "공격/악용, 겨울 신호 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Was I wrong about open models & cyber risks?",
