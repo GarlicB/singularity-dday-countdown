@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T09:42:07.925Z",
-  "generatedAtKst": "2026. 12. 22. 18:42",
-  "nextUpdateAt": "2026-12-22T15:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 23. 00:00",
+  "generatedAt": "2026-12-22T20:37:48.302Z",
+  "generatedAtKst": "2026. 12. 23. 05:37",
+  "nextUpdateAt": "2026-12-22T21:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 23. 06:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -26,7 +26,7 @@
     "temperature": 56,
     "tone": "가속 신호가 더 뜨겁습니다",
     "hotCount": 54,
-    "coldCount": 6,
+    "coldCount": 5,
     "summary": "가속 신호 54건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
@@ -71,12 +71,29 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 73,
-      "delta": 6,
+      "score": 76,
+      "delta": 7,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
       "items": [
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "publishedAtKst": "2026. 12. 23. 04:00",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "impact": 30,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "추론, ChatGPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "GPT-Ada helps physicists make progress on decades-old problems",
           "source": "OpenAI News",
@@ -84,7 +101,7 @@
           "publishedAt": "2026-12-21T06:00:00.000Z",
           "publishedAtKst": "2026. 12. 21. 15:00",
           "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "impact": 18,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -92,6 +109,21 @@
             "모델"
           ],
           "why": "GPT, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "publishedAt": "2026-12-22T14:02:46.000Z",
+          "publishedAtKst": "2026. 12. 22. 23:02",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "impact": 16,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트"
+          ],
+          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "The next generation of game development",
@@ -115,45 +147,13 @@
           "publishedAt": "2026-12-21T00:00:00.000Z",
           "publishedAtKst": "2026. 12. 21. 09:00",
           "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "impact": 15,
+          "impact": 14,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
             "GPT"
           ],
           "why": "GPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-          "publishedAt": "2026-12-21T16:00:00.000Z",
-          "publishedAtKst": "2026. 12. 22. 01:00",
-          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-          "impact": 15,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "Gemini"
-          ],
-          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Try your Google AI Ultra plan in eligible coding agents",
-          "source": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "publishedAt": "2026-12-09T22:30:00.000Z",
-          "publishedAtKst": "2026. 12. 10. 07:30",
-          "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-          "impact": 14,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "Gemini",
-            "코딩 에이전트"
-          ],
-          "why": "에이전트, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -161,30 +161,12 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 77,
+      "score": 76,
       "delta": 7,
       "weight": 0.18,
       "confidence": 82,
       "trend": "hot",
       "items": [
-        {
-          "title": "Towards Scalable Weight-Sparse Models",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
-          "publishedAt": "2026-12-19T05:46:17.000Z",
-          "publishedAtKst": "2026. 12. 19. 14:46",
-          "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperform",
-          "impact": 22,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "프런티어 모델",
-            "GPT",
-            "Claude"
-          ],
-          "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
         {
           "title": "Current Research Threads in Agent Foundations at Resolution",
           "source": "Alignment Forum",
@@ -202,6 +184,24 @@
             "자율성"
           ],
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Towards Scalable Weight-Sparse Models",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+          "publishedAt": "2026-12-19T05:46:17.000Z",
+          "publishedAtKst": "2026. 12. 19. 14:46",
+          "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperform",
+          "impact": 18,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "프런티어 모델",
+            "GPT",
+            "Claude"
+          ],
+          "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Ambitious mechanistic estimation",
@@ -263,7 +263,7 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 91,
+      "score": 90,
       "delta": 10,
       "weight": 0.28,
       "confidence": 92,
@@ -312,7 +312,7 @@
           "publishedAt": "2026-12-21T18:23:37.000Z",
           "publishedAtKst": "2026. 12. 22. 03:23",
           "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or d",
-          "impact": 32,
+          "impact": 29,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -330,7 +330,7 @@
           "publishedAt": "2026-12-21T17:55:06.000Z",
           "publishedAtKst": "2026. 12. 22. 02:55",
           "summary": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous Syste",
-          "impact": 32,
+          "impact": 29,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -348,7 +348,7 @@
           "publishedAt": "2026-12-21T18:59:27.000Z",
           "publishedAtKst": "2026. 12. 22. 03:59",
           "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven ",
-          "impact": 30,
+          "impact": 28,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -364,27 +364,26 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 72,
-      "delta": 6,
+      "score": 69,
+      "delta": 5,
       "weight": 0.2,
-      "confidence": 55,
+      "confidence": 54,
       "trend": "hot",
       "items": [
         {
-          "title": "The Fusion of LLMs and Formal Methods for Trustworthy AI Agents (2024)",
+          "title": "The Memo – AGI=100% – Dec/2026",
           "source": "Hacker News",
-          "url": "https://arxiv.org/abs/2412.06512",
-          "publishedAt": "2026-12-22T08:47:48.000Z",
-          "publishedAtKst": "2026. 12. 22. 17:47",
+          "url": "https://lifearchitect.substack.com/p/agi-100",
+          "publishedAt": "2026-12-22T20:14:02.000Z",
+          "publishedAtKst": "2026. 12. 23. 05:14",
           "summary": "1 points, 0 comments",
-          "impact": 15,
-          "confidence": 57,
+          "impact": 16,
+          "confidence": 58,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "LLM"
+            "AGI"
           ],
-          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "AGI 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
@@ -393,8 +392,8 @@
           "publishedAt": "2026-12-21T16:30:51.000Z",
           "publishedAtKst": "2026. 12. 22. 01:30",
           "summary": "1 points, 0 comments",
-          "impact": 14,
-          "confidence": 56,
+          "impact": 13,
+          "confidence": 54,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -409,8 +408,8 @@
           "publishedAt": "2026-12-21T10:45:23.000Z",
           "publishedAtKst": "2026. 12. 21. 19:45",
           "summary": "3 points, 0 comments",
-          "impact": 14,
-          "confidence": 56,
+          "impact": 13,
+          "confidence": 54,
           "stance": "accelerate",
           "tags": [
             "LLM",
@@ -426,8 +425,8 @@
           "publishedAt": "2026-12-20T22:30:27.000Z",
           "publishedAtKst": "2026. 12. 21. 07:30",
           "summary": "2 points, 0 comments",
-          "impact": 14,
-          "confidence": 55,
+          "impact": 13,
+          "confidence": 53,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -441,15 +440,15 @@
           "url": "https://github.com/xibe-ai/xibe",
           "publishedAt": "2026-12-20T06:11:45.000Z",
           "publishedAtKst": "2026. 12. 20. 15:11",
-          "summary": "8 points, 0 comments",
-          "impact": 12,
-          "confidence": 52,
-          "stance": "accelerate",
+          "summary": "9 points, 0 comments",
+          "impact": 11,
+          "confidence": 51,
+          "stance": "watch",
           "tags": [
             "에이전트",
             "코딩 에이전트"
           ],
-          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
       ]
     }
@@ -470,11 +469,11 @@
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.35410v1",
-      "impact": 32,
-      "reason": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "impact": 30,
+      "reason": "추론, ChatGPT 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
@@ -482,22 +481,22 @@
       "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.35349v1",
-      "impact": -1,
+      "impact": 0,
       "reason": "위험, 편향 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "impact": 2,
+      "impact": 3,
       "reason": "안전 이슈, 위험 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
-      "title": "Garak: LLM Vulnerability Scanner",
-      "source": "Hacker News",
-      "url": "https://garak.ai/",
-      "impact": 2,
-      "reason": "취약점 이슈가 있어 감속 신호로 분류했습니다."
+      "title": "Was I wrong about open models & cyber risks?",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+      "impact": 5,
+      "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
