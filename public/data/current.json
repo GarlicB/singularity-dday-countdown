@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T01:00:14.814Z",
-  "generatedAtKst": "2026. 12. 24. 10:00",
-  "nextUpdateAt": "2026-12-24T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 24. 12:00",
+  "generatedAt": "2026-12-24T09:38:33.280Z",
+  "generatedAtKst": "2026. 12. 24. 18:38",
+  "nextUpdateAt": "2026-12-24T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 25. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2034-02-25",
-    "rangeStart": "2027-11-14",
-    "rangeEnd": "2040-06-08",
-    "dday": 2620,
-    "confidence": 72,
-    "deltaDays": -22,
+    "medianDate": "2032-03-07",
+    "rangeStart": "2027-01-01",
+    "rangeEnd": "2039-02-09",
+    "dday": 1900,
+    "confidence": 76,
+    "deltaDays": -46,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 65,
-    "temperature": 44,
+    "score": 81,
+    "temperature": 58,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 20,
-    "coldCount": 4,
-    "summary": "가속 신호 20건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 53,
+    "coldCount": 5,
+    "summary": "가속 신호 53건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -47,8 +47,8 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 82,
-      "delta": 6,
+      "value": 70,
+      "delta": 4,
       "tone": "hot"
     },
     {
@@ -61,8 +61,8 @@
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 88,
-      "delta": 8,
+      "value": 82,
+      "delta": 6,
       "tone": "hot"
     }
   ],
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-22T19:00:00.000Z",
           "publishedAtKst": "2026. 12. 23. 04:00",
           "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-          "impact": 25,
+          "impact": 23,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -93,6 +93,21 @@
             "GPT"
           ],
           "why": "추론, ChatGPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "publishedAt": "2026-12-23T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 23. 09:00",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "impact": 15,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트"
+          ],
+          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -141,21 +156,6 @@
             "코딩 에이전트"
           ],
           "why": "에이전트, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "The next generation of game development",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "publishedAt": "2026-12-21T05:44:00.000Z",
-          "publishedAtKst": "2026. 12. 21. 14:44",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "impact": 13,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "GPT"
-          ],
-          "why": "GPT 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -163,7 +163,7 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 82,
+      "score": 81,
       "delta": 8,
       "weight": 0.18,
       "confidence": 82,
@@ -194,7 +194,7 @@
           "publishedAt": "2026-12-23T03:38:42.000Z",
           "publishedAtKst": "2026. 12. 23. 12:38",
           "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The c",
-          "impact": 28,
+          "impact": 26,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -265,24 +265,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 53,
-      "delta": 1,
+      "score": 93,
+      "delta": 11,
       "weight": 0.28,
-      "confidence": 65,
-      "trend": "watch",
+      "confidence": 92,
+      "trend": "hot",
       "items": [
         {
-          "title": "최신 논문 수집이 비어 있으면 이전 스냅샷과 보수 점수를 우선합니다",
-          "source": "arXiv 점검",
-          "url": "https://arxiv.org/list/cs.AI/recent",
-          "publishedAt": "2026-12-24T01:00:14.814Z",
-          "publishedAtKst": "2026. 12. 24. 10:00",
-          "summary": "논문 수 자체보다 에이전트, 추론, 자동 연구, 벤치마크 변화 키워드를 가중합니다.",
-          "impact": 5,
-          "confidence": 65,
-          "stance": "watch",
-          "tags": [],
-          "why": "큰 날짜 변동보다는 관측 로그에 반영할 신호입니다."
+          "title": "A harness for evaluating coding agents that build surrogate models",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.39727v1",
+          "publishedAt": "2026-12-23T18:47:43.000Z",
+          "publishedAtKst": "2026. 12. 24. 03:47",
+          "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "추론",
+            "Claude",
+            "LLM"
+          ],
+          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.39690v1",
+          "publishedAt": "2026-12-23T18:30:34.000Z",
+          "publishedAtKst": "2026. 12. 24. 03:30",
+          "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper pres",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "자율성",
+            "LLM",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.39625v1",
+          "publishedAt": "2026-12-23T17:59:36.000Z",
+          "publishedAtKst": "2026. 12. 24. 02:59",
+          "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while s",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "자기개선",
+            "LLM",
+            "모델"
+          ],
+          "why": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.39601v1",
+          "publishedAt": "2026-12-23T17:45:10.000Z",
+          "publishedAtKst": "2026. 12. 24. 02:45",
+          "summary": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence V",
+          "impact": 35,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "LLM",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "추론, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.39766v1",
+          "publishedAt": "2026-12-23T18:59:41.000Z",
+          "publishedAtKst": "2026. 12. 24. 03:59",
+          "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference we",
+          "impact": 34,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "프런티어 모델",
+            "Claude",
+            "모델"
+          ],
+          "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -290,24 +367,90 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 50,
-      "delta": 0,
+      "score": 74,
+      "delta": 6,
       "weight": 0.2,
-      "confidence": 38,
-      "trend": "watch",
+      "confidence": 57,
+      "trend": "hot",
       "items": [
         {
-          "title": "커뮤니티 열기는 날짜를 직접 움직이지 않고 온도 보조 신호로만 반영합니다",
-          "source": "커뮤니티 점검",
-          "url": "https://news.ycombinator.com/",
-          "publishedAt": "2026-12-24T01:00:14.814Z",
-          "publishedAtKst": "2026. 12. 24. 10:00",
-          "summary": "밈, 루머, 반복 인용을 피하기 위해 커뮤니티 신호의 가중치는 낮게 유지합니다.",
-          "impact": 2,
-          "confidence": 38,
-          "stance": "watch",
-          "tags": [],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "title": "Show HN: Open Voice Harness, talk to your coding agents from your phone",
+          "source": "Hacker News",
+          "url": "https://github.com/oborchers/open-voice-harness",
+          "publishedAt": "2026-12-24T09:28:59.000Z",
+          "publishedAtKst": "2026. 12. 24. 18:28",
+          "summary": "2 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: A design reference library for both humans and coding agents",
+          "source": "Hacker News",
+          "url": "https://dotfizz.design/",
+          "publishedAt": "2026-12-24T09:04:15.000Z",
+          "publishedAtKst": "2026. 12. 24. 18:04",
+          "summary": "1 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "How well do coding agents work on legacy code?",
+          "source": "Hacker News",
+          "url": "https://corestory.ai/research/v3-benchmarks",
+          "publishedAt": "2026-12-23T15:46:47.000Z",
+          "publishedAtKst": "2026. 12. 24. 00:46",
+          "summary": "2 points, 0 comments",
+          "impact": 17,
+          "confidence": 58,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "publishedAt": "2026-12-23T00:28:03.000Z",
+          "publishedAtKst": "2026. 12. 23. 09:28",
+          "summary": "824 points, 110 comments",
+          "impact": 15,
+          "confidence": 53,
+          "stance": "accelerate",
+          "tags": [
+            "LLM"
+          ],
+          "why": "LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+          "source": "Hacker News",
+          "url": "https://github.com/zachgrayio/freehands",
+          "publishedAt": "2026-12-23T03:00:31.000Z",
+          "publishedAtKst": "2026. 12. 23. 12:00",
+          "summary": "11 points, 11 comments",
+          "impact": 12,
+          "confidence": 53,
+          "stance": "accelerate",
+          "tags": [
+            "프런티어 모델",
+            "모델"
+          ],
+          "why": "프런티어 모델, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     }
@@ -321,21 +464,28 @@
       "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "My personal takes on METR’s alignment assessment of Anthropic models",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
-      "impact": 28,
-      "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.39727v1",
+      "impact": 36,
+      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "impact": 25,
-      "reason": "추론, ChatGPT 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.39690v1",
+      "impact": 36,
+      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
+    {
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.39747v1",
+      "impact": -4,
+      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
+    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects",
@@ -349,13 +499,6 @@
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "impact": 5,
       "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
-      "impact": 6,
-      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
