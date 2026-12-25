@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T20:22:38.347Z",
-  "generatedAtKst": "2026. 12. 25. 05:22",
-  "nextUpdateAt": "2026-12-24T21:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 25. 06:00",
+  "generatedAt": "2026-12-25T00:57:48.124Z",
+  "generatedAtKst": "2026. 12. 25. 09:57",
+  "nextUpdateAt": "2026-12-25T03:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 25. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -15,7 +15,7 @@
     "medianDate": "2032-07-20",
     "rangeStart": "2027-01-01",
     "rangeEnd": "2039-06-24",
-    "dday": 2035,
+    "dday": 2034,
     "confidence": 76,
     "deltaDays": -42,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
@@ -25,9 +25,9 @@
     "score": 78,
     "temperature": 55,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 50,
+    "hotCount": 48,
     "coldCount": 5,
-    "summary": "가속 신호 50건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 48건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-22T19:00:00.000Z",
           "publishedAtKst": "2026. 12. 23. 04:00",
           "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-          "impact": 22,
+          "impact": 21,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -127,28 +127,28 @@
           "why": "에이전트, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "publishedAt": "2026-12-21T06:00:00.000Z",
-          "publishedAtKst": "2026. 12. 21. 15:00",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "impact": 13,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "GPT",
-            "모델"
-          ],
-          "why": "GPT, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
           "title": "How we built Intelligent UI in ChatGPT",
           "source": "OpenAI News",
           "url": "https://openai.com/index/how-we-built-intelligent-ui",
           "publishedAt": "2026-12-18T08:00:00.000Z",
           "publishedAtKst": "2026. 12. 18. 17:00",
           "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "impact": 13,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "publishedAtKst": "2026. 12. 18. 17:00",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
           "impact": 13,
           "confidence": 92,
           "stance": "accelerate",
@@ -164,7 +164,7 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 81,
+      "score": 80,
       "delta": 8,
       "weight": 0.18,
       "confidence": 82,
@@ -177,7 +177,7 @@
           "publishedAt": "2026-12-22T23:39:44.000Z",
           "publishedAtKst": "2026. 12. 23. 08:39",
           "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focu",
-          "impact": 35,
+          "impact": 33,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -195,7 +195,7 @@
           "publishedAt": "2026-12-23T03:38:42.000Z",
           "publishedAtKst": "2026. 12. 23. 12:38",
           "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The c",
-          "impact": 24,
+          "impact": 23,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -266,8 +266,8 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 92,
-      "delta": 11,
+      "score": 91,
+      "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
@@ -297,7 +297,7 @@
           "publishedAt": "2026-12-23T18:30:34.000Z",
           "publishedAtKst": "2026. 12. 24. 03:30",
           "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper pres",
-          "impact": 36,
+          "impact": 34,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -315,7 +315,7 @@
           "publishedAt": "2026-12-23T17:59:36.000Z",
           "publishedAtKst": "2026. 12. 24. 02:59",
           "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while s",
-          "impact": 34,
+          "impact": 32,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -327,31 +327,13 @@
           "why": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Learning Efficient Linguistic Protocols for Agent Communication",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.39676v1",
-          "publishedAt": "2026-12-23T18:26:43.000Z",
-          "publishedAtKst": "2026. 12. 24. 03:26",
-          "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages o",
-          "impact": 32,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "추론",
-            "LLM",
-            "모델"
-          ],
-          "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
           "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.39601v1",
           "publishedAt": "2026-12-23T17:45:10.000Z",
           "publishedAtKst": "2026. 12. 24. 02:45",
           "summary": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence V",
-          "impact": 32,
+          "impact": 31,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -361,6 +343,24 @@
             "벤치마크"
           ],
           "why": "추론, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.39766v1",
+          "publishedAt": "2026-12-23T18:59:41.000Z",
+          "publishedAtKst": "2026. 12. 24. 03:59",
+          "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference we",
+          "impact": 30,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "프런티어 모델",
+            "Claude",
+            "모델"
+          ],
+          "why": "에이전트, 프런티어 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -396,7 +396,7 @@
           "url": "https://news.ycombinator.com/item?id=51016411",
           "publishedAt": "2026-12-23T00:28:03.000Z",
           "publishedAtKst": "2026. 12. 23. 09:28",
-          "summary": "832 points, 114 comments",
+          "summary": "836 points, 114 comments",
           "impact": 14,
           "confidence": 52,
           "stance": "accelerate",
@@ -422,29 +422,30 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+          "title": "Large Language Models Do Not Always Need Readable Language",
           "source": "Hacker News",
-          "url": "https://agentchatroom.cloud/",
-          "publishedAt": "2026-12-24T20:16:30.000Z",
-          "publishedAtKst": "2026. 12. 25. 05:16",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "url": "https://arxiv.org/abs/2606.19857",
+          "publishedAt": "2026-12-23T15:13:19.000Z",
+          "publishedAtKst": "2026. 12. 24. 00:13",
+          "summary": "2 points, 0 comments",
+          "impact": 9,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
-            "Claude"
+            "LLM",
+            "모델"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+          "title": "Show HN: Stylus – agentic vector graphics editor",
           "source": "Hacker News",
-          "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
-          "publishedAt": "2026-12-24T19:46:35.000Z",
-          "publishedAtKst": "2026. 12. 25. 04:46",
+          "url": "https://stylus.dev/",
+          "publishedAt": "2026-12-24T16:58:31.000Z",
+          "publishedAtKst": "2026. 12. 25. 01:58",
           "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "impact": 9,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
             "에이전트"
@@ -466,14 +467,14 @@
       "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.39690v1",
-      "impact": 36,
+      "impact": 34,
       "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
       "source": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
-      "impact": 35,
+      "impact": 33,
       "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
@@ -482,7 +483,7 @@
       "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.39747v1",
-      "impact": -3,
+      "impact": -2,
       "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
