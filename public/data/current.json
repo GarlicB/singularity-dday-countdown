@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T20:19:32.172Z",
-  "generatedAtKst": "2026. 12. 26. 05:19",
-  "nextUpdateAt": "2026-12-25T21:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 26. 06:00",
+  "generatedAt": "2026-12-26T00:44:39.184Z",
+  "generatedAtKst": "2026. 12. 26. 09:44",
+  "nextUpdateAt": "2026-12-26T03:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 26. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -15,7 +15,7 @@
     "medianDate": "2032-07-20",
     "rangeStart": "2027-01-01",
     "rangeEnd": "2039-06-24",
-    "dday": 2034,
+    "dday": 2033,
     "confidence": 76,
     "deltaDays": -42,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
@@ -47,8 +47,8 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 70,
-      "delta": 4,
+      "value": 76,
+      "delta": 5,
       "tone": "hot"
     },
     {
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-22T19:00:00.000Z",
           "publishedAtKst": "2026. 12. 23. 04:00",
           "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-          "impact": 18,
+          "impact": 17,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -164,7 +164,7 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 78,
+      "score": 77,
       "delta": 7,
       "weight": 0.18,
       "confidence": 82,
@@ -177,7 +177,7 @@
           "publishedAt": "2026-12-22T23:39:44.000Z",
           "publishedAtKst": "2026. 12. 23. 08:39",
           "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focu",
-          "impact": 26,
+          "impact": 24,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -207,24 +207,6 @@
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "My personal takes on METR’s alignment assessment of Anthropic models",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
-          "publishedAt": "2026-12-23T03:38:42.000Z",
-          "publishedAtKst": "2026. 12. 23. 12:38",
-          "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The c",
-          "impact": 18,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "자율성",
-            "추론"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
           "title": "Ambitious mechanistic estimation",
           "source": "Alignment Forum",
           "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
@@ -241,6 +223,24 @@
             "추론"
           ],
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+          "publishedAt": "2026-12-23T03:38:42.000Z",
+          "publishedAtKst": "2026. 12. 23. 12:38",
+          "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The c",
+          "impact": 17,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "자율성",
+            "추론"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "Open-sourcing replications of 12 system card alignment evaluations",
@@ -266,8 +266,8 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 92,
-      "delta": 11,
+      "score": 91,
+      "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
@@ -333,7 +333,7 @@
           "publishedAt": "2026-12-24T18:21:59.000Z",
           "publishedAtKst": "2026. 12. 25. 03:21",
           "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We ad",
-          "impact": 32,
+          "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -351,7 +351,7 @@
           "publishedAt": "2026-12-24T18:43:14.000Z",
           "publishedAtKst": "2026. 12. 25. 03:43",
           "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation ",
-          "impact": 30,
+          "impact": 29,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -368,10 +368,10 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 68,
+      "score": 69,
       "delta": 5,
       "weight": 0.2,
-      "confidence": 54,
+      "confidence": 56,
       "trend": "hot",
       "items": [
         {
@@ -381,8 +381,8 @@
           "publishedAt": "2026-12-25T12:30:32.000Z",
           "publishedAtKst": "2026. 12. 25. 21:30",
           "summary": "4 points, 0 comments",
-          "impact": 23,
-          "confidence": 63,
+          "impact": 22,
+          "confidence": 62,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -392,29 +392,14 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "title": "Bash is the only tool a coding agent needs",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "publishedAt": "2026-12-23T00:28:03.000Z",
-          "publishedAtKst": "2026. 12. 23. 09:28",
-          "summary": "839 points, 114 comments",
-          "impact": 13,
-          "confidence": 49,
-          "stance": "accelerate",
-          "tags": [
-            "LLM"
-          ],
-          "why": "LLM 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "How well do coding agents work on legacy code?",
-          "source": "Hacker News",
-          "url": "https://corestory.ai/research/v3-benchmarks",
-          "publishedAt": "2026-12-23T15:46:47.000Z",
-          "publishedAtKst": "2026. 12. 24. 00:46",
-          "summary": "2 points, 0 comments",
-          "impact": 12,
-          "confidence": 52,
+          "url": "https://ytimesy.com/blog/bash-only",
+          "publishedAt": "2026-12-26T00:25:10.000Z",
+          "publishedAtKst": "2026. 12. 26. 09:25",
+          "summary": "1 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -423,32 +408,49 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "I stopped reading code: from VS Code to agent apps – Conjoined Triangles",
+          "title": "When frontier models become smarter than us, are more instructions a handicap?",
           "source": "Hacker News",
-          "url": "https://thisisfatih.com/posts/i-stopped-reading-code-vs-code-to-agent-apps",
-          "publishedAt": "2026-12-25T19:47:34.000Z",
-          "publishedAtKst": "2026. 12. 26. 04:47",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "url": "https://news.ycombinator.com/item?id=51055495",
+          "publishedAt": "2026-12-26T00:14:19.000Z",
+          "publishedAtKst": "2026. 12. 26. 09:14",
+          "summary": "2 points, 1 comments",
+          "impact": 14,
+          "confidence": 56,
+          "stance": "accelerate",
+          "tags": [
+            "프런티어 모델",
+            "모델"
+          ],
+          "why": "프런티어 모델, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "How well do coding agents work on legacy code?",
+          "source": "Hacker News",
+          "url": "https://corestory.ai/research/v3-benchmarks",
+          "publishedAt": "2026-12-23T15:46:47.000Z",
+          "publishedAtKst": "2026. 12. 24. 00:46",
+          "summary": "2 points, 0 comments",
+          "impact": 11,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
-            "에이전트"
+            "에이전트",
+            "코딩 에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Struct, Open-source, BYOK desktop agent workstation",
+          "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
           "source": "Hacker News",
-          "url": "https://f-ai-labs.github.io/F-AI_HQ/",
-          "publishedAt": "2026-12-25T19:36:39.000Z",
-          "publishedAtKst": "2026. 12. 26. 04:36",
+          "url": "https://news.ycombinator.com/item?id=51050148",
+          "publishedAt": "2026-12-25T14:54:29.000Z",
+          "publishedAtKst": "2026. 12. 25. 23:54",
           "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "impact": 8,
+          "confidence": 51,
           "stance": "watch",
           "tags": [
-            "에이전트"
+            "LLM"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -480,11 +482,11 @@
   ],
   "topDampeners": [
     {
-      "title": "Show HN: Visualizing the anomalous kinetic energy of dropped AirPods",
+      "title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
       "source": "Hacker News",
-      "url": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+      "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
       "impact": -2,
-      "reason": "전력 병목 이슈가 있어 감속 신호로 분류했습니다."
+      "reason": "안전 이슈 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
