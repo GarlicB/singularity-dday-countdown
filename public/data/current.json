@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T00:44:39.184Z",
-  "generatedAtKst": "2026. 12. 26. 09:44",
-  "nextUpdateAt": "2026-12-26T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 26. 12:00",
+  "generatedAt": "2026-12-26T09:15:04.683Z",
+  "generatedAtKst": "2026. 12. 26. 18:15",
+  "nextUpdateAt": "2026-12-26T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 27. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -25,9 +25,9 @@
     "score": 78,
     "temperature": 55,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 47,
+    "hotCount": 46,
     "coldCount": 6,
-    "summary": "가속 신호 47건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 46건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -47,8 +47,8 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 76,
-      "delta": 5,
+      "value": 70,
+      "delta": 4,
       "tone": "hot"
     },
     {
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-22T19:00:00.000Z",
           "publishedAtKst": "2026. 12. 23. 04:00",
           "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-          "impact": 17,
+          "impact": 16,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -110,21 +110,6 @@
             "코딩 에이전트"
           ],
           "why": "에이전트, Gemini 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "A Sonnet for Another Machine",
-          "source": "OpenAI News",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-          "publishedAt": "2026-12-23T00:00:00.000Z",
-          "publishedAtKst": "2026. 12. 23. 09:00",
-          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-          "impact": 13,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "How we built Intelligent UI in ChatGPT",
@@ -157,6 +142,22 @@
             "GPT"
           ],
           "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Market beyond your means",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
+          "publishedAtKst": "2026. 12. 18. 09:00",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "impact": 13,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -164,7 +165,7 @@
       "key": "academic",
       "label": "학계소식",
       "description": "AI 연구기관, 평가기관, 장기 지표",
-      "score": 77,
+      "score": 76,
       "delta": 7,
       "weight": 0.18,
       "confidence": 82,
@@ -177,7 +178,7 @@
           "publishedAt": "2026-12-22T23:39:44.000Z",
           "publishedAtKst": "2026. 12. 23. 08:39",
           "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focu",
-          "impact": 24,
+          "impact": 21,
           "confidence": 82,
           "stance": "accelerate",
           "tags": [
@@ -225,24 +226,6 @@
           "why": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "My personal takes on METR’s alignment assessment of Anthropic models",
-          "source": "Alignment Forum",
-          "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
-          "publishedAt": "2026-12-23T03:38:42.000Z",
-          "publishedAtKst": "2026. 12. 23. 12:38",
-          "summary": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The c",
-          "impact": 17,
-          "confidence": 82,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "자율성",
-            "추론"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
           "title": "Open-sourcing replications of 12 system card alignment evaluations",
           "source": "Alignment Forum",
           "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
@@ -259,6 +242,24 @@
             "GPT"
           ],
           "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+          "source": "Alignment Forum",
+          "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+          "publishedAt": "2026-12-12T14:06:06.000Z",
+          "publishedAtKst": "2026. 12. 12. 23:06",
+          "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Under",
+          "impact": 16,
+          "confidence": 82,
+          "stance": "accelerate",
+          "tags": [
+            "AGI",
+            "에이전트",
+            "자율성",
+            "추론"
+          ],
+          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -266,30 +267,12 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 91,
+      "score": 90,
       "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
       "items": [
-        {
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.41450v1",
-          "publishedAt": "2026-12-24T18:59:37.000Z",
-          "publishedAtKst": "2026. 12. 25. 03:59",
-          "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
-          "impact": 36,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "자기개선",
-            "GPT",
-            "Claude"
-          ],
-          "why": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
-        },
         {
           "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
           "source": "arXiv",
@@ -309,13 +292,31 @@
           "why": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.41450v1",
+          "publishedAt": "2026-12-24T18:59:37.000Z",
+          "publishedAtKst": "2026. 12. 25. 03:59",
+          "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
+          "impact": 34,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "자기개선",
+            "GPT",
+            "Claude"
+          ],
+          "why": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.41320v1",
           "publishedAt": "2026-12-24T17:46:25.000Z",
           "publishedAtKst": "2026. 12. 25. 02:46",
           "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct so",
-          "impact": 36,
+          "impact": 34,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -333,7 +334,7 @@
           "publishedAt": "2026-12-24T18:21:59.000Z",
           "publishedAtKst": "2026. 12. 25. 03:21",
           "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We ad",
-          "impact": 30,
+          "impact": 28,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -351,7 +352,7 @@
           "publishedAt": "2026-12-24T18:43:14.000Z",
           "publishedAtKst": "2026. 12. 25. 03:43",
           "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation ",
-          "impact": 29,
+          "impact": 27,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -368,12 +369,29 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 69,
-      "delta": 5,
+      "score": 73,
+      "delta": 6,
       "weight": 0.2,
-      "confidence": 56,
+      "confidence": 58,
       "trend": "hot",
       "items": [
+        {
+          "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+          "source": "Hacker News",
+          "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+          "publishedAt": "2026-12-26T00:59:14.000Z",
+          "publishedAtKst": "2026. 12. 26. 09:59",
+          "summary": "3 points, 0 comments",
+          "impact": 23,
+          "confidence": 64,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트",
+            "벤치마크"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
           "source": "Hacker News",
@@ -381,8 +399,8 @@
           "publishedAt": "2026-12-25T12:30:32.000Z",
           "publishedAtKst": "2026. 12. 25. 21:30",
           "summary": "4 points, 0 comments",
-          "impact": 22,
-          "confidence": 62,
+          "impact": 20,
+          "confidence": 60,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -392,65 +410,50 @@
           "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Bash is the only tool a coding agent needs",
+          "title": "Homomorphic Encrypted Inference of Large Language Model with KV Cache",
           "source": "Hacker News",
-          "url": "https://ytimesy.com/blog/bash-only",
-          "publishedAt": "2026-12-26T00:25:10.000Z",
-          "publishedAtKst": "2026. 12. 26. 09:25",
+          "url": "https://arxiv.org/abs/2602.11470",
+          "publishedAt": "2026-12-26T08:46:32.000Z",
+          "publishedAtKst": "2026. 12. 26. 17:46",
           "summary": "1 points, 0 comments",
-          "impact": 19,
-          "confidence": 60,
+          "impact": 16,
+          "confidence": 58,
           "stance": "accelerate",
           "tags": [
-            "에이전트",
-            "코딩 에이전트"
+            "LLM",
+            "모델",
+            "추론 인프라"
           ],
-          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "When frontier models become smarter than us, are more instructions a handicap?",
+          "title": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51055495",
-          "publishedAt": "2026-12-26T00:14:19.000Z",
-          "publishedAtKst": "2026. 12. 26. 09:14",
-          "summary": "2 points, 1 comments",
-          "impact": 14,
-          "confidence": 56,
-          "stance": "accelerate",
-          "tags": [
-            "프런티어 모델",
-            "모델"
-          ],
-          "why": "프런티어 모델, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "How well do coding agents work on legacy code?",
-          "source": "Hacker News",
-          "url": "https://corestory.ai/research/v3-benchmarks",
-          "publishedAt": "2026-12-23T15:46:47.000Z",
-          "publishedAtKst": "2026. 12. 24. 00:46",
+          "url": "https://github.com/tinybigideas/lobe-market",
+          "publishedAt": "2026-12-26T08:35:14.000Z",
+          "publishedAtKst": "2026. 12. 26. 17:35",
           "summary": "2 points, 0 comments",
-          "impact": 11,
-          "confidence": 52,
-          "stance": "watch",
+          "impact": 15,
+          "confidence": 57,
+          "stance": "accelerate",
           "tags": [
             "에이전트",
-            "코딩 에이전트"
+            "LLM"
           ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
+          "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050148",
-          "publishedAt": "2026-12-25T14:54:29.000Z",
-          "publishedAtKst": "2026. 12. 25. 23:54",
+          "url": "https://github.com/uniteonline/claude-ru-bridge",
+          "publishedAt": "2026-12-26T09:04:57.000Z",
+          "publishedAtKst": "2026. 12. 26. 18:04",
           "summary": "1 points, 0 comments",
-          "impact": 8,
-          "confidence": 51,
+          "impact": 10,
+          "confidence": 53,
           "stance": "watch",
           "tags": [
-            "LLM"
+            "Claude"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -459,13 +462,6 @@
   ],
   "topDrivers": [
     {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.41450v1",
-      "impact": 36,
-      "reason": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41332v1",
@@ -473,20 +469,27 @@
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "impact": 34,
+      "reason": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
       "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41320v1",
-      "impact": 36,
+      "impact": 34,
       "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
     {
-      "title": "Hottest AI safety job pays up to $688,000, field still can't hire fast enough",
+      "title": "I have a dream, for the energy in our homes",
       "source": "Hacker News",
-      "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
+      "url": "https://ameetdesh.github.io/writeups/i-have-a-dream-home-energy/",
       "impact": -2,
-      "reason": "안전 이슈 이슈가 있어 감속 신호로 분류했습니다."
+      "reason": "전력 병목 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
