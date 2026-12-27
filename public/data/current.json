@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T00:14:37.265Z",
-  "generatedAtKst": "2026. 12. 27. 09:14",
-  "nextUpdateAt": "2026-12-27T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 27. 12:00",
+  "generatedAt": "2026-12-27T09:39:07.090Z",
+  "generatedAtKst": "2026. 12. 27. 18:39",
+  "nextUpdateAt": "2026-12-27T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 28. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -25,9 +25,9 @@
     "score": 75,
     "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 43,
+    "hotCount": 42,
     "coldCount": 5,
-    "summary": "가속 신호 43건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 42건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -267,10 +267,10 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 85,
-      "delta": 9,
+      "score": 83,
+      "delta": 8,
       "weight": 0.28,
-      "confidence": 91,
+      "confidence": 89,
       "trend": "hot",
       "items": [
         {
@@ -280,7 +280,7 @@
           "publishedAt": "2026-12-24T17:55:10.000Z",
           "publishedAtKst": "2026. 12. 25. 02:55",
           "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition",
-          "impact": 31,
+          "impact": 28,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -298,8 +298,8 @@
           "publishedAt": "2026-12-24T18:59:37.000Z",
           "publishedAtKst": "2026. 12. 25. 03:59",
           "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
-          "impact": 29,
-          "confidence": 92,
+          "impact": 26,
+          "confidence": 91,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -316,8 +316,8 @@
           "publishedAt": "2026-12-24T17:46:25.000Z",
           "publishedAtKst": "2026. 12. 25. 02:46",
           "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct so",
-          "impact": 29,
-          "confidence": 92,
+          "impact": 26,
+          "confidence": 90,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -334,8 +334,8 @@
           "publishedAt": "2026-12-24T18:21:59.000Z",
           "publishedAtKst": "2026. 12. 25. 03:21",
           "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We ad",
-          "impact": 24,
-          "confidence": 90,
+          "impact": 22,
+          "confidence": 87,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -352,8 +352,8 @@
           "publishedAt": "2026-12-24T18:43:14.000Z",
           "publishedAtKst": "2026. 12. 25. 03:43",
           "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation ",
-          "impact": 23,
-          "confidence": 90,
+          "impact": 21,
+          "confidence": 87,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -369,12 +369,28 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 69,
-      "delta": 5,
+      "score": 73,
+      "delta": 6,
       "weight": 0.2,
-      "confidence": 56,
+      "confidence": 58,
       "trend": "hot",
       "items": [
+        {
+          "title": "AI Coding Agent for Building Ambitious Software with No Limits",
+          "source": "Hacker News",
+          "url": "https://joinandika.com",
+          "publishedAt": "2026-12-27T09:16:02.000Z",
+          "publishedAtKst": "2026. 12. 27. 18:16",
+          "summary": "1 points, 2 comments",
+          "impact": 19,
+          "confidence": 60,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
           "source": "Hacker News",
@@ -382,8 +398,8 @@
           "publishedAt": "2026-12-26T00:59:14.000Z",
           "publishedAtKst": "2026. 12. 26. 09:59",
           "summary": "3 points, 0 comments",
-          "impact": 21,
-          "confidence": 60,
+          "impact": 19,
+          "confidence": 59,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -399,8 +415,8 @@
           "publishedAt": "2026-12-25T12:30:32.000Z",
           "publishedAtKst": "2026. 12. 25. 21:30",
           "summary": "6 points, 0 comments",
-          "impact": 18,
-          "confidence": 58,
+          "impact": 16,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -416,8 +432,8 @@
           "publishedAt": "2026-12-26T08:46:32.000Z",
           "publishedAtKst": "2026. 12. 26. 17:46",
           "summary": "1 points, 0 comments",
-          "impact": 14,
-          "confidence": 56,
+          "impact": 13,
+          "confidence": 55,
           "stance": "accelerate",
           "tags": [
             "LLM",
@@ -425,21 +441,6 @@
             "추론 인프라"
           ],
           "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050148",
-          "publishedAt": "2026-12-25T14:54:29.000Z",
-          "publishedAtKst": "2026. 12. 25. 23:54",
-          "summary": "1 points, 0 comments",
-          "impact": 7,
-          "confidence": 49,
-          "stance": "watch",
-          "tags": [
-            "LLM"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
       ]
     }
@@ -449,21 +450,21 @@
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41332v1",
-      "impact": 31,
+      "impact": 28,
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41450v1",
-      "impact": 29,
+      "impact": 26,
       "reason": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41320v1",
-      "impact": 29,
+      "impact": 26,
       "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
