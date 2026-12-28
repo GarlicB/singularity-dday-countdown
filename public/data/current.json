@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T19:17:57.701Z",
-  "generatedAtKst": "2026. 12. 28. 04:17",
-  "nextUpdateAt": "2026-12-27T21:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 28. 06:00",
+  "generatedAt": "2026-12-28T00:25:41.279Z",
+  "generatedAtKst": "2026. 12. 28. 09:25",
+  "nextUpdateAt": "2026-12-28T03:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 28. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -15,7 +15,7 @@
     "medianDate": "2033-01-16",
     "rangeStart": "2027-01-01",
     "rangeEnd": "2039-12-21",
-    "dday": 2212,
+    "dday": 2211,
     "confidence": 76,
     "deltaDays": -36,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
@@ -25,9 +25,9 @@
     "score": 74,
     "temperature": 52,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 39,
+    "hotCount": 36,
     "coldCount": 5,
-    "summary": "가속 신호 39건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 36건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -266,10 +266,10 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 79,
+      "score": 78,
       "delta": 7,
       "weight": 0.28,
-      "confidence": 87,
+      "confidence": 85,
       "trend": "hot",
       "items": [
         {
@@ -279,8 +279,8 @@
           "publishedAt": "2026-12-24T17:55:10.000Z",
           "publishedAtKst": "2026. 12. 25. 02:55",
           "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition",
-          "impact": 24,
-          "confidence": 89,
+          "impact": 22,
+          "confidence": 87,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -297,8 +297,8 @@
           "publishedAt": "2026-12-24T18:59:37.000Z",
           "publishedAtKst": "2026. 12. 25. 03:59",
           "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
-          "impact": 23,
-          "confidence": 88,
+          "impact": 21,
+          "confidence": 86,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -315,8 +315,8 @@
           "publishedAt": "2026-12-24T17:46:25.000Z",
           "publishedAtKst": "2026. 12. 25. 02:46",
           "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct so",
-          "impact": 22,
-          "confidence": 87,
+          "impact": 21,
+          "confidence": 86,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -333,8 +333,8 @@
           "publishedAt": "2026-12-24T18:21:59.000Z",
           "publishedAtKst": "2026. 12. 25. 03:21",
           "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We ad",
-          "impact": 19,
-          "confidence": 85,
+          "impact": 18,
+          "confidence": 83,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -351,8 +351,8 @@
           "publishedAt": "2026-12-24T18:43:14.000Z",
           "publishedAtKst": "2026. 12. 25. 03:43",
           "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation ",
-          "impact": 18,
-          "confidence": 84,
+          "impact": 17,
+          "confidence": 83,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -368,12 +368,28 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 67,
-      "delta": 4,
+      "score": 69,
+      "delta": 5,
       "weight": 0.2,
       "confidence": 54,
       "trend": "hot",
       "items": [
+        {
+          "title": "What did you paste into ChatGPT today?",
+          "source": "Hacker News",
+          "url": "https://github.com/gaurjin/omna-plugin",
+          "publishedAt": "2026-12-28T00:18:55.000Z",
+          "publishedAtKst": "2026. 12. 28. 09:18",
+          "summary": "1 points, 0 comments",
+          "impact": 16,
+          "confidence": 58,
+          "stance": "accelerate",
+          "tags": [
+            "ChatGPT",
+            "GPT"
+          ],
+          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
           "source": "Hacker News",
@@ -381,8 +397,8 @@
           "publishedAt": "2026-12-26T00:59:14.000Z",
           "publishedAtKst": "2026. 12. 26. 09:59",
           "summary": "3 points, 0 comments",
-          "impact": 17,
-          "confidence": 57,
+          "impact": 16,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -398,8 +414,8 @@
           "publishedAt": "2026-12-25T12:30:32.000Z",
           "publishedAtKst": "2026. 12. 25. 21:30",
           "summary": "8 points, 0 comments",
-          "impact": 14,
-          "confidence": 54,
+          "impact": 13,
+          "confidence": 53,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -416,7 +432,7 @@
           "publishedAtKst": "2026. 12. 26. 17:46",
           "summary": "1 points, 0 comments",
           "impact": 12,
-          "confidence": 53,
+          "confidence": 52,
           "stance": "accelerate",
           "tags": [
             "LLM",
@@ -426,12 +442,12 @@
           "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51076754",
-          "publishedAt": "2026-12-27T18:33:48.000Z",
-          "publishedAtKst": "2026. 12. 28. 03:33",
-          "summary": "1 points, 4 comments",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "publishedAt": "2026-12-28T00:07:54.000Z",
+          "publishedAtKst": "2026. 12. 28. 09:07",
+          "summary": "5 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
@@ -448,21 +464,21 @@
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41332v1",
-      "impact": 24,
+      "impact": 22,
       "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41450v1",
-      "impact": 23,
+      "impact": 21,
       "reason": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
       "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.41320v1",
-      "impact": 22,
+      "impact": 21,
       "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
