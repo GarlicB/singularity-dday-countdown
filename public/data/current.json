@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T10:15:14.869Z",
-  "generatedAtKst": "2026. 12. 29. 19:15",
-  "nextUpdateAt": "2026-12-29T15:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 30. 00:00",
+  "generatedAt": "2026-12-29T21:39:37.727Z",
+  "generatedAtKst": "2026. 12. 30. 06:39",
+  "nextUpdateAt": "2026-12-30T03:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 30. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,22 +12,22 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-10-18",
+    "medianDate": "2032-09-03",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-09-22",
-    "dday": 2120,
+    "rangeEnd": "2039-08-08",
+    "dday": 2075,
     "confidence": 76,
-    "deltaDays": -39,
+    "deltaDays": -40,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 76,
-    "temperature": 53,
+    "score": 77,
+    "temperature": 54,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 45,
+    "hotCount": 47,
     "coldCount": 5,
-    "summary": "가속 신호 45건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 47건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -71,12 +71,27 @@
       "key": "major",
       "label": "중요소식",
       "description": "공식 발표, 주요 AI 기업, 글로벌 뉴스 흐름",
-      "score": 71,
-      "delta": 5,
+      "score": 72,
+      "delta": 6,
       "weight": 0.34,
       "confidence": 92,
       "trend": "hot",
       "items": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "publishedAt": "2026-12-29T15:00:00.000Z",
+          "publishedAtKst": "2026. 12. 30. 00:00",
+          "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+          "impact": 16,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "Gemini"
+          ],
+          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "source": "OpenAI News",
@@ -93,21 +108,6 @@
             "GPT"
           ],
           "why": "추론, ChatGPT 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "publishedAt": "2026-12-27T14:50:31.000Z",
-          "publishedAtKst": "2026. 12. 27. 23:50",
-          "summary": "",
-          "impact": 14,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "Gemini"
-          ],
-          "why": "Gemini 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
           "title": "How we built Intelligent UI in ChatGPT",
@@ -265,7 +265,7 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 93,
+      "score": 92,
       "delta": 11,
       "weight": 0.28,
       "confidence": 92,
@@ -332,7 +332,7 @@
           "publishedAt": "2026-12-28T17:57:00.000Z",
           "publishedAtKst": "2026. 12. 29. 02:57",
           "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organiz",
-          "impact": 34,
+          "impact": 31,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -350,7 +350,7 @@
           "publishedAt": "2026-12-28T18:35:53.000Z",
           "publishedAtKst": "2026. 12. 29. 03:35",
           "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make",
-          "impact": 33,
+          "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -367,36 +367,51 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 64,
+      "score": 65,
       "delta": 4,
       "weight": 0.2,
       "confidence": 55,
       "trend": "hot",
       "items": [
         {
-          "title": "Private memory for ChatGPT, Claude and Gemini running in the browser",
+          "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
           "source": "Hacker News",
-          "url": "https://chromewebstore.google.com/detail/semantic-cache-ai/mppdhejkhfhejcbejcmdgpmigbhcdmif",
-          "publishedAt": "2026-12-29T09:06:25.000Z",
-          "publishedAtKst": "2026. 12. 29. 18:06",
-          "summary": "1 points, 0 comments",
-          "impact": 30,
-          "confidence": 66,
+          "url": "https://github.com/Ixway-Labs/ixway",
+          "publishedAt": "2026-12-29T19:07:27.000Z",
+          "publishedAtKst": "2026. 12. 30. 04:07",
+          "summary": "3 points, 0 comments",
+          "impact": 19,
+          "confidence": 60,
           "stance": "accelerate",
           "tags": [
-            "ChatGPT",
-            "GPT",
-            "Gemini",
-            "Claude"
+            "에이전트",
+            "코딩 에이전트"
           ],
-          "why": "ChatGPT, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, 코딩 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
+          "title": "Show HN: Lemon-pi, the fastest inference plugin for pi agent to run local models",
           "source": "Hacker News",
-          "url": "https://delivrie.io/docs/mcp",
-          "publishedAt": "2026-12-29T09:46:30.000Z",
-          "publishedAtKst": "2026. 12. 29. 18:46",
+          "url": "https://github.com/noumena-labs/lemon-pi",
+          "publishedAt": "2026-12-29T21:32:16.000Z",
+          "publishedAtKst": "2026. 12. 30. 06:32",
+          "summary": "1 points, 0 comments",
+          "impact": 17,
+          "confidence": 59,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "모델",
+            "추론 인프라"
+          ],
+          "why": "에이전트, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Tinydb – the lightweight agent-native database",
+          "source": "Hacker News",
+          "url": "https://github.com/gi-dellav/tinydb/",
+          "publishedAt": "2026-12-29T21:08:10.000Z",
+          "publishedAtKst": "2026. 12. 30. 06:08",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
@@ -407,49 +422,32 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "How We Took Control of Amazon’s Health AI Agent",
+          "title": "Write-budget benchmark for neuromorphic learning (Dafny/Z3/TLA+)",
           "source": "Hacker News",
-          "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
-          "publishedAt": "2026-12-29T09:11:34.000Z",
-          "publishedAtKst": "2026. 12. 29. 18:11",
-          "summary": "2 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "url": "https://github.com/Alex0XX0/wbb-write-budget-benchmark",
+          "publishedAt": "2026-12-29T21:34:45.000Z",
+          "publishedAtKst": "2026. 12. 30. 06:34",
+          "summary": "1 points, 0 comments",
+          "impact": 9,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
-            "에이전트"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Claude Code sends the same device ID across different API keys",
-          "source": "Hacker News",
-          "url": "https://pawelmiech.com/ai/claude-code/2026/12/29/claude-code-device-id.html",
-          "publishedAt": "2026-12-29T09:11:23.000Z",
-          "publishedAtKst": "2026. 12. 29. 18:11",
-          "summary": "2 points, 1 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "Claude"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
-          "source": "Hacker News",
-          "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
-          "publishedAt": "2026-12-26T00:59:14.000Z",
-          "publishedAtKst": "2026. 12. 26. 09:59",
-          "summary": "3 points, 0 comments",
-          "impact": 10,
-          "confidence": 49,
-          "stance": "watch",
-          "tags": [
-            "에이전트",
-            "코딩 에이전트",
             "벤치마크"
+          ],
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+        },
+        {
+          "title": "Show HN: Mac-use: 0.46ms macOS computer use in C/Swift (0 focus steals, 738 tok)",
+          "source": "Hacker News",
+          "url": "https://github.com/joelhagvall/mac-use",
+          "publishedAt": "2026-12-29T21:31:16.000Z",
+          "publishedAtKst": "2026. 12. 30. 06:31",
+          "summary": "1 points, 0 comments",
+          "impact": 8,
+          "confidence": 52,
+          "stance": "watch",
+          "tags": [
+            "컴퓨트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
