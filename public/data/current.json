@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T21:39:37.727Z",
-  "generatedAtKst": "2026. 12. 30. 06:39",
-  "nextUpdateAt": "2026-12-30T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 30. 12:00",
+  "generatedAt": "2026-12-30T10:06:24.148Z",
+  "generatedAtKst": "2026. 12. 30. 19:06",
+  "nextUpdateAt": "2026-12-30T15:00:00.000Z",
+  "nextUpdateAtKst": "2026. 12. 31. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,29 +12,29 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-09-03",
+    "medianDate": "2032-10-18",
     "rangeStart": "2027-01-01",
-    "rangeEnd": "2039-08-08",
-    "dday": 2075,
+    "rangeEnd": "2039-09-22",
+    "dday": 2119,
     "confidence": 76,
-    "deltaDays": -40,
+    "deltaDays": -39,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 77,
-    "temperature": 54,
+    "score": 76,
+    "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 47,
-    "coldCount": 5,
-    "summary": "가속 신호 47건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 40,
+    "coldCount": 4,
+    "summary": "가속 신호 40건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
       "key": "model",
       "label": "신규 모델/벤치마크",
-      "value": 94,
-      "delta": 9,
+      "value": 88,
+      "delta": 8,
       "tone": "hot"
     },
     {
@@ -47,8 +47,8 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 70,
-      "delta": 4,
+      "value": 58,
+      "delta": 2,
       "tone": "hot"
     },
     {
@@ -84,7 +84,7 @@
           "publishedAt": "2026-12-29T15:00:00.000Z",
           "publishedAtKst": "2026. 12. 30. 00:00",
           "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-          "impact": 16,
+          "impact": 15,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -265,38 +265,20 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 92,
-      "delta": 11,
+      "score": 90,
+      "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
       "items": [
         {
-          "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+          "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.45300v1",
-          "publishedAt": "2026-12-28T18:20:44.000Z",
-          "publishedAtKst": "2026. 12. 29. 03:20",
-          "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents wa",
-          "impact": 36,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "에이전트",
-            "자기개선",
-            "LLM"
-          ],
-          "why": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.45263v1",
-          "publishedAt": "2026-12-28T17:58:45.000Z",
-          "publishedAtKst": "2026. 12. 29. 02:58",
-          "summary": "Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a ",
-          "impact": 36,
+          "url": "http://arxiv.org/abs/2612.47147v1",
+          "publishedAt": "2026-12-29T18:44:12.000Z",
+          "publishedAtKst": "2026. 12. 30. 03:44",
+          "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene constructi",
+          "impact": 34,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -308,48 +290,66 @@
           "why": "GPT, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+          "title": "Discovering Efficient Formulas from Code World Models",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.45237v1",
-          "publishedAt": "2026-12-28T17:46:59.000Z",
-          "publishedAtKst": "2026. 12. 29. 02:46",
-          "summary": "Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions rem",
-          "impact": 36,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "AGI",
-            "추론",
-            "LLM",
-            "모델"
-          ],
-          "why": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.45258v1",
-          "publishedAt": "2026-12-28T17:57:00.000Z",
-          "publishedAtKst": "2026. 12. 29. 02:57",
-          "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organiz",
-          "impact": 31,
+          "url": "http://arxiv.org/abs/2612.47064v1",
+          "publishedAt": "2026-12-29T17:59:47.000Z",
+          "publishedAtKst": "2026. 12. 30. 02:59",
+          "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without extern",
+          "impact": 33,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
             "에이전트",
             "자율성",
-            "추론",
-            "프런티어 모델"
+            "코딩 에이전트",
+            "모델"
           ],
           "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+          "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.45335v1",
-          "publishedAt": "2026-12-28T18:35:53.000Z",
-          "publishedAtKst": "2026. 12. 29. 03:35",
-          "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make",
+          "url": "http://arxiv.org/abs/2612.47059v1",
+          "publishedAt": "2026-12-29T17:56:38.000Z",
+          "publishedAtKst": "2026. 12. 30. 02:56",
+          "summary": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory",
+          "impact": 33,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "LLM",
+            "모델",
+            "벤치마크"
+          ],
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.47121v1",
+          "publishedAt": "2026-12-29T18:27:29.000Z",
+          "publishedAtKst": "2026. 12. 30. 03:27",
+          "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-ag",
+          "impact": 30,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "LLM",
+            "모델",
+            "추론 인프라"
+          ],
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.47083v1",
+          "publishedAt": "2026-12-29T18:08:07.000Z",
+          "publishedAtKst": "2026. 12. 30. 03:08",
+          "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard",
           "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
@@ -380,8 +380,8 @@
           "publishedAt": "2026-12-29T19:07:27.000Z",
           "publishedAtKst": "2026. 12. 30. 04:07",
           "summary": "3 points, 0 comments",
-          "impact": 19,
-          "confidence": 60,
+          "impact": 17,
+          "confidence": 58,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -395,9 +395,9 @@
           "url": "https://github.com/noumena-labs/lemon-pi",
           "publishedAt": "2026-12-29T21:32:16.000Z",
           "publishedAtKst": "2026. 12. 30. 06:32",
-          "summary": "1 points, 0 comments",
-          "impact": 17,
-          "confidence": 59,
+          "summary": "2 points, 0 comments",
+          "impact": 15,
+          "confidence": 57,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -407,11 +407,11 @@
           "why": "에이전트, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Tinydb – the lightweight agent-native database",
+          "title": "Ask HN: Do we need all the complex AGENTS.md and skills workflows?",
           "source": "Hacker News",
-          "url": "https://github.com/gi-dellav/tinydb/",
-          "publishedAt": "2026-12-29T21:08:10.000Z",
-          "publishedAtKst": "2026. 12. 30. 06:08",
+          "url": "https://news.ycombinator.com/item?id=51116883",
+          "publishedAt": "2026-12-30T10:03:46.000Z",
+          "publishedAtKst": "2026. 12. 30. 19:03",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
@@ -422,27 +422,12 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Write-budget benchmark for neuromorphic learning (Dafny/Z3/TLA+)",
+          "title": "By the time I'm back at my computer, Alice is gone",
           "source": "Hacker News",
-          "url": "https://github.com/Alex0XX0/wbb-write-budget-benchmark",
-          "publishedAt": "2026-12-29T21:34:45.000Z",
-          "publishedAtKst": "2026. 12. 30. 06:34",
-          "summary": "1 points, 0 comments",
-          "impact": 9,
-          "confidence": 52,
-          "stance": "watch",
-          "tags": [
-            "벤치마크"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Show HN: Mac-use: 0.46ms macOS computer use in C/Swift (0 focus steals, 738 tok)",
-          "source": "Hacker News",
-          "url": "https://github.com/joelhagvall/mac-use",
-          "publishedAt": "2026-12-29T21:31:16.000Z",
-          "publishedAtKst": "2026. 12. 30. 06:31",
-          "summary": "1 points, 0 comments",
+          "url": "https://www.nikonland.it/index.php?/articoli/nikon-z/nikon-z-test-e-prove-sul-campo/nikon-z70-vs-z50-ii-what-do-those-extra-20-megapixels-buy-you-r1639/",
+          "publishedAt": "2026-12-30T09:23:31.000Z",
+          "publishedAtKst": "2026. 12. 30. 18:23",
+          "summary": "3 points, 0 comments",
           "impact": 8,
           "confidence": 52,
           "stance": "watch",
@@ -456,35 +441,28 @@
   ],
   "topDrivers": [
     {
-      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.45300v1",
-      "impact": 36,
-      "reason": "AGI, 에이전트 신호가 감지되어 온도를 끌어올렸습니다."
-    },
-    {
-      "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.45263v1",
-      "impact": 36,
+      "url": "http://arxiv.org/abs/2612.47147v1",
+      "impact": 34,
       "reason": "GPT, LLM 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+      "title": "Discovering Efficient Formulas from Code World Models",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.45237v1",
-      "impact": 36,
-      "reason": "AGI, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.47064v1",
+      "impact": 33,
+      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+    },
+    {
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.47059v1",
+      "impact": 33,
+      "reason": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
-    {
-      "title": "A predictive framework for non-stationary change-point detection",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.45359v1",
-      "impact": 2,
-      "reason": "지연 이슈가 있어 감속 신호로 분류했습니다."
-    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "source": "Interconnects",
@@ -498,6 +476,13 @@
       "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "impact": 5,
       "reason": "취약점, 위험 이슈가 있어 감속 신호로 분류했습니다."
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+      "source": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+      "impact": 6,
+      "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     }
   ],
   "methodology": {
