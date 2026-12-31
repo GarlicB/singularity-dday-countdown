@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T01:30:20.360Z",
-  "generatedAtKst": "2026. 12. 31. 10:30",
-  "nextUpdateAt": "2026-12-31T03:00:00.000Z",
-  "nextUpdateAtKst": "2026. 12. 31. 12:00",
+  "generatedAt": "2026-12-31T09:58:26.357Z",
+  "generatedAtKst": "2026. 12. 31. 18:58",
+  "nextUpdateAt": "2026-12-31T15:00:00.000Z",
+  "nextUpdateAtKst": "2027. 01. 01. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,29 +12,29 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2034-02-25",
-    "rangeStart": "2028-08-10",
-    "rangeEnd": "2039-09-12",
-    "dday": 2613,
-    "confidence": 75,
-    "deltaDays": -22,
+    "medianDate": "2032-09-03",
+    "rangeStart": "2027-01-01",
+    "rangeEnd": "2039-08-08",
+    "dday": 2073,
+    "confidence": 76,
+    "deltaDays": -40,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 65,
-    "temperature": 44,
+    "score": 77,
+    "temperature": 54,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 16,
-    "coldCount": 4,
-    "summary": "가속 신호 16건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "hotCount": 38,
+    "coldCount": 5,
+    "summary": "가속 신호 38건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
       "key": "model",
       "label": "신규 모델/벤치마크",
-      "value": 94,
-      "delta": 9,
+      "value": 82,
+      "delta": 6,
       "tone": "hot"
     },
     {
@@ -47,8 +47,8 @@
     {
       "key": "infra",
       "label": "컴퓨트/인프라",
-      "value": 82,
-      "delta": 6,
+      "value": 76,
+      "delta": 5,
       "tone": "hot"
     },
     {
@@ -61,8 +61,8 @@
     {
       "key": "hype",
       "label": "커뮤니티 열기",
-      "value": 88,
-      "delta": 8,
+      "value": 76,
+      "delta": 5,
       "tone": "hot"
     }
   ],
@@ -265,24 +265,101 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 53,
-      "delta": 1,
+      "score": 89,
+      "delta": 10,
       "weight": 0.28,
-      "confidence": 65,
-      "trend": "watch",
+      "confidence": 92,
+      "trend": "hot",
       "items": [
         {
-          "title": "최신 논문 수집이 비어 있으면 이전 스냅샷과 보수 점수를 우선합니다",
-          "source": "arXiv 점검",
-          "url": "https://arxiv.org/list/cs.AI/recent",
-          "publishedAt": "2026-12-31T01:30:20.360Z",
-          "publishedAtKst": "2026. 12. 31. 10:30",
-          "summary": "논문 수 자체보다 에이전트, 추론, 자동 연구, 벤치마크 변화 키워드를 가중합니다.",
-          "impact": 5,
-          "confidence": 65,
-          "stance": "watch",
-          "tags": [],
-          "why": "큰 날짜 변동보다는 관측 로그에 반영할 신호입니다."
+          "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.49047v1",
+          "publishedAt": "2026-12-30T18:29:12.000Z",
+          "publishedAtKst": "2026. 12. 31. 03:29",
+          "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline d",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "GPT",
+            "LLM",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.49042v1",
+          "publishedAt": "2026-12-30T18:24:34.000Z",
+          "publishedAtKst": "2026. 12. 31. 03:24",
+          "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favou",
+          "impact": 36,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "Claude",
+            "LLM",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.49083v1",
+          "publishedAt": "2026-12-30T18:41:28.000Z",
+          "publishedAtKst": "2026. 12. 31. 03:41",
+          "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time",
+          "impact": 34,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "LLM",
+            "모델",
+            "추론 인프라"
+          ],
+          "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.48999v1",
+          "publishedAt": "2026-12-30T18:00:00.000Z",
+          "publishedAtKst": "2026. 12. 31. 03:00",
+          "summary": "Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model ",
+          "impact": 26,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "추론",
+            "모델",
+            "벤치마크",
+            "성능 향상"
+          ],
+          "why": "추론, 모델 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.49119v1",
+          "publishedAt": "2026-12-30T18:51:43.000Z",
+          "publishedAtKst": "2026. 12. 31. 03:51",
+          "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode p",
+          "impact": 25,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "모델",
+            "벤치마크",
+            "로보틱스"
+          ],
+          "why": "에이전트, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -290,12 +367,44 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 65,
-      "delta": 4,
+      "score": 72,
+      "delta": 6,
       "weight": 0.2,
-      "confidence": 55,
+      "confidence": 57,
       "trend": "hot",
       "items": [
+        {
+          "title": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
+          "source": "Hacker News",
+          "url": "https://github.com/amateurhour81/claudebus",
+          "publishedAt": "2026-12-31T09:22:15.000Z",
+          "publishedAtKst": "2026. 12. 31. 18:22",
+          "summary": "2 points, 0 comments",
+          "impact": 26,
+          "confidence": 66,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "Claude",
+            "코딩 에이전트"
+          ],
+          "why": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
+          "title": "Striving for AGI: The Hybrid Lucy Ladder",
+          "source": "Hacker News",
+          "url": "https://github.com/narko4u/striving-for-agi",
+          "publishedAt": "2026-12-31T09:13:58.000Z",
+          "publishedAtKst": "2026. 12. 31. 18:13",
+          "summary": "1 points, 0 comments",
+          "impact": 16,
+          "confidence": 58,
+          "stance": "accelerate",
+          "tags": [
+            "AGI"
+          ],
+          "why": "AGI 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
           "source": "Hacker News",
@@ -303,8 +412,8 @@
           "publishedAt": "2026-12-29T19:07:27.000Z",
           "publishedAtKst": "2026. 12. 30. 04:07",
           "summary": "4 points, 1 comments",
-          "impact": 15,
-          "confidence": 56,
+          "impact": 14,
+          "confidence": 55,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -319,8 +428,8 @@
           "publishedAt": "2026-12-29T21:32:16.000Z",
           "publishedAtKst": "2026. 12. 30. 06:32",
           "summary": "2 points, 0 comments",
-          "impact": 14,
-          "confidence": 55,
+          "impact": 13,
+          "confidence": 54,
           "stance": "accelerate",
           "tags": [
             "에이전트",
@@ -330,17 +439,18 @@
           "why": "에이전트, 모델 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+          "title": "The state of Rust LLM inference",
           "source": "Hacker News",
-          "url": "https://github.com/Hilo-Inc/ai-cli-usage",
-          "publishedAt": "2026-12-31T01:20:17.000Z",
-          "publishedAtKst": "2026. 12. 31. 10:20",
-          "summary": "1 points, 1 comments",
-          "impact": 10,
-          "confidence": 53,
+          "url": "https://news.ycombinator.com/item?id=51128386",
+          "publishedAt": "2026-12-31T03:48:26.000Z",
+          "publishedAtKst": "2026. 12. 31. 12:48",
+          "summary": "1 points, 0 comments",
+          "impact": 11,
+          "confidence": 54,
           "stance": "watch",
           "tags": [
-            "Claude"
+            "LLM",
+            "추론 인프라"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         }
@@ -349,25 +459,25 @@
   ],
   "topDrivers": [
     {
-      "title": "Current Research Threads in Agent Foundations at Resolution",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
-      "impact": 20,
-      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49047v1",
+      "impact": 36,
+      "reason": "에이전트, GPT 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Ambitious mechanistic estimation",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
-      "impact": 18,
-      "reason": "AGI, 초지능 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49042v1",
+      "impact": 36,
+      "reason": "에이전트, Claude 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Open-sourcing replications of 12 system card alignment evaluations",
-      "source": "Alignment Forum",
-      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
-      "impact": 17,
-      "reason": "에이전트, 추론 신호가 감지되어 온도를 끌어올렸습니다."
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49083v1",
+      "impact": 34,
+      "reason": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
