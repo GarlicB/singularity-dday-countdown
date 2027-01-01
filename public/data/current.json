@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T10:28:39.496Z",
-  "generatedAtKst": "2027. 01. 01. 19:28",
-  "nextUpdateAt": "2027-01-01T15:00:00.000Z",
-  "nextUpdateAtKst": "2027. 01. 02. 00:00",
+  "generatedAt": "2027-01-01T21:30:40.567Z",
+  "generatedAtKst": "2027. 01. 02. 06:30",
+  "nextUpdateAt": "2027-01-02T03:00:00.000Z",
+  "nextUpdateAtKst": "2027. 01. 02. 12:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -25,9 +25,9 @@
     "score": 76,
     "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
-    "hotCount": 40,
+    "hotCount": 39,
     "coldCount": 7,
-    "summary": "가속 신호 40건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
+    "summary": "가속 신호 39건이 우세합니다. 새 모델, 에이전트, 연구 자동화 키워드가 온도를 올렸습니다."
   },
   "axes": [
     {
@@ -266,8 +266,8 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 93,
-      "delta": 11,
+      "score": 91,
+      "delta": 10,
       "weight": 0.28,
       "confidence": 92,
       "trend": "hot",
@@ -315,7 +315,7 @@
           "publishedAt": "2026-12-31T17:40:15.000Z",
           "publishedAtKst": "2027. 01. 01. 02:40",
           "summary": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward",
-          "impact": 36,
+          "impact": 33,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -333,7 +333,7 @@
           "publishedAt": "2026-12-31T17:52:14.000Z",
           "publishedAtKst": "2027. 01. 01. 02:52",
           "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores t",
-          "impact": 35,
+          "impact": 32,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -345,22 +345,22 @@
           "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+          "title": "Peacodec: Automatic Compressor Discovery with AI",
           "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.50975v1",
-          "publishedAt": "2026-12-31T17:39:32.000Z",
-          "publishedAtKst": "2027. 01. 01. 02:39",
-          "summary": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challengi",
-          "impact": 33,
+          "url": "http://arxiv.org/abs/2612.51042v1",
+          "publishedAt": "2026-12-31T18:08:57.000Z",
+          "publishedAtKst": "2027. 01. 01. 03:08",
+          "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically dis",
+          "impact": 30,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
             "에이전트",
-            "자율성",
             "자기개선",
-            "벤치마크"
+            "벤치마크",
+            "성능 향상"
           ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+          "why": "에이전트, 자기개선 신호가 감지되어 온도를 끌어올렸습니다."
         }
       ]
     },
@@ -368,12 +368,28 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 61,
+      "score": 62,
       "delta": 3,
       "weight": 0.2,
-      "confidence": 53,
+      "confidence": 54,
       "trend": "hot",
       "items": [
+        {
+          "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51150064",
+          "publishedAt": "2027-01-01T18:25:29.000Z",
+          "publishedAtKst": "2027. 01. 02. 03:25",
+          "summary": "4 points, 7 comments",
+          "impact": 17,
+          "confidence": 58,
+          "stance": "accelerate",
+          "tags": [
+            "Gemini",
+            "Claude"
+          ],
+          "why": "Gemini, Claude 신호가 감지되어 온도를 끌어올렸습니다."
+        },
         {
           "title": "Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
           "source": "Hacker News",
@@ -381,22 +397,6 @@
           "publishedAt": "2027-01-01T09:01:33.000Z",
           "publishedAtKst": "2027. 01. 01. 18:01",
           "summary": "3 points, 0 comments",
-          "impact": 12,
-          "confidence": 55,
-          "stance": "accelerate",
-          "tags": [
-            "LLM",
-            "모델"
-          ],
-          "why": "LLM, 모델 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
-          "title": "Show HN: A Memory-Augmented Large Language Model",
-          "source": "Hacker News",
-          "url": "https://cosenselabs.com/",
-          "publishedAt": "2026-12-31T21:05:21.000Z",
-          "publishedAtKst": "2027. 01. 01. 06:05",
-          "summary": "2 points, 0 comments",
           "impact": 11,
           "confidence": 53,
           "stance": "watch",
@@ -407,42 +407,42 @@
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+          "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "publishedAt": "2026-12-31T09:58:59.000Z",
-          "publishedAtKst": "2026. 12. 31. 18:58",
-          "summary": "70 points, 26 comments",
-          "impact": 11,
-          "confidence": 52,
+          "url": "https://www.local.link",
+          "publishedAt": "2027-01-01T19:03:23.000Z",
+          "publishedAtKst": "2027. 01. 02. 04:03",
+          "summary": "3 points, 0 comments",
+          "impact": 10,
+          "confidence": 53,
           "stance": "watch",
           "tags": [
-            "Gemini"
+            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: Claude Account Switcher for Windows",
+          "title": "Aisync: Multi-Agent Context Management, Coordination and Observability",
           "source": "Hacker News",
-          "url": "https://github.com/akon47/claude-account-switcher-windows",
-          "publishedAt": "2027-01-01T10:24:45.000Z",
-          "publishedAtKst": "2027. 01. 01. 19:24",
+          "url": "https://github.com/MaxonT/aisync",
+          "publishedAt": "2027-01-01T21:20:47.000Z",
+          "publishedAtKst": "2027. 01. 02. 06:20",
           "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
           "tags": [
-            "Claude"
+            "에이전트"
           ],
           "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
         },
         {
-          "title": "Show HN: Steuern – German VAT returns with an AI agent, maths in tested code",
+          "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
           "source": "Hacker News",
-          "url": "https://github.com/hecker/steuern",
-          "publishedAt": "2027-01-01T09:59:58.000Z",
-          "publishedAtKst": "2027. 01. 01. 18:59",
-          "summary": "2 points, 0 comments",
+          "url": "https://pivotthegame.com/bench/",
+          "publishedAt": "2027-01-01T21:04:46.000Z",
+          "publishedAtKst": "2027. 01. 02. 06:04",
+          "summary": "1 points, 0 comments",
           "impact": 10,
           "confidence": 53,
           "stance": "watch",
@@ -473,7 +473,7 @@
       "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.50976v1",
-      "impact": 36,
+      "impact": 33,
       "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
@@ -482,7 +482,7 @@
       "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.51015v1",
-      "impact": -7,
+      "impact": -6,
       "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
