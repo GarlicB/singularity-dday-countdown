@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T21:30:40.567Z",
-  "generatedAtKst": "2027. 01. 02. 06:30",
-  "nextUpdateAt": "2027-01-02T03:00:00.000Z",
-  "nextUpdateAtKst": "2027. 01. 02. 12:00",
+  "generatedAt": "2027-01-02T09:45:23.031Z",
+  "generatedAtKst": "2027. 01. 02. 18:45",
+  "nextUpdateAt": "2027-01-02T15:00:00.000Z",
+  "nextUpdateAtKst": "2027. 01. 03. 00:00",
   "timezone": "Asia/Seoul",
   "updateSlotsKst": [
     "06:00",
@@ -12,17 +12,17 @@
   ],
   "singularity": {
     "definition": "AI가 AI 연구와 소프트웨어 생산의 상당 부분을 자율적으로 가속하는 변곡점",
-    "medianDate": "2032-10-18",
+    "medianDate": "2032-12-02",
     "rangeStart": "2028-01-01",
-    "rangeEnd": "2039-09-22",
-    "dday": 2117,
+    "rangeEnd": "2039-11-06",
+    "dday": 2161,
     "confidence": 76,
-    "deltaDays": -39,
+    "deltaDays": -37,
     "disclaimer": "실험적 모멘텀 지표입니다. 실제 예언이나 투자 판단 근거가 아닙니다."
   },
   "season": {
     "label": "여름",
-    "score": 76,
+    "score": 75,
     "temperature": 53,
     "tone": "가속 신호가 더 뜨겁습니다",
     "hotCount": 39,
@@ -266,7 +266,7 @@
       "key": "papers",
       "label": "논문",
       "description": "arXiv 최신 논문과 연구 주제 변화",
-      "score": 91,
+      "score": 89,
       "delta": 10,
       "weight": 0.28,
       "confidence": 92,
@@ -297,7 +297,7 @@
           "publishedAt": "2026-12-31T17:44:51.000Z",
           "publishedAtKst": "2027. 01. 01. 02:44",
           "summary": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring cod",
-          "impact": 36,
+          "impact": 34,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -309,31 +309,13 @@
           "why": "AGI, GPT 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
-          "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
-          "source": "arXiv",
-          "url": "http://arxiv.org/abs/2612.50976v1",
-          "publishedAt": "2026-12-31T17:40:15.000Z",
-          "publishedAtKst": "2027. 01. 01. 02:40",
-          "summary": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward",
-          "impact": 33,
-          "confidence": 92,
-          "stance": "accelerate",
-          "tags": [
-            "에이전트",
-            "자율성",
-            "자기개선",
-            "모델"
-          ],
-          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
-        },
-        {
           "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.51000v1",
           "publishedAt": "2026-12-31T17:52:14.000Z",
           "publishedAtKst": "2027. 01. 01. 02:52",
           "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores t",
-          "impact": 32,
+          "impact": 29,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -345,13 +327,31 @@
           "why": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+          "source": "arXiv",
+          "url": "http://arxiv.org/abs/2612.50976v1",
+          "publishedAt": "2026-12-31T17:40:15.000Z",
+          "publishedAtKst": "2027. 01. 01. 02:40",
+          "summary": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward",
+          "impact": 29,
+          "confidence": 92,
+          "stance": "accelerate",
+          "tags": [
+            "에이전트",
+            "자율성",
+            "자기개선",
+            "모델"
+          ],
+          "why": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+        },
+        {
           "title": "Peacodec: Automatic Compressor Discovery with AI",
           "source": "arXiv",
           "url": "http://arxiv.org/abs/2612.51042v1",
           "publishedAt": "2026-12-31T18:08:57.000Z",
           "publishedAtKst": "2027. 01. 01. 03:08",
           "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically dis",
-          "impact": 30,
+          "impact": 27,
           "confidence": 92,
           "stance": "accelerate",
           "tags": [
@@ -368,10 +368,10 @@
       "key": "community",
       "label": "커뮤니티반응",
       "description": "Hacker News, Reddit 등 공개 커뮤니티 열기",
-      "score": 62,
+      "score": 61,
       "delta": 3,
       "weight": 0.2,
-      "confidence": 54,
+      "confidence": 53,
       "trend": "hot",
       "items": [
         {
@@ -380,9 +380,9 @@
           "url": "https://news.ycombinator.com/item?id=51150064",
           "publishedAt": "2027-01-01T18:25:29.000Z",
           "publishedAtKst": "2027. 01. 02. 03:25",
-          "summary": "4 points, 7 comments",
-          "impact": 17,
-          "confidence": 58,
+          "summary": "8 points, 7 comments",
+          "impact": 15,
+          "confidence": 56,
           "stance": "accelerate",
           "tags": [
             "Gemini",
@@ -391,14 +391,44 @@
           "why": "Gemini, Claude 신호가 감지되어 온도를 끌어올렸습니다."
         },
         {
+          "title": "Bring Your Reading into Claude",
+          "source": "Hacker News",
+          "url": "https://claude.ai/plugins/id/plugin_01CeF7kXkeiwcCcEaxdpem6x",
+          "publishedAt": "2027-01-02T09:06:58.000Z",
+          "publishedAtKst": "2027. 01. 02. 18:06",
+          "summary": "1 points, 1 comments",
+          "impact": 10,
+          "confidence": 53,
+          "stance": "watch",
+          "tags": [
+            "Claude"
+          ],
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+        },
+        {
+          "title": "Blood, an agent-first programming language",
+          "source": "Hacker News",
+          "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+          "publishedAt": "2027-01-02T09:03:00.000Z",
+          "publishedAtKst": "2027. 01. 02. 18:03",
+          "summary": "1 points, 0 comments",
+          "impact": 10,
+          "confidence": 53,
+          "stance": "watch",
+          "tags": [
+            "에이전트"
+          ],
+          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
+        },
+        {
           "title": "Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
           "source": "Hacker News",
           "url": "https://arxiv.org/abs/2612.49813",
           "publishedAt": "2027-01-01T09:01:33.000Z",
           "publishedAtKst": "2027. 01. 01. 18:01",
           "summary": "3 points, 0 comments",
-          "impact": 11,
-          "confidence": 53,
+          "impact": 10,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
             "LLM",
@@ -413,38 +443,8 @@
           "publishedAt": "2027-01-01T19:03:23.000Z",
           "publishedAtKst": "2027. 01. 02. 04:03",
           "summary": "3 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Aisync: Multi-Agent Context Management, Coordination and Observability",
-          "source": "Hacker News",
-          "url": "https://github.com/MaxonT/aisync",
-          "publishedAt": "2027-01-01T21:20:47.000Z",
-          "publishedAtKst": "2027. 01. 02. 06:20",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
-          "stance": "watch",
-          "tags": [
-            "에이전트"
-          ],
-          "why": "커뮤니티 관심도는 보조 지표로만 반영했습니다."
-        },
-        {
-          "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
-          "source": "Hacker News",
-          "url": "https://pivotthegame.com/bench/",
-          "publishedAt": "2027-01-01T21:04:46.000Z",
-          "publishedAtKst": "2027. 01. 02. 06:04",
-          "summary": "1 points, 0 comments",
-          "impact": 10,
-          "confidence": 53,
+          "impact": 9,
+          "confidence": 52,
           "stance": "watch",
           "tags": [
             "에이전트"
@@ -466,15 +466,15 @@
       "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.50985v1",
-      "impact": 36,
+      "impact": 34,
       "reason": "AGI, GPT 신호가 감지되어 온도를 끌어올렸습니다."
     },
     {
-      "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.50976v1",
-      "impact": 33,
-      "reason": "에이전트, 자율성 신호가 감지되어 온도를 끌어올렸습니다."
+      "url": "http://arxiv.org/abs/2612.51000v1",
+      "impact": 29,
+      "reason": "에이전트, LLM 신호가 감지되어 온도를 끌어올렸습니다."
     }
   ],
   "topDampeners": [
@@ -482,7 +482,7 @@
       "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.51015v1",
-      "impact": -6,
+      "impact": -4,
       "reason": "공격/악용, 공격/악용 이슈가 있어 감속 신호로 분류했습니다."
     },
     {
